@@ -1,14 +1,1078 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MA Work Requirements screener tool</title>
+<style>
+:root{--c-primary:var(--c-primary);--c-primary-tint:var(--c-primary-tint);--c-primary-dark:var(--c-primary-dark);--c-primary-dark-hover:var(--c-primary-dark-hover);}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f5f5f3;color:#1a1a1a;padding:1.25rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.page{max-width:1000px;margin:0 auto}
 
-  <head>
-    <title>Do you satisfy Medicaid work requirements?</title>
-    <script src="screener.js" ></script>
-  </head>
+/* Focus styles */
+:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px;border-radius:4px}
+button:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
 
-  <body>
-    <h1>Do you satisfy Medicaid work requirements?</h1>
-    <ce-screener></ce-screener>
-  </body>
+.intro{border:1px solid #ddd;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:0.75rem;background:#fff}
+.intro-title{font-size:22px;font-weight:700;color:var(--c-primary-dark);line-height:1.3}
+.intro-body{font-size:13px;color:#555;line-height:1.6}
+.intro-toggle-row{display:flex;justify-content:flex-start;margin-top:0.5rem}
+.intro-toggle{display:flex;align-items:center;gap:5px;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--c-primary);padding:2px 0}
+.intro-toggle-arrow{flex-shrink:0;transition:transform 0.15s;color:var(--c-primary)}
+.intro-toggle[aria-expanded="false"] .intro-toggle-arrow{transform:rotate(180deg)}
+
+.sticky-person-bar{position:fixed;top:0;left:0;right:0;z-index:150;background:var(--c-primary-dark);color:#fff;padding:0.55rem 1rem;font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,0.2);transform:translateY(-100%);transition:transform 0.2s ease}
+.sticky-person-bar.show{transform:translateY(0)}
+.sticky-person-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;background:#fff}
+.sticky-person-label{opacity:0.75;font-weight:400}
+.intro-collapsible{overflow:hidden;max-height:1000px;transition:max-height 0.25s ease;margin-top:0.6rem}
+.intro-collapsible.collapsed{max-height:0;margin-top:0}
+.intro-list{padding-left:1.1rem}
+.intro-list li{margin-bottom:0.4rem}
+.intro-list li:last-child{margin-bottom:0}
+.zone4-banner{display:none;align-items:flex-start;gap:8px;padding:0.75rem 1rem;background:#f0f5fa;border-left:3px solid var(--c-primary);border-radius:8px;font-size:13px;color:#1a1a1a;margin-bottom:0.85rem;line-height:1.5}
+.zone4-banner-icon{display:flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--c-primary);color:#fff;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px}
+.zone4-banner.show{display:flex}
+.act-hours-row{display:none;margin-top:0.6rem;padding-top:0.6rem;border-top:1px solid #e0e0e0;align-items:center;gap:8px}
+.act-card.active .act-hours-row,.act-card[aria-checked="true"] .act-hours-row{display:flex}
+.act-hours-label{font-size:12px;color:#555;font-weight:600}
+.act-hours-input{width:64px;padding:4px 6px;border:1px solid #ccc;border-radius:5px;font-size:13px;font-family:inherit}
+.act-hours-input:focus{outline:2px solid var(--c-primary);border-color:var(--c-primary)}
+.act-total-row{display:flex;align-items:center;justify-content:space-between;padding:0.65rem 1rem;background:var(--c-primary-tint);border-radius:8px;margin-top:0.6rem;font-size:13px;font-weight:600;color:var(--c-primary);transition:background 0.2s,color 0.2s}
+.act-total-row.met{background:#E6F4EC;color:#1A6636}
+.bottom-nav-bar{display:none;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid #ddd;border-radius:12px;padding:0.85rem 1rem;margin-top:0.75rem;flex-wrap:wrap}
+.bottom-nav-bar.show{display:flex}
+.bottom-nav-btn{display:flex;align-items:center;gap:6px;padding:0.6rem 1rem;border-radius:8px;border:1px solid #ddd;background:#fff;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;color:#333;transition:all 0.12s}
+.bottom-nav-btn:hover:not(:disabled){border-color:var(--c-primary);color:var(--c-primary);background:var(--c-primary-tint)}
+.bottom-nav-btn:disabled{opacity:0.4;cursor:not-allowed}
+.bottom-nav-btn.primary{background:var(--c-primary-dark);color:#fff;border-color:var(--c-primary-dark)}
+.bottom-nav-btn.primary:hover{background:var(--c-primary-dark-hover);color:#fff}
+@media(max-width:520px){.bottom-nav-bar{flex-direction:column}.bottom-nav-btn{width:100%;justify-content:center}}
+.session-saved-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#1A6636;margin-right:5px;vertical-align:middle;opacity:0;transition:opacity 0.3s}
+.session-saved-dot.visible{opacity:1}
+
+.person-tabs-wrap{margin-bottom:0.75rem;background:#fff;border:1px solid #ddd;border-radius:12px;padding:0.85rem 1rem}
+.person-tabs-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:0.6rem}
+.person-tabs-label{font-size:20px;font-weight:700;color:var(--c-primary-dark);line-height:1.2;margin-bottom:0.25rem}
+.person-tabs-hint{font-size:13px;color:#555;line-height:1.5}
+.person-tabs-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.person-tab{display:flex;align-items:center;gap:5px;padding:6px 10px;border-radius:8px;border:1px solid #ddd;background:#f5f5f3;cursor:pointer;font-size:13px;color:#555;transition:all 0.12s;white-space:nowrap;max-width:200px}
+.person-tab:hover{border-color:#aaa;background:#ececea}
+.person-tab.active{border-color:var(--c-primary);background:var(--c-primary-tint);color:var(--c-primary);font-weight:600}
+.person-tab-badge{display:inline-flex;align-items:center;justify-content:center;width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-left:2px}
+.person-tab-remove{font-size:14px;color:#767676;line-height:1;flex-shrink:0;visibility:hidden;padding:0 2px;background:none;border:none;cursor:pointer;font-family:inherit}
+.person-tab:hover .person-tab-remove,.person-tab.active .person-tab-remove{visibility:visible}
+.person-tab-remove:hover{color:#c00}
+.add-person-btn{display:flex;align-items:center;gap:6px;padding:6px 14px;border-radius:8px;border:1.5px dashed var(--c-primary);background:transparent;cursor:pointer;font-size:13px;color:var(--c-primary);font-family:inherit;transition:all 0.12s;white-space:nowrap;font-weight:600}
+.add-person-btn:hover{background:var(--c-primary-tint)}
+.person-name-edit{border:none;background:transparent;font-size:13px;font-family:inherit;color:inherit;font-weight:inherit;width:100%;outline:none;cursor:text;min-width:0}
+.person-name-edit:focus{outline:2px solid var(--c-primary);border-radius:3px}
+.person-name-edit::placeholder{color:#767676}
+.hh-status-row{display:flex;align-items:center;gap:8px;margin-top:0.75rem;padding-top:0.65rem;border-top:1px solid #eee;flex-wrap:wrap}
+.hh-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.hh-chip-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.hh-chip.nonexp{background:#f0f0ee;color:#444}
+.hh-chip.exempt{background:#E6F4EC;color:#1A6636}
+.hh-chip.meets{background:var(--c-primary-tint);color:var(--c-primary)}
+.hh-chip.report{background:#FFF3E0;color:#7A4000}
+.hh-chip.unknown{background:#f5f5f3;color:#555}
+
+.main-layout{display:grid;grid-template-columns:1fr 280px;gap:1rem;align-items:start}
+@media(max-width:720px){.main-layout{grid-template-columns:1fr}body{padding:0.75rem}}
+/* ── MOBILE FAB + SUMMARY DRAWER ─────────────────────────────────────────── */
+.mobile-fab{display:none;visibility:hidden}
+.mobile-summary-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:200}
+.mobile-summary-overlay.open{display:block}
+.mobile-summary-drawer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,0.15);z-index:201;max-height:80vh;display:flex;flex-direction:column;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.4,0,0.2,1)}
+.mobile-summary-drawer.open{transform:translateY(0)}
+.mobile-drawer-handle{width:36px;height:4px;background:#ddd;border-radius:2px;margin:10px auto 0}
+.mobile-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1.25rem 0.5rem;border-bottom:1px solid #eee;flex-shrink:0}
+.mobile-drawer-title{font-size:15px;font-weight:700;color:var(--c-primary-dark)}
+.mobile-drawer-close{background:none;border:none;font-size:22px;color:#555;cursor:pointer;padding:0 4px;line-height:1;font-family:inherit}
+.mobile-drawer-close:focus-visible{outline:3px solid var(--c-primary);border-radius:4px}
+.mobile-drawer-body{overflow-y:auto;padding:1rem 1.25rem;flex:1}
+.mobile-drawer-footer{padding:0.75rem 1.25rem;border-top:1px solid #eee;flex-shrink:0}
+.mobile-drawer-get-btn{width:100%;background:var(--c-primary-dark);color:#fff;border:none;border-radius:8px;padding:0.75rem 1rem;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.mobile-drawer-get-btn:hover{background:var(--c-primary-dark-hover)}
+.mobile-drawer-get-btn:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
+
+@media(max-width:720px){
+  .mobile-fab{display:flex;align-items:center;gap:8px;position:fixed;bottom:1.25rem;right:1.25rem;background:var(--c-primary-dark);color:#fff;border:none;border-radius:99px;padding:0.7rem 1.1rem;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.22);z-index:100;transition:background 0.15s}
+  .mobile-fab:hover{background:var(--c-primary-dark-hover)}
+  .mobile-fab:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
+  .mobile-fab-badge{min-width:18px;height:18px;border-radius:99px;background:var(--c-primary);color:#fff;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 4px;line-height:1}
+  .summary-col{display:none}
+}
+
+.summary-col{position:sticky;top:1.25rem}
+.summary-panel{border:1px solid #ddd;border-radius:12px;background:#fff;padding:1.25rem}
+.summary-title{font-size:13px;font-weight:600;color:#1a1a1a;margin-bottom:0.75rem;padding-bottom:0.5rem;border-bottom:1px solid #eee;display:flex;align-items:center;gap:6px}
+.summary-empty{font-size:12px;color:#555;line-height:1.6;font-style:italic}
+.summary-section{margin-bottom:0.75rem}
+.summary-section-label{font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#767676;margin-bottom:6px}
+.sum-item{margin-bottom:6px}
+.sum-item-header{display:flex;align-items:center;gap:6px;cursor:pointer;border-radius:4px;background:none;border:none;padding:2px 0;width:100%;text-align:left;font-family:inherit}
+.sum-item-header:hover .sum-item-label{color:#111}
+.summary-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.summary-dot-blue{background:var(--c-primary)}
+.summary-dot-green{background:#1A6636}
+.sum-item-label{font-size:12px;color:#333;line-height:1.4;flex:1}
+.sum-item-arrow{font-size:9px;color:#767676;flex-shrink:0;transition:transform 0.15s;user-select:none}
+.sum-item-arrow.open{transform:rotate(180deg)}
+.sum-item-detail{font-size:11px;color:#555;line-height:1.5;padding:5px 0 2px 13px;display:none}
+.sum-item-detail.open{display:block}
+.sum-verdict{margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid #eee;display:none}
+.clear-btn-sum{font-size:13px;color:#767676;cursor:pointer;border:none;background:none;padding:0;margin-top:0.85rem;display:none;text-decoration:underline;font-family:inherit}
+.clear-btn-sum:hover{color:#333}
+.reset-all-btn{font-size:12.5px;color:#767676;cursor:pointer;border:none;background:none;padding:0;margin-top:0.6rem;text-decoration:underline;font-family:inherit;display:block}
+.reset-all-btn:hover{color:#333}
+.confirm-modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:200;align-items:center;justify-content:center;padding:1rem}
+.confirm-modal-overlay.open{display:flex}
+.confirm-modal{background:#fff;border-radius:12px;max-width:420px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 10px 40px rgba(0,0,0,0.25)}
+.confirm-modal h3{margin:0 0 0.6rem;font-size:17px;color:var(--ink,#1a1a1a)}
+.confirm-modal p{margin:0 0 1.2rem;font-size:13.5px;line-height:1.5;color:#444}
+.confirm-modal-actions{display:flex;justify-content:flex-end;gap:10px}
+.confirm-modal-btn{border:none;border-radius:7px;padding:0.55rem 1.1rem;font-size:13.5px;font-family:inherit;cursor:pointer}
+.confirm-modal-btn.cancel{background:#f0f0ee;color:#333}
+.confirm-modal-btn.cancel:hover{background:#e5e5e2}
+.confirm-modal-btn.confirm{background:#C05000;color:#fff}
+.confirm-modal-btn.confirm:hover{background:#a04300}
+.get-summary-panel-btn{width:100%;margin-top:0.5rem;background:var(--c-primary-dark);color:#fff;border:none;border-radius:8px;padding:0.65rem 1rem;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background 0.15s}
+.get-summary-panel-btn:hover{background:var(--c-primary-dark-hover)}
+.session-indicator-inline{font-size:11px;color:#555;display:none;align-items:center;gap:4px;margin-top:0.5rem;justify-content:center}
+
+.zone{border:1px solid #ddd;border-radius:12px;padding:1.25rem;margin-bottom:0.75rem;background:#fff;transition:border-color 0.2s}
+.zone.zone-complete{border-color:#c8e6c9}
+.zone-header{display:flex;align-items:flex-start;gap:10px;margin-bottom:0.6rem}
+.zone-num{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;flex-shrink:0;transition:background 0.2s,color 0.2s;margin-top:1px}
+.zone-complete-check{display:none;width:26px;height:26px;border-radius:50%;background:#1A6636;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.zone-complete-check svg{display:block}
+.zone.zone-complete .zone-complete-check{display:flex}
+.zone.zone-complete .zone-num{display:none}
+.zone-header-text{display:flex;flex-direction:column;gap:4px;flex:1}
+.zone-big-title{display:none}
+h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-height:1.3}
+.zone-sub{font-size:13px;color:#555;margin:0 0 0.85rem 36px;line-height:1.5}
+.card-grid{display:grid;gap:8px}
+
+.sum-verdict-card{border-radius:10px;padding:0.85rem 1rem;margin-top:0.75rem;border:1.5px solid;transition:background 0.2s,border-color 0.2s;animation:verdictIn 0.2s ease}
+@keyframes verdictIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.sum-verdict-card.vc-nonexp{background:#f5f5f3;border-color:#ccc}
+.sum-verdict-card.vc-exempt{background:#E6F4EC;border-color:#1A6636}
+.sum-verdict-card.vc-income{background:var(--c-primary-tint);border-color:var(--c-primary)}
+.sum-verdict-card.vc-student{background:var(--c-primary-tint);border-color:var(--c-primary)}
+.sum-verdict-card.vc-income-student{background:var(--c-primary-tint);border-color:var(--c-primary)}
+.sum-verdict-card.vc-activities{background:var(--c-primary-tint);border-color:var(--c-primary)}
+.sum-verdict-card.vc-report{background:#FFF3E0;border-color:#C05000}
+.vc-label-row{display:flex;align-items:center;gap:7px;margin-bottom:0.4rem}
+.vc-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.vc-label{font-size:13px;font-weight:700;line-height:1.3}
+.vc-body{font-size:12px;line-height:1.6;color:#444;margin-top:0.35rem}
+.vc-nudge{font-size:11px;font-weight:600;margin-top:0.5rem;padding:0.4rem 0.6rem;border-radius:6px;background:rgba(0,0,0,0.05)}
+
+/* Checkbox cards */
+.ck-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem 1rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
+.ck-card:hover{border-color:#aaa;background:#fafafa}
+.ck-card.selected,.ck-card[aria-checked="true"]{border-color:var(--c-primary);background:var(--c-primary-tint)}
+.ck-card.selected .ck-label,.ck-card[aria-checked="true"] .ck-label{color:var(--c-primary)}
+.ck-card.exempt-card.selected,.ck-card.exempt-card[aria-checked="true"]{border-color:#1A6636;background:#E6F4EC}
+.ck-card.exempt-card.selected .ck-label,.ck-card.exempt-card[aria-checked="true"] .ck-label{color:#1A6636}
+.ck-card.none-card.selected,.ck-card.none-card[aria-checked="true"]{border-color:#7A4000;background:#FFF3E0}
+.ck-card.none-card.selected .ck-label,.ck-card.none-card[aria-checked="true"] .ck-label{color:#7A4000}
+.ck-row{display:flex;align-items:flex-start;gap:10px}
+.ck-box{width:18px;height:18px;border:1.5px solid #aaa;border-radius:4px;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.ck-card.selected .ck-box,.ck-card[aria-checked="true"] .ck-box{background:var(--c-primary);border-color:var(--c-primary)}
+.ck-card.exempt-card.selected .ck-box,.ck-card.exempt-card[aria-checked="true"] .ck-box{background:#1A6636;border-color:#1A6636}
+.ck-card.none-card.selected .ck-box,.ck-card.none-card[aria-checked="true"] .ck-box{background:#7A4000;border-color:#7A4000}
+.ck-chk{display:none;width:10px;height:10px}
+.ck-card.selected .ck-chk,.ck-card[aria-checked="true"] .ck-chk{display:block}
+.ck-label{font-size:14px;font-weight:600;color:#1a1a1a;line-height:1.4}
+.ck-sub{font-size:13px;color:#555;margin-top:3px;line-height:1.5}
+
+.inline-followup{display:none;margin-top:0.75rem;padding:0.75rem;background:#f0f5fa;border-radius:8px;border-left:3px solid var(--c-primary)}
+.inline-followup.open{display:block}
+.inline-followup-q{font-size:13px;font-weight:600;color:#1a1a1a;margin-bottom:0.5rem}
+.inline-followup-hint{font-size:12px;color:#555;margin-bottom:0.6rem;line-height:1.5}
+.household-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#8a5a00;background:#FFF3E0;border:1px solid #F0C040;border-radius:20px;padding:3px 10px;margin-bottom:10px}
+.household-question-box{background:#FFFBF2;border:1.5px solid #F0C040;border-radius:10px;padding:1rem 1.1rem;margin:0.6rem 0}
+.household-question-note{font-size:12px;color:#7A5A00;margin-bottom:0.7rem;line-height:1.5}
+.inc-card.inc-locked{opacity:0.6;cursor:not-allowed;pointer-events:none}
+.info-icon-row{display:flex;align-items:center;gap:6px;margin-bottom:0.5rem}
+.info-icon-btn{display:none;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1.5px solid #8a5a00;color:#8a5a00;background:none;font-size:12px;font-weight:700;cursor:pointer;padding:0;line-height:1;font-family:inherit}
+.info-icon-btn:hover{background:#8a5a00;color:#fff}
+.info-popover{display:none;font-size:12.5px;color:#5a4300;line-height:1.55;margin-bottom:0.7rem;padding:0.7rem 0.85rem;background:#FFF3E0;border:1px solid #F0C040;border-radius:8px}
+yunction baseVars(name){
+  return {
+    name:name||'This person',
+    agency:CONFIG.agencyName,
+    agencyFull:CONFIG.agencyFullName,
+    plan:CONFIG.planNameDisplay,
+    portal:CONFIG.portalName,
+    portalUrl:CONFIG.portalUrl,
+    portalUrlShort:CONFIG.portalUrlShort,
+    workReqUrl:CONFIG.links.workReqInfo,
+    workReqUrlShort:CONFIG.links.workReqInfo.replace(/^https?:\/\//,''),
+    medicaidUrl:CONFIG.links.medicaidGeneral,
+    medicaidUrlShort:CONFIG.links.medicaidGeneral.replace(/^https?:\/\//,''),
+    incomeThreshold:CONFIG.incomeThreshold,
+    planAcronym:CONFIG.planAcronym,
+    implementationDate:CONFIG.implementationDate
+  };
+}
+.fpl-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fpl-card{border:1px solid #c8d8e8;border-radius:7px;padding:0.6rem 0.75rem;cursor:pointer;background:#fff;transition:border-color 0.15s,background 0.15s}
+.fpl-card:hover{border-color:var(--c-primary);background:#f5faff}
+.fpl-card.fpl-yes-sel{border-color:#1A6636;background:#E6F4EC}
+.fpl-card.fpl-yes-sel .fpl-label{color:#1A6636}
+.fpl-card.fpl-no-sel{border-color:#aaa;background:#f5f5f3}
+.fpl-card.fpl-no-sel .fpl-label{color:#555}
+.fpl-radio{width:14px;height:14px;border:1.5px solid #aaa;border-radius:50%;flex-shrink:0;margin-top:2px;display:inline-flex;align-items:center;justify-content:center;margin-right:6px;vertical-align:middle}
+.fpl-label{font-size:13px;font-weight:600;color:#1a1a1a}
+
+.hc-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem 1rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
+.hc-card:hover{border-color:#aaa;background:#fafafa}
+.hc-card.selected,.hc-card[aria-checked="true"]{border-color:#1A6636;background:#E6F4EC}
+.hc-card.selected .hc-label,.hc-card[aria-checked="true"] .hc-label{color:#1A6636}
+.hc-card.none-card.selected,.hc-card.none-card[aria-checked="true"]{border-color:#7A4000;background:#FFF3E0}
+.hc-card.none-card.selected .hc-label,.hc-card.none-card[aria-checked="true"] .hc-label{color:#7A4000}
+.hc-row{display:flex;align-items:flex-start;gap:10px}
+.hc-box{width:18px;height:18px;border:1.5px solid #aaa;border-radius:4px;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.hc-card.selected .hc-box,.hc-card[aria-checked="true"] .hc-box{background:#1A6636;border-color:#1A6636}
+.hc-card.none-card.selected .hc-box,.hc-card.none-card[aria-checked="true"] .hc-box{background:#7A4000;border-color:#7A4000}
+.hc-chk{display:none;width:10px;height:10px}
+.hc-card.selected .hc-chk,.hc-card[aria-checked="true"] .hc-chk{display:block}
+.hc-label{font-size:14px;font-weight:600;color:#1a1a1a;line-height:1.4}
+.hc-sub{font-size:13px;color:#555;margin-top:3px;line-height:1.5}
+
+.expand-btn{font-size:12px;color:var(--c-primary);cursor:pointer;border:none;background:none;padding:0;margin-top:5px;display:inline-flex;align-items:center;gap:3px;font-family:inherit}
+.expand-btn::after{content:' \25BC';font-size:9px;speak:never}
+.expand-btn[aria-expanded="true"]::after{content:' \25B2';font-size:9px;speak:never}
+.expand-content{font-size:12px;color:#555;margin-top:6px;padding:8px 10px;background:#f5f5f3;border-radius:8px;display:none;line-height:1.6}
+.expand-content.open{display:block}
+
+.inc-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem 1rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
+.inc-card:hover{border-color:#aaa}
+.inc-card.inc-yes-sel{border-color:#1A6636;background:#E6F4EC}
+.inc-card.inc-yes-sel .inc-label{color:#1A6636}
+.inc-card.inc-no-sel{border-color:#7A4000;background:#FFF3E0}
+.inc-card.inc-no-sel .inc-label{color:#7A4000}
+.inc-row{display:flex;align-items:flex-start;gap:10px}
+.inc-radio{width:18px;height:18px;border:1.5px solid #aaa;border-radius:50%;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.inc-label{font-size:14px;font-weight:600;color:#1a1a1a;line-height:1.4}
+.inc-sub{font-size:13px;color:#555;margin-top:3px;line-height:1.5}
+
+.step-block{border:1px solid #ddd;border-radius:10px;padding:1rem;margin-bottom:8px;background:#fafafa}
+.step-title{font-size:14px;font-weight:600;color:#1a1a1a;margin-bottom:0.6rem}
+.act-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:720px){.act-grid{grid-template-columns:1fr}}
+.act-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
+.act-card:hover{border-color:#aaa}
+.act-card.active,.act-card[aria-pressed="true"]{border-color:var(--c-primary);background:var(--c-primary-tint)}
+.act-card.active .act-title,.act-card[aria-pressed="true"] .act-title{color:var(--c-primary)}
+.act-title{font-size:13px;font-weight:600;color:#1a1a1a}
+.act-detail{font-size:12px;color:#555;margin-top:4px;line-height:1.5;display:none}
+.act-card.active .act-detail,.act-card[aria-pressed="true"] .act-detail{display:block}
+.divider{height:1px;background:#e0e0e0;margin:0.85rem 0}
+.note{font-size:12px;color:#555;line-height:1.6;padding:8px 10px;background:#f5f5f3;border-radius:8px;border-left:2px solid #ccc}
+
+.takehome-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.35);z-index:200;opacity:0;pointer-events:none;transition:opacity 0.25s}
+.takehome-overlay.open{opacity:1;pointer-events:all}
+.takehome-panel{position:fixed;bottom:0;left:0;right:0;max-height:85vh;background:#fff;border-radius:16px 16px 0 0;z-index:201;transform:translateY(100%);transition:transform 0.3s cubic-bezier(0.32,0.72,0,1);display:flex;flex-direction:column}
+.takehome-panel.open{transform:translateY(0)}
+.takehome-header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem;border-bottom:1px solid #eee;flex-shrink:0}
+.takehome-header-title{font-size:16px;font-weight:600;color:#1a1a1a}
+.takehome-header-actions{display:flex;align-items:center;gap:8px}
+.th-action-btn{display:flex;align-items:center;gap:5px;padding:7px 14px;border-radius:7px;border:1px solid #ddd;background:#fff;font-size:13px;font-family:inherit;cursor:pointer;color:#333;transition:all 0.12s;font-weight:500}
+.th-action-btn:hover{border-color:#aaa;background:#f5f5f3}
+.th-action-btn.th-primary{background:var(--c-primary-dark);color:#fff;border-color:var(--c-primary-dark)}
+.th-action-btn.th-primary:hover{background:var(--c-primary-dark-hover)}
+.th-close-btn{width:30px;height:30px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#555;line-height:1;transition:all 0.12s}
+.th-close-btn:hover{background:#f5f5f3;border-color:#aaa}
+.takehome-body{overflow-y:auto;padding:1.5rem;flex:1}
+.takehome-body-inner{max-width:680px;margin:0 auto}
+.th-person{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid #eee}
+.th-person:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.th-page-title{font-size:20px;font-weight:700;color:var(--c-primary-dark);line-height:1.3;margin-bottom:0.35rem}
+.th-date{font-size:12px;color:#767676;margin-bottom:1rem}
+.th-intro-text{font-size:13px;color:#555;line-height:1.6;margin-bottom:1rem}
+.th-important-box{font-size:13px;color:#555;line-height:1.6;margin-bottom:1.5rem;padding:0.75rem 1rem;background:#f5f5f3;border-radius:8px;border-left:3px solid var(--c-primary-dark)}
+.th-important-box strong{color:#1a1a1a;font-weight:600}
+.th-important-box ul{margin:0.5rem 0 0 1.1rem;padding:0}
+.th-important-box a{color:var(--c-primary)}
+.th-person-name{font-size:18px;font-weight:700;color:var(--c-primary-dark);margin-bottom:0.25rem}
+.th-status-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:1rem}
+.th-status-badge.nonexp{background:#f0f0ee;color:#444}
+.th-status-badge.exempt{background:#E6F4EC;color:#1A6636}
+.th-status-badge.meets{background:var(--c-primary-tint);color:var(--c-primary)}
+.th-status-badge.report{background:#FFF3E0;color:#7A4000}
+.th-status-badge.unknown{background:#f5f5f3;color:#555}
+.th-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.th-section-label{font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:#767676;margin-bottom:0.5rem;margin-top:1.25rem}
+.th-body-text{font-size:14px;color:#333;line-height:1.7}
+.th-steps{margin-top:0.5rem;display:flex;flex-direction:column;gap:8px}
+.th-step{display:flex;align-items:flex-start;gap:10px;background:#f9f9f7;border-radius:8px;padding:0.75rem}
+.th-step-num{width:22px;height:22px;border-radius:50%;background:var(--c-primary-dark);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.th-step-text{font-size:13.5px;color:#333;line-height:1.6}
+.th-step-text strong{font-weight:600;color:#1a1a1a}
+.th-exemption-list{margin-top:0.5rem;display:flex;flex-direction:column;gap:6px}
+.th-exemption-item{display:flex;align-items:flex-start;gap:8px;font-size:13.5px;color:#333;line-height:1.5}
+.th-exemption-dot{width:6px;height:6px;border-radius:50%;background:#1A6636;flex-shrink:0;margin-top:6px}
+.th-activities-list{margin-top:0.4rem;display:flex;flex-direction:column;gap:4px}
+.th-activity-item{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:#333;line-height:1.5}
+.th-activity-dot{width:5px;height:5px;border-radius:50%;background:var(--c-primary);flex-shrink:0;margin-top:6px}
+.th-no-selections{font-size:13px;color:#555;font-style:italic;padding:1rem 0}
+.th-footer{margin-top:2rem;padding-top:1.25rem;border-top:1px solid #eee;font-size:12px;color:#767676;line-height:1.8;text-align:center}
+.th-footer a{color:var(--c-primary)}
+
+@media print{
+  * {-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;color-adjust:exact!important}
+  @page{margin:0.75in}
+  html,body{overflow:visible!important}
+  body{padding:0!important;background:#fff!important;font-size:11px!important}
+  .takehome-overlay,.person-tabs-wrap,.main-layout,.intro,.session-banner,.disclaimer-screen,.tool-wrapper>.intro,.sticky-person-bar,.mobile-fab,.mobile-summary-overlay,.mobile-summary-drawer,.bottom-nav-bar{display:none!important}
+  .takehome-panel{position:static!important;transform:none!important;max-height:none!important;border-radius:0!important;box-shadow:none!important;display:block!important;overflow:visible!important}
+  /* The modal's own header ("Summary and next steps") is chrome, not part of the
+     document — the content now has its own page title, so skip the chrome entirely. */
+  .takehome-header{display:none!important}
+  .takehome-body{overflow:visible!important;padding:0!important}
+  .takehome-body-inner{max-width:100%!important}
+  .th-page-title{font-size:19px!important}
+  .th-person{margin-bottom:1.25rem!important;padding-bottom:1.25rem!important}
+
+  /* Flex containers can get treated as one atomic block for print pagination —
+     if the whole box doesn't fit in the remaining space on a page, browsers push
+     it entirely to the next page instead of letting it flow. That's what was
+     causing big blank gaps and everything jumping pages. Rebuild every flex row
+     used in this content as float/inline-block/positioned instead, so normal
+     text-flow pagination rules apply and nothing jumps unnecessarily. */
+  .th-steps,.th-exemption-list,.th-activities-list{display:block!important}
+  .th-status-badge{display:inline-block!important}
+  .th-dot{display:inline-block!important;vertical-align:middle!important;margin-right:5px!important}
+  .th-step{display:block!important}
+  .th-step-text{overflow:hidden!important}
+  .th-step+.th-step{margin-top:6px!important}
+  .th-step-num{float:left!important;margin:1px 10px 0 0!important}
+  .th-exemption-item,.th-activity-item{display:block!important;position:relative!important;padding-left:14px!important}
+  .th-exemption-item+.th-exemption-item,.th-activity-item+.th-activity-item{margin-top:4px!important}
+  .th-exemption-dot,.th-activity-dot{position:absolute!important;left:0!important;top:6px!important}
+
+  a{text-decoration:underline!important}
+}
+
+</style>
+</head>
+<body>
+<div class="page" role="main">
+
+
+<!-- TOOL WRAPPER -->
+<div class="tool-wrapper" id="tool-wrapper">
+
+
+
+<div class="intro">
+  <h2 class="intro-title">Work Requirements screener tool</h2>
+  <div class="intro-collapsible intro-body" id="intro-collapsible">
+    This tool was designed for applicants, enrollees, and community partners to help Minnesotans navigate new work requirements for Medical Assistance.</p>
+    <ul class="intro-list">
+      <li>This is not a determination or an application.</li>
+      <li>This is not designed to assess MA eligibility in general. <a href="https://mn.gov/dhs/health-care/medical-assistance/">Learn more about MA eligibility</a>.</li>
+      <li>This tool does not save or store any information.</li> 
+      <li>This tool is informational only.</li>
+      <li>There may be situations not covered in this tool that impact whether you
+        need to meet work requirements. </li>
+
+      <li><a href="https://mn.gov/dhs/federalchanges/work-requirements">Learn more about the new federal Medicaid work requirements</a>.</li>
+    </ul>
+  </div>
+  <button class="reset-all-btn" id="reset-all-btn" onclick="openResetConfirm()">Clear all</button>
+</div>
+
+<div class="confirm-modal-overlay" id="confirm-modal-overlay" role="presentation">
+  <div class="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-modal-title" aria-describedby="confirm-modal-desc">
+    <h3 id="confirm-modal-title">Clear everything?</h3>
+    <p id="confirm-modal-desc">This will clear all information and start over.</p>
+    <div class="confirm-modal-actions">
+      <button class="confirm-modal-btn cancel" onclick="closeResetConfirm()">Cancel</button>
+      <button class="confirm-modal-btn confirm" onclick="confirmResetEverything()">Clear everything</button>
+    </div>
+  </div>
+</div>
+
+<div class="main-layout">
+<div class="form-col">
+
+<!-- ZONE 1 -->
+<section class="zone" id="zone-1" aria-labelledby="zone1-heading">
+  <div class="zone-header">
+    <div class="zone-num" style="background:var(--c-primary-tint);color:var(--c-primary)" aria-hidden="true" focusable="false">1</div>
+    <div class="zone-complete-check" aria-hidden="true" focusable="false"><svg width="12" height="12" viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="zone-header-text">
+      <h2 class="zone-big-title" id="zone1-title" data-cfg="planNameDisplay">State Expansion Plan (SEP)</h2>
+      <h2 class="zone-title" id="zone1-heading">Do any of these situations apply?</h2>
+    </div>
+  </div>
+  <div class="zone-sub">
+    Work requirements only apply to Medical Assistance and Emergency Medical
+    Assistance adults.
+  </div>
+
+  <div class="card-grid" role="group" aria-label="Non-expansion situations">
+    <div class="ck-card" id="s-age" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('age')" onkeydown="ckKey(event,'age')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am under 19 or 65 or older</div>
+      </div>
+    </div>
+    <div class="ck-card" id="s-medicare" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('medicare')" onkeydown="ckKey(event,'medicare')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am enrolled in or entitled to Medicare Part A or Part B</div>
+      </div>
+    </div>
+    <div class="ck-card" id="s-ssi" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('ssi')" onkeydown="ckKey(event,'ssi')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am a current or former SSI recipient</div>
+      </div>
+    </div>
+    <div class="ck-card" id="s-disability" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('disability')" onkeydown="ckKey(event,'disability')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am enrolled in Medical Assistance with a disability</div>
+      </div>
+    </div>
+    <div class="ck-card" id="s-pregnant" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('pregnant')" onkeydown="ckKey(event,'pregnant')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am pregnant or was pregnant in the last 12 months</div>
+      </div>
+    </div>
+    <div class="ck-card" id="s-foster" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('foster')" onkeydown="ckKey(event,'foster')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I am currently in foster care or under age 26 and
+        aged out of foster care</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE 2 -->
+<section class="zone" id="zone-2" aria-labelledby="zone2-heading">
+  <div class="zone-header">
+    <div class="zone-num" style="background:#E6F4EC;color:#1A6636" aria-hidden="true" focusable="false">2</div>
+    <div class="zone-complete-check" aria-hidden="true" focusable="false"><svg width="12" height="12" viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="zone-header-text">
+      <h2 class="zone-title" id="zone2-heading">Do any of these apply to you?</h2>
+    </div>
+  </div>
+  <div class="zone-sub">Some people are in a situation where they do not have
+    to meet work requirements. These are called specified exclusions. <strong>If any
+      of these apply, work requirements do not apply to this person.</strong>
+  </div>
+  <div class="card-grid" role="group" aria-label="Health-related exemptions">
+    <div class="hc-card" id="dis-indian" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-indian')" onkeydown="ckKey(event,'dis-indian',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am American Indian or Alaska
+            Native</div><div class="hc-sub">The person does not
+          need to be an enrolled Tribal member to qualify for this exclusion.</div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-parent" role="checkbox" aria-checked="false"
+      tabindex="0" onclick="toggleDis('dis-parent')" onkeydown="ckKey(event,'dis-parent',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am a parent, guardian, or caregiver of a
+          child under age 14 or a disabled individual</div><div class="hc-sub"></div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-vet" role="checkbox" aria-checked="false"
+      tabindex="0" onclick="toggleDis('dis-vet')" onkeydown="ckKey(event,'dis-vet',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am a veteran with a total disability</div><div class="hc-sub"></div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-frail" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-frail')" onkeydown="ckKey(event,'dis-frail',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am living with an ongoing physical or
+            mental health condition, or need temporary support while
+            recovering from an injury, surgery or accident</div>
+          <div class="hc-sub">
+            This includes those who <ul><li>are certified blind or disabled by the SSA
+                or the DHS State Medical Review Team (SMRT)</li><li>have a substance use
+                disorder</li><li>are living with a
+                serious, complex or chronic medical condition</li><li>have an
+                impairing mental disorder</li> <li> have a physical,
+          intellectual or developmental disorder that significantly impairs
+          the person’s ability to perform daily living routines</li><li> or
+          are getting regular
+          therapy or treatment.</li> 
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-mfip" role="checkbox" aria-checked="false"
+      tabindex="0" onclick="toggleDis('dis-mfip')" onkeydown="ckKey(event,'dis-mfip',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I receive Minnesota Family Investment
+            Program (MFIP) benefits, and am meeting MFIP work requirements</div>
+          <div class="hc-sub">
+            in a household that receives MFIP and compliant with work rules for that program
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-snap" role="checkbox" aria-checked="false"
+      tabindex="0" onclick="toggleDis('dis-snap')" onkeydown="ckKey(event,'dis-snap',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I receive Supplemental Nutrition Assistance
+          Program (SNAP) benefits, and am subject to SNAP work requirements</div>
+          <div class="hc-sub">
+            n a household that receives SNAP benefits and not exempt from work rules for that program
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-sud-tx" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-sud-tx')" onkeydown="ckKey(event,'dis-sud-tx',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am currently receiving treatment or help
+          for a drug or alcohol or substance use disorder</div>
+          <div class="hc-sub">
+            Participating in a drug or alcohol treatment and rehabilitation
+            program that is run by a private non-profit organization or
+            community mental health center
+        </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-jail" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-jail')" onkeydown="ckKey(event,'dis-jail',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am currently in jail or prison or was released from jail or prison in the last three months</div>
+          <div class="hc-sub">federal, state, county, city or Tribal jail, prison or correctional facility</div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-medical-care" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-medical-care')" onkeydown="ckKey(event,'dis-medical-care',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am currently receiving inpatient medical
+          services</div><div class="hc-sub"></div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="dis-medical-travel" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-medical-travel')" onkeydown="ckKey(event,'dis-medical-travel',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I need to travel outside of my community to
+          get medical services, or to help a dependent get medical services</div>
+          <div class="hc-sub">
+            for an extended period of time to get services not available
+            within your community
+          </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE 4 -->
+<section class="zone" id="zone-4" aria-labelledby="zone4-heading">
+  <div class="zone4-banner" id="zone4-banner" role="note">
+    <span class="zone4-banner-icon" aria-hidden="true" focusable="false">!</span>
+    <span>Based on the current selections, this person does not need to meet work requirements and can skip this section.</span>
+  </div>
+
+  <div class="zone-header">
+    <div class="zone-num" style="background:#FFF3E0;color:#7A4000" aria-hidden="true" focusable="false">4</div>
+    <div class="zone-complete-check" aria-hidden="true" focusable="false"><svg width="12" height="12" viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="zone-header-text">
+      <h2 class="zone-big-title" id="zone4-title">Already meeting work requirements</h2>
+      <h2 class="zone-title" id="zone4-heading">Already meeting work requirements</h2>
+    </div>
+  </div>
+  <div class="zone-sub">There are three ways to meet the Medicaid work requirement: meeting or exceeding a minimum household income threshold, being a student half-time or more, or reporting 80 hours of work activities in a month. Any one of these three is enough.</div>
+
+  <div class="step-block">
+    <div class="household-question-box">
+      <div class="household-badge">🏠 Household question</div>
+      <h3 class="step-title" id="income-q">Household income: Does this household make at least <span data-cfg="incomeThreshold">$580</span> in monthly income?</h3>
+      <div style="font-size:13px;color:#555;margin-bottom:0.5rem;line-height:1.5">Households making <span data-cfg="incomeThreshold">$580</span> or more count as meeting the work requirement, using MAGI household income calculations. Income includes all jobs, gig work, seasonal work, and unearned income such as unemployment. States will try to verify this income using wage data before asking for additional verification. Income from seasonal work can be averaged across 6 months.</div>
+      <div class="household-question-note">This is about the whole household's income, not just this person — you'll only need to answer it once, no matter how many household members you add.</div>
+      <div class="info-icon-row">
+        <span style="font-size:12px;color:#8a5a00;font-weight:600;display:none" id="inc-locked-label">Autofilled — based on your answer above</span>
+        <button type="button" class="info-icon-btn" id="inc-lock-info-btn" aria-expanded="false" aria-controls="inc-lock-info-panel" aria-label="Why is this answer autofilled?" onclick="toggleIncLockInfo(this)">i</button>
+      </div>
+      <div class="info-popover" id="inc-lock-info-panel" role="region" aria-label="Why this answer is autofilled">This answer is autofilled because it's already determined by the household income answer in the "Parent of a child under 18" question above. To change it, update that answer instead — this one will update automatically.</div>
+      <div class="card-grid" role="radiogroup" aria-labelledby="income-q">
+        <div class="inc-card" id="inc-yes" role="radio" aria-checked="false" tabindex="0" onclick="pickIncome('yes')" onkeydown="radioKey(event,pickIncome,'yes')">
+          <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="inc-radio-yes"></div>
+            <div><div class="inc-label">Yes — earned at least <span data-cfg="incomeThreshold">$580</span> this month, last month, or in at least one month since their last renewal</div><div class="inc-sub">This household is meeting the work requirement through income and does not need to report hours.</div></div>
+          </div>
+        </div>
+        <div class="inc-card" id="inc-no" role="radio" aria-checked="false" tabindex="0" onclick="pickIncome('no')" onkeydown="radioKey(event,pickIncome,'no')">
+          <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="inc-radio-no"></div>
+            <div><div class="inc-label">No — earns below <span data-cfg="incomeThreshold">$580</span> per month or monthly income is unknown</div><div class="inc-sub">This person will need to meet work requirements through work activities or school.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>  </div>
+
+  <div class="step-block">
+    <h3 class="step-title" id="student-q">Student status: Is this person enrolled in a college, vocational, or GED equivalent program?</h3>
+    <div style="font-size:13px;color:#555;margin-bottom:0.75rem;line-height:1.5">Students enrolled at least half-time meet the work requirement. The number of hours considered as half-time enrollment is determined by each school or program. Part-time student hours can count towards the 80-hour requirement.</div>
+    <div class="card-grid" role="radiogroup" aria-labelledby="student-q">
+      <div class="inc-card" id="student-half" role="radio" aria-checked="false" tabindex="0" onclick="pickStudent('half')" onkeydown="radioKey(event,pickStudent,'half')">
+        <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="student-radio-half"></div>
+          <div><div class="inc-label">Yes — enrolled at least half-time</div><div class="inc-sub">Being a student at least half-time counts as meeting the work requirement. States will try to verify this using enrollment records before asking for more information.</div></div>
+        </div>
+      </div>
+      <div class="inc-card" id="student-no" role="radio" aria-checked="false" tabindex="0" onclick="pickStudent('no')" onkeydown="radioKey(event,pickStudent,'no')">
+        <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="student-radio-no"></div>
+          <div><div class="inc-label">Not currently enrolled or enrolled less than half-time</div><div class="inc-sub">This person will need to meet work requirements through work activities or the income threshold. Part-time student hours can count toward the 80-hour requirement for work activities (see qualifying activities below).</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <h3 class="step-title" id="activities-q">Qualifying activities: Is this person already doing at least 80 hours of qualifying activities per month?</h3>
+    <div style="font-size:13px;color:#555;margin-bottom:0.75rem;line-height:1.5">Activities can be combined to reach 80 hours. Select each one that applies.</div>
+    <div class="card-grid" role="group" aria-labelledby="activities-q">
+      <div class="act-card" id="act-job" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-job',this)" onkeydown="actKey(event,'act-job',this)">
+        <div class="act-title">A job, internship, or gig work</div>
+        <div class="act-detail">Working people should report all work on their application or renewal. The state will try to verify automatically, no additional proof is needed unless requested by the state.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-job">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-job" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-job',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-self" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-self',this)" onkeydown="actKey(event,'act-self',this)">
+        <div class="act-title">Self-employment</div>
+        <div class="act-detail">Self-employed people should report all self-employment on their application or renewal. The state will try to verify automatically, but additional documentation such as bank statements, invoices, or a self-attestation form may be requested in a verification letter.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-self">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-self" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-self',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-unpaid" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-unpaid',this)" onkeydown="actKey(event,'act-unpaid',this)">
+        <div class="act-title">Unpaid work</div>
+        <div class="act-detail">Unpaid work includes work done in exchange for goods or services (sometimes called work "in-kind"). People doing unpaid work should report hours on their application or renewal.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-unpaid">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-unpaid" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-unpaid',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-workprog" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-workprog',this)" onkeydown="actKey(event,'act-workprog',this)">
+        <div class="act-title">Work program</div>
+        <div class="act-detail">Work programs include state-run programs like <span data-cfg="workProgramExample">SNAP employment and training</span>. People in a work program should report the program on their application or renewal. Participation records from the program usually count as verification, if requested in a verification letter.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-workprog">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-workprog" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-workprog',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-volunteer" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-volunteer',this)" onkeydown="actKey(event,'act-volunteer',this)">
+        <div class="act-title">Volunteering or community service</div>
+        <div class="act-detail">Community service includes volunteering with a non-profit, school, emergency relief organization, or other organization. Volunteers should report their hours on their application or renewal.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-volunteer">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-volunteer" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-volunteer',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-school" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-school',this)" onkeydown="actKey(event,'act-school',this)">
+        <div class="act-title">Part-time school or vocational program</div>
+        <div class="act-detail">For part-time students, 1 credit hour equals 13 work activity hours per month. For programs that do not use credit hours, any hours spent in class and participating in educational activities count (such as training, lab work, etc.). Students should report their student status on their application or renewal. Enrollment records can typically serve as verification, if requested in a verification letter.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-school">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-school" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-school',this.value)"></div>
+      </div>
+      <div class="act-card" id="act-caregiving" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-caregiving',this)" onkeydown="actKey(event,'act-caregiving',this)">
+        <div class="act-title">Caregiving</div>
+        <div class="act-detail">Caregivers of children under 14 or caregivers of people who need help with daily activities can count their caregiving hours. Caregivers should report their hours on their application or renewal.</div>
+        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-caregiving">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-caregiving" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-caregiving',this.value)"></div>
+      </div>
+      <div class="act-card none-card" id="act-none" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-none',this)" onkeydown="actKey(event,'act-none',this)">
+        <div class="act-title" style="color:#555">Not currently completing any work activities</div>
+      </div>
+    </div>
+    <div class="act-total-row" id="act-total-row"><span>Total hours</span><span><span id="act-total-count">0</span> out of 80</span></div>
+    <div class="divider"></div>
+    <div class="note"><strong style="font-weight:600">On verification:</strong> States check wage data and other existing data records first. People may only need to provide proof if the state can't verify information automatically. It may help to have records available when possible such as pay stubs, class schedules, or letters from organizations they volunteer with.</div>
+  </div>
+</section>
+
+</div>
+
+<!-- STICKY SUMMARY PANEL -->
+<div class="summary-col">
+  <div class="summary-panel">
+    <h2 class="summary-title" id="summary-panel-title">
+      Your summary
+      <span class="session-saved-dot" id="session-saved-dot" title="Session auto-saved" aria-hidden="true" focusable="false"></span>
+    </h2>
+    <div class="summary-empty" id="summary-empty">Selections will appear here as you work through the guide.</div>
+    <div id="summary-content" style="display:none" aria-live="polite" aria-atomic="false">
+      <div id="sum-situation" class="summary-section" style="display:none">
+        <div class="summary-section-label">Situation</div>
+        <div id="sum-situation-items"></div>
+      </div>
+      <div class="sum-verdict" id="sum-verdict">
+        <div class="summary-section-label">Status</div>
+        <div id="sum-verdict-content"></div>
+      </div>
+      <div id="sum-verdict-card" style="display:none"></div>
+    </div>
+    <button class="clear-btn-sum" id="clear-btn-sum" onclick="resetCurrent()">Clear Person</button>
+  </div><!-- end summary-panel -->
+</div><!-- end summary-col -->
+
+</div>
+
+
+<script>
+(function(){
+var CONFIG={
+  stateName:"Minnesota",
+  agencyName:"DHS",
+  agencyFullName:"Minnesota Department of Human Services",
+  planName:"Medical Assistance",
+  portalName:"State portal",
+  portalUrl:"https://cms.gov","portalUrlShort":"cms.gov",
+  links: {
+    workReqInfo:"https://mn.gov/dhs/federalchanges/work-requirements/",
+    medicaidGeneral:"https://mn.gov/dhs/health-care/medical-assistance/"
+  },
+  planAcronym:"MA",
+  implementationDate:"January 2027",
+  selfAttestationAllowed:true,
+  foodProgramName:"SNAP",
+  cashProgramName:"TANF",
+  workProgramExample:"SNAP employment and training",
+  incomeThreshold:"$580",
+  fplPct:138,
+  fplExample2:"$11,686",
+  fplExample4:"$17,820",
+  colors:{
+    primary:"#1d70b8",
+    primaryTint:"#edf4f9",
+    primaryDark:"#003058",
+    primaryDarkHover:"#194971"
+  },
+  content:{
+    noSelections:"No information entered for this person yet. Go back and work through the guide to see their summary here.",
+    overview:"Starting in <strong>{implementationDate}</strong>, if you are on the {plan} you will need to report that you are meeting work requirements or that you are exempt when you apply for Medicaid and/or renew your benefits. The steps below will help you prepare.",
+    introBanner:"<strong>Important:</strong> The results on this page are for informational and planning purposes only.<ul><li>This is not a Medicaid determination or an application.</li><li>This is not proof and cannot be used as proof when applying or renewing Medicaid benefits.</li><li>To officially apply for or renew Medicaid coverage, you must contact the {agencyFull} or log into {portal}: <a href=\"{portalUrl}\" target=\"_blank\" rel=\"noopener noreferrer\">{portalUrlShort}</a>.</li></ul>",
+    footer:"For more details about Medicaid work requirements, visit {agency}’ {plan} website: <a href=\"{workReqUrl}\" target=\"_blank\" rel=\"noopener noreferrer\">{workReqUrlShort}</a>. For more information about general eligibility, visit {agency}’ Medicaid website: <a href=\"{medicaidUrl}\" target=\"_blank\" rel=\"noopener noreferrer\">{medicaidUrlShort}</a>.",
+    expansionCheckIntro:"To check if someone has {planAcronym} coverage they can:",
+    expansionCheckList:["Visit mnsure.org/help/find-assister."],
+    verdictLabel:{
+      nonexp:"Work requirements likely do not apply to this person",
+      exempt:"Exempt from work requirements.",
+      income:"This person is meeting work requirements through household income.",
+      student:"This person is meeting work requirements through student status.",
+      incomestudent:"This person is meeting work requirements through household income and student status.",
+      report:"This person must meet the work requirement.",
+      activities:"This person is meeting work requirements through 80 hours or more of qualifying activities."
+    },
+    verdictSubNote:{
+      nonexp:"",
+      exempt:"This person qualifies for an exemption and does not need to meet the work requirement. They should report all applicable exemptions to {agency}.",
+      income:"The state will use data they have to verify income — they should ensure they've reported all income to {agency}.",
+      student:"Being enrolled at least half-time (college, vocational, or GED equivalent) satisfies the requirement. This person should report their student status to {agency}.",
+      incomestudent:"The state will use data they have to verify information — this person should ensure they've reported their income and student status to {agency}.",
+      report:"People can meet the work requirement by: meeting a household income threshold, being a student, or reporting 80 hours of work activities in a month.",
+      activities:"See qualifying activities for what counts toward the 80-hour requirement."
+    },
+    badgeLabel:{
+      nonexp:"Work requirements likely do not apply",
+      exempt:"Exempt from work requirements",
+      income:"Meeting work requirements through income",
+      student:"Meeting work requirements through school enrollment",
+      incomestudent:"Meeting work requirements through income and school enrollment",
+      report:"Not currently meeting work requirements",
+      activities:"Meeting work requirements through qualifying activities"
+    },
+    whatThisMeans:{
+      nonexp:"{name} is not affected by the new work requirement. They do not need to take any action related to work requirements.",
+      exempt:"{name} qualifies for an exemption from the work requirement. This means they do not need to meet the new work requirement — but they will need to make sure {agency} knows about the reason(s) for their exemption.",
+      income:"{name}'s household earns enough that they are already meeting the work requirement through household income. In most cases, the state will verify this automatically using wage records.",
+      student:"{name} is enrolled in school at least half-time, which counts as meeting the work requirement on its own. Enrollment records are typically used as verification — but they will need to make sure {agency} knows about their enrollment.",
+      incomestudent:"{name} is enrolled in school at least half-time, which counts as meeting the work requirement on its own. {name}'s household also earns enough that they are meeting the work requirement through household income. In most cases, the state will try to verify this information automatically — but they will need to make sure {agency} knows about their income and enrollment.",
+      report:"{name} is not currently meeting the work requirements and will need to show that they have an exemption or are meeting the requirements in order to keep their coverage.",
+      activities:"{name} is completing at least 80 hours of work activities, which counts as meeting the work requirement. They should report their activities and hours to {agency}."
+    },
+    steps:{
+      nonexp:[
+        {
+          title:"No action needed right now",
+          body:"{name} should continue to renew coverage as usual. The work requirement does not apply to {name} because they are{reasonsList}"
+        },
+        {
+          title:"Report all changes to {agency}",
+          body:"If {name}'s situation changes — for example, if they turn 19 or get a new job — report a change in {portal} or by contacting a local {agency} office."
+        }
+      ],
+      exempt:[
+        {
+          title:"Report exemptions to {agency}",
+          body:"Starting {implementationDate}, {name} will need to let {agency} know on their application or renewals that they are exempt because they are{exemptionList}"
+        },
+        {
+          title:"Keep records if possible",
+          body:"{name} can self-attest to exemptions right now — they don't need to submit additional documents. But keeping any available documentation (like a letter from a doctor or proof of caregiving) can help if {agency} asks for more information."
+        }
+      ],
+      income:[
+        {
+          title:"Report income at application or renewal",
+          body:"Because {name}'s household earns at or above the income threshold, the state will likely verify this automatically using wage records. {name} should report all work and income on their application or renewals."
+        },
+        {
+          title:"Watch for notices from {agency}",
+          body:"If the state cannot verify income automatically, they may send a notice asking for proof around the time of renewal. Keep recent pay stubs or bank statements handy just in case."
+        }
+      ],
+      student:[
+        {
+          title:"Report student status at application or renewal",
+          body:"Being enrolled in a college, vocational or GED program at least half-time satisfies the work requirement on its own. {name} will need to let {agency} know they are in school on their application or renewals. The state will try to verify this automatically using enrollment records."
+        },
+        {
+          title:"Keep proof of enrollment",
+          body:"{name} should save a copy of their class schedule or an enrollment letter from their school each semester. If {agency} asks for verification, this is what they'll need."
+        },
+        {
+          title:"Report if enrollment changes",
+          body:"If {name} drops below half-time or leaves school, they will need to start reporting at least 80 hours of work activities per month (part-time student hours can count) or check whether an exemption applies."
+        }
+      ],
+      incomestudent:[
+        {
+          title:"Report student status and income at application or renewal",
+          body:"Being enrolled in a college, vocational or GED program at least half-time satisfies the work requirement on its own. {name} will need to let {agency} know they are in school on their application or renewals. {name} should also report all work and income on their application or renewals. The state will try to verify this automatically using wage and enrollment records."
+        },
+        {
+          title:"Watch for notices from {agency} and keep proof of enrollment",
+          body:"If the state cannot verify information automatically, they may send a notice asking for proof around the time of renewal. Keep recent pay stubs, bank statements, class schedules, and/or enrollment letters handy just in case."
+        },
+        {
+          title:"Report if enrollment changes",
+          body:"If {name}'s enrollment changes — for example, if they drop below half-time or leave school — they should report it to {agency}."
+        }
+      ],
+      report:[
+        {
+          title:"Meet work requirements",
+          body:"Starting {implementationDate}, {name} will need to show that they have an exemption or are meeting work requirements to keep their Medicaid coverage. There are three ways to meet the Medicaid work requirement, any one of these three is enough:<ul><li>Meeting or exceeding a household income threshold ({incomeThreshold} or more per month),</li><li>Being a student half-time or more, or</li><li>Reporting 80 hours of work activities in a month, such as working (including self-employment and gig work), going to school, unpaid work, job training programs, volunteering or community service, caregiving, or a combination of these.</li></ul>"
+        },
+        {
+          title:"Report hours at application or renewal",
+          body:"{name} will need to report their exemption or show they've met the requirement in the month they apply or the month before they apply. If they're already receiving Medicaid, they'll need to show this for one of the months since their last renewal."
+        },
+        {
+          title:"Keep proof of activities",
+          body:"{name} should save pay stubs, bank statements, class schedules, or letters from organizations they volunteer with. The state checks wage records automatically first — {name} may only need to provide proof if the state cannot verify their activities on their own."
+        }
+      ],
+      activities:[
+        {
+          title:"Report hours at application or renewal",
+          body:"Starting {implementationDate}, {name} will need to show they did at least 80 hours of work activities in the month they apply or the month before they apply. If they're already receiving Medicaid, they'll need to show this for one of the months since their last renewal.{activityList}"
+        },
+        {
+          title:"Keep proof of activities",
+          body:"{name} should save pay stubs, bank statements, class schedules, or letters from organizations they volunteer with. The state checks data records automatically first — {name} may only need to provide proof if the state cannot verify their activities on their own."
+        }
+      ]
+    }
+  }
+};
+function fill(tpl,vars){
+  return String(tpl).replace(/\{(\w+)\}/g,function(m,k){return (vars&&vars[k]!=null)?vars[k]:'';});
+}
+function baseVars(name){
+  return {
+    name:name||'This person',
+    agency:CONFIG.agencyName,
+    agencyFull:CONFIG.agencyFullName,
+    plan:CONFIG.planNameDisplay,
+    portal:CONFIG.portalName,
+    portalUrl:CONFIG.portalUrl,
+    portalUrlShort:CONFIG.portalUrlShort,
+    workReqUrl:CONFIG.links.workReqInfo,
+    workReqUrlShort:CONFIG.links.workReqInfo.replace(/^https?:\/\//,''),
+    medicaidUrl:CONFIG.links.medicaidGeneral,
+    medicaidUrlShort:CONFIG.links.medicaidGeneral.replace(/^https?:\/\//,''),
+    incomeThreshold:CONFIG.incomeThreshold,
+    planAcronym:CONFIG.planAcronym,
+    implementationDate:CONFIG.implementationDate
+  };
+}
+function applyBrandColors(){
+  var r=document.documentElement.style;
+  r.setProperty('--c-primary',CONFIG.colors.primary);
+  r.setProperty('--c-primary-tint',CONFIG.colors.primaryTint);
+  r.setProperty('--c-primary-dark',CONFIG.colors.primaryDark);
+  r.setProperty('--c-primary-dark-hover',CONFIG.colors.primaryDarkHover);
+}
+
+
+window.openResetConfirm=function(){
+  document.getElementById('confirm-modal-overlay').classList.add('open');
+};
+window.closeResetConfirm=function(){
+  document.getElementById('confirm-modal-overlay').classList.remove('open');
+};
+window.confirmResetEverything=function(){
+  closeResetConfirm();
+  //TODO: clear all the checked states and clear the conclusion
+  document.querySelectorAll('.ck-card,.hc-card').forEach(function(c){c.classList.remove('selected');c.setAttribute('aria-checked','false');});
+  updateSummary(null);
+};
+
+// key press for check
+window.ckKey=function(e,key,type){
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();
+    if(type==='dis') toggleDis(key);
+    else if(type==='other') toggleOther(key);
+
+    else toggleSit(key);
+  }
+};
+
+function getCurrentLiveState(){
+  var sitArr=[],disArr=[],otherArr=[];
+  ['s-age','s-ssi','s-pregnant','s-medicare','s-foster','s-disability'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))sitArr.push(id.replace('s-',''));});
+  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))disArr.push(id);});
+  // ['e-parent','e-caregiver','e-vet','e-aian','e-snap','e-incarcerated'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))otherArr.push(id);});
+  return{sitSet:sitArr,disSet:disArr,otherSet:otherArr};
+}
+
+var sitContent={
+  age:{label:'Under 19 or 65 or older',detail:'The new work requirement only applies to adults between 19 and 64. Since this person is outside that age range, the new Medicaid work requirement doesn\'t apply.'},
+  ssi:{label:'SSI recipient',detail:'Because this person receives or has received SSI or SSDI, the new Medicaid work requirement doesn\'t apply.'},
+  pregnant:{label:'Pregnant or recently pregnant',detail:'Based on your response, work requirements likely do not apply to you because you are pregnant or were pregnant in the last 12 months.'},
+  medicare:{label:'Medicare Part A or Part B',detail:'Because this person has Medicare coverage, the new Medicaid work requirement does not apply to them.'},
+  disability:{label:'MA with disability',detail:'work requirements likely do not apply to you.'},
+  foster:{label:'Foster care',detail:'work requirements likely do not apply to you because you are in foster care or are under age 26 and aged out of foster care. Former foster care youth between the ages of 21 to 25 who were in foster care at age 18 are not subject to work requirements.'},
+};
+
+var exemptContent={
+  'dis-indian':{
+    label:'American Indian or Alaska Native',
+    detail:'You may be excluded from work requirements because you are American Indian or Alaska Native. Visit the AI/AN webpage for more information.'
+  },
+  'dis-parent':{
+    label:'Caregiver',
+    detail:'You may be excluded from work requirements because you are a parent, guardian, caretaker relative, or family caregiver to a child under 14 or to a disabled individual. Visit the for more information.'
+  },
+  'dis-vet':{
+    label:'Veteran',
+    detail:'You may be excluded from work requirements because you are a veteran with a total disability. '
+  },
+  'dis-frail':{
+    label:'Medically frail',
+    detail:'You may be excluded from work requirements because you could meet the definition of medically frail. Visit the medical frailty webpage for more information.'
+  },
+  'dis-sud-tx':{
+    label:'In a treatment program for a drug or alcohol disorder',
+    detail:'You may be excluded from work requirements because you participate in a drug or alcohol treatment and rehabilitation program.'
+  },
+  'dis-snap':{
+    label:'SNAP',
+    detail:'You may not need to meet work requirements because they are part of a household that gets Supplemental Nutrition Assistance Program (SNAP) benefits and are subject to SNAP work requirements.'
+  },
+  'dis-mfip':{
+    label:'MFIP',
+    detail:'You may not need to meet work requirements because you are already meeting work requirements for the Minnesota Family Investment Program (MFIP)'
+  },
+  'dis-jail':{
+    label:'Jail or prison',
+    detail:'You may be excluded from work requirements because you are currently in jail or prison, or released from jail or prison within the last three months. '
+  },
+  'dis-medical-travel':{
+    label:'Traveling an hour or more to get medical care',
+    detail:'This individual likely is not subject to work requirements because people who have experienced certain specific challenging circumstances related to access to health care services are not subject to the requirements.'
+  },
+  'dis-medical-care':{
+    label:'Receiving medical care',
+    detail:'This individual likely is not subject to work requirements because people who have experienced certain specific challenging circumstances related to access to health care services are not subject to the requirements.'
+  },
+
+  //'e-parent':{label:CONFIG.parentPathway==='B'?'Parent or caregiver of a child under 14':'A caregiver of a child under 14',detail:'Includes relatives, household members, or other people providing at least 80 hours of care per month.'},
+  //'e-caregiver':{label:'A caregiver of someone who needs help with daily activities',detail:'Includes caring for people who are disabled or older adults.'},
+  //'e-vet':{label:'A disabled veteran',detail:'Must have a 100% disability rating from the VA.'},
+  //'e-aian':{label:'American Indian or Alaska Native (AI/AN)',detail:'American Indian or Alaska Natives, including individuals eligible for Indian Health Service coverage are exempt.'},
+  //'e-snap-snap-meets':{label:'Receiving '+CONFIG.foodProgramName+' \u2014 already required to meet '+CONFIG.foodProgramName+' work requirements',detail:'People who are receiving '+CONFIG.foodProgramName+' and required to meet the '+CONFIG.foodProgramName+' work requirements are exempt from Medicaid work requirements.'},
+  //'e-snap-snap-exempt':{label:'Receiving '+CONFIG.foodProgramName+' \u2014 exempt from '+CONFIG.foodProgramName+' work requirements',detail:'People who are exempt from '+CONFIG.foodProgramName+' work requirements are not automatically exempt from Medicaid work requirements.'},
+  //'e-snap-tanf-meets':{label:'Receiving '+CONFIG.cashProgramName+' \u2014 already required to meet '+CONFIG.cashProgramName+' work requirements',detail:'People who must already meet '+CONFIG.cashProgramName+' (cash assistance) work requirements are exempt from Medicaid work requirements.'},
+  //'e-incarcerated':{label:'In jail or prison now or in the past 3 months',detail:'People in jail or prison or those released in the last 3 months are exempt.'}
+};
+
+function makeSumItem(dotCls,key,label,detail,open){
+  var k=key.replace(/[^a-z0-9]/gi,'-'),o=open?' open':'';
+  return '<div class="sum-item"><button class="sum-item-header" aria-expanded="'+(open?'true':'false')+'" onclick="toggleSumItem(\''+k+'\')"><div class="summary-dot '+dotCls+'" aria-hidden="true" style="margin-top:4px"></div><span class="sum-item-label">'+label+'</span><span class="sum-item-arrow'+o+'" id="arr-'+k+'" aria-hidden="true" focusable="false">&#9660;</span></button><div class="sum-item-detail'+o+'" id="det-'+k+'">'+detail+'</div></div>';
+}
+window.toggleSumItem=function(key){var d=document.getElementById('det-'+key),a=document.getElementById('arr-'+key);if(!d||!a)return;var o=d.classList.contains('open');d.classList.toggle('open',!o);a.classList.toggle('open',!o);};
+
+function getVerdictForState(s){
+  var sitArr=s.sitSet||[],disArr=s.disSet||[],otherArr=s.otherSet||[];
+  if(['age','ssi','pregnant','medicare','foster','disability'].some(function(k){return sitArr.indexOf(k)>-1;}))
+    return{code:'nonexp',label:CONFIG.content.verdictLabel.nonexp,color:'#555'};
+  return null;
+}
+
+function updateVerdictCard(v){
+  var card=document.getElementById('sum-verdict-card'),old=document.getElementById('sum-verdict');
+  if(!v){card.style.display='none';old.style.display='none';return;}
+  old.style.display='none';
+  var body=fill(CONFIG.content.verdictSubNote[v.code]||'',baseVars());
+  card.className='sum-verdict-card vc-'+v.code;card.style.display='block';
+  card.innerHTML='<div class="vc-label-row"><div class="vc-dot" style="background:'+v.color+'" aria-hidden="true" focusable="false"></div><div class="vc-label" style="color:'+v.color+'">'+v.label+'</div></div>'+(body?'<div class="vc-body">'+body+'</div>':'');
+}
+
+function updateSummary(lastKey){
+  var hasAny=false,s=getCurrentLiveState();html='';
+  ['age','ssi','pregnant','medicare','disability','foster'].forEach(function(k){
+    if (s.sitSet.indexOf(k)>-1) {
+      var c=sitContent[k];
+      html+=makeSumItem('summary-dot-blue','sit-'+k,c.label,c.detail,true);
+    }
+  });
+
+  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-mfip','dis-snap','dis-sud-tx','dis-jail','dis-medical-travel','dis-medical-care','e-caregiver','e-vet','e-aian','e-incarcerated'].forEach(function(k){
+    if(s.disSet.indexOf(k)>-1||s.otherSet.indexOf(k)>-1){
+      var c=exemptContent[k];
+      html+=makeSumItem('summary-dot-green','ex-'+k,c.label,c.detail,lastKey==='ex-'+k);
+    }
+  });
+
+  if (html) {
+    hasAny=true;
+    document.getElementById('sum-situation').style.display='block';
+    document.getElementById('sum-situation-items').innerHTML=html;
+  }
+  else document.getElementById('sum-situation').style.display='none';
+
+  var v=getVerdictForState(s);
+  updateVerdictCard(v);
+  if (v) hasAny=true;
+  if (hasAny) {
+    document.getElementById('summary-empty').style.display='none';
+    document.getElementById('summary-content').style.display='block';
+    document.getElementById('clear-btn-sum').style.display='inline-block';
+  }
+  else {
+    document.getElementById('summary-empty').style.display='block';
+    document.getElementById('summary-content').style.display='none';
+    document.getElementById('clear-btn-sum').style.display='none';
+  }
+  //updateAllZoneCompletion();updateZone4Banner();
+  //if(typeof updateMobileFabBadge==='function')updateMobileFabBadge();
+}
+
+
+// toggle situation
+window.toggleSit=function(key){
+  var el=document.getElementById('s-' + key);
+  el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+  updateSummary(el.classList.contains('selected')?'sit-'+key:null);
+};
+
+//toggle exemption
+window.toggleDis=function(id){
+  var el=document.getElementById(id);el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+  updateSummary(el.classList.contains('selected')?'ex-'+id:null);
+};
+
+// close modal on overlay click (outside the dialog) or Escape key
+document.getElementById('confirm-modal-overlay').addEventListener('click',function(e){if(e.target===this)closeResetConfirm();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeResetConfirm();});
+
+applyBrandColors();
+
+})();
+</script>
 
 </html>

@@ -357,7 +357,6 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
       <li><a href="https://mn.gov/dhs/federalchanges/work-requirements">Learn more about the new federal Medicaid work requirements</a>.</li>
     </ul>
   </div>
-  <button class="reset-all-btn" id="reset-all-btn" onclick="openResetConfirm()">Clear all</button>
 </div>
 
 <div class="confirm-modal-overlay" id="confirm-modal-overlay" role="presentation">
@@ -657,7 +656,10 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
       Your summary
       <span class="session-saved-dot" id="session-saved-dot" title="Session auto-saved" aria-hidden="true" focusable="false"></span>
     </h2>
-    <div class="summary-empty" id="summary-empty">Selections will appear here as you work through the guide.</div>
+    <div class="summary-empty" id="summary-empty">Based on your response, work
+    requirements may apply to you. You may need to take action to keep
+    your coverage. Go to the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements page</a> to learn what you may need
+    to do before your next renewal.</div>
     <div id="summary-content" style="display:none" aria-live="polite" aria-atomic="false">
       <div id="sum-situation" class="summary-section" style="display:none">
         <div class="summary-section-label">Situation</div>
@@ -669,10 +671,37 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
       </div>
       <div id="sum-verdict-card" style="display:none"></div>
     </div>
-    <button class="clear-btn-sum" id="clear-btn-sum" onclick="resetCurrent()">Clear Person</button>
+    <button class="clear-btn-sum" id="clear-btn-sum" onclick="openResetConfirm()">Start over</button>
   </div><!-- end summary-panel -->
 </div><!-- end summary-col -->
 
+</div>
+
+<!-- MOBILE FAB -->
+<button class="mobile-fab" id="mobile-fab" onclick="openMobileSummary()" aria-label="View your summary" aria-controls="mobile-summary-drawer" aria-expanded="false">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="2" rx="1" fill="white"/><rect x="2" y="7" width="8" height="2" rx="1" fill="white"/><rect x="2" y="12" width="10" height="2" rx="1" fill="white"/></svg>
+  Summary
+  <span class="mobile-fab-badge" id="mobile-fab-badge" aria-hidden="true">0</span>
+</button>
+
+<!-- MOBILE SUMMARY DRAWER -->
+<div class="mobile-summary-overlay" id="mobile-summary-overlay" onclick="closeMobileSummary()"></div>
+<div class="mobile-summary-drawer" id="mobile-summary-drawer" role="dialog" aria-modal="true" aria-labelledby="mobile-drawer-title">
+  <div class="mobile-drawer-handle" aria-hidden="true"></div>
+  <div class="mobile-drawer-header">
+    <h2 class="mobile-drawer-title" id="mobile-drawer-title">Your summary</h2>
+    <button class="mobile-drawer-close" onclick="closeMobileSummary()" aria-label="Close summary">&times;</button>
+  </div>
+  <div class="mobile-drawer-body" id="mobile-drawer-body">
+    <!-- Summary content mirrored here by JS -->
+  </div>
+  <div class="mobile-drawer-footer">
+    <button class="mobile-drawer-get-btn" onclick="closeMobileSummary();openTakehome()">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="2" rx="1" fill="white"/><rect x="2" y="7" width="8" height="2" rx="1" fill="white"/><rect x="2" y="12" width="10" height="2" rx="1" fill="white"/></svg>
+      Get summary and next steps
+    </button>
+    <button id="clear-btn-mobile" style="display:none;margin-top:0.6rem;font-size:13px;color:#767676;cursor:pointer;border:none;background:none;padding:0;text-decoration:underline;font-family:inherit;width:100%;text-align:center" onclick="resetCurrent();closeMobileSummary()">Clear Person</button>
+  </div>
 </div>
 
 
@@ -720,7 +749,7 @@ var CONFIG={
     verdictSubNote:{
       nonexp:"",
       exempt:"This person qualifies for an exemption and does not need to meet the work requirement. They should report all applicable exemptions to {agency}.",
-      meets:"you may already be doing what is needed to get or keep your Medical Assistance coverage.  Make sure that your contact information is up to date. You should continue to submit necessary paperwork and responses to requests for information from your County or Tribal agency or from the Department of Human Services.  ",
+      meets:"Make sure that your contact information is up to date. You should continue to submit necessary paperwork and responses to requests for information from your County or Tribal agency or from the Department of Human Services.  ",
       report:"People can meet the work requirement by: meeting a household income threshold, being a student, or reporting 80 hours of work activities in a month.",
     },
     badgeLabel:{
@@ -867,7 +896,7 @@ window.confirmResetEverything=function(){
   closeResetConfirm();
   //TODO: clear all the checked states and clear the conclusion
   document.querySelectorAll('.ck-card,.hc-card').forEach(function(c){c.classList.remove('selected');c.setAttribute('aria-checked','false');});
-  updateSummary(null);
+  updateSummary(null);updateMobileFabBadge();
 };
 
 // key press for check
@@ -898,7 +927,7 @@ var sitContent={
   ssi:{label:'SSI recipient',detail:'Because this person receives or has received SSI or SSDI, the new Medicaid work requirement doesn\'t apply.'},
   pregnant:{label:'Pregnant or recently pregnant',detail:'Based on your response, work requirements likely do not apply to you because you are pregnant or were pregnant in the last 12 months.'},
   medicare:{label:'Medicare Part A or Part B',detail:'Because this person has Medicare coverage, the new Medicaid work requirement does not apply to them.'},
-  disability:{label:'MA with disability',detail:'work requirements likely do not apply to you.'},
+  disability:{label:'MA with disability',detail:''},
   foster:{label:'Foster care',detail:'work requirements likely do not apply to you because you are in foster care or are under age 26 and aged out of foster care. Former foster care youth between the ages of 21 to 25 who were in foster care at age 18 are not subject to work requirements.'},
 };
 
@@ -943,15 +972,6 @@ var exemptContent={
     label:'Receiving medical care',
     detail:'This individual likely is not subject to work requirements because people who have experienced certain specific challenging circumstances related to access to health care services are not subject to the requirements.'
   },
-
-  //'e-parent':{label:CONFIG.parentPathway==='B'?'Parent or caregiver of a child under 14':'A caregiver of a child under 14',detail:'Includes relatives, household members, or other people providing at least 80 hours of care per month.'},
-  //'e-caregiver':{label:'A caregiver of someone who needs help with daily activities',detail:'Includes caring for people who are disabled or older adults.'},
-  //'e-vet':{label:'A disabled veteran',detail:'Must have a 100% disability rating from the VA.'},
-  //'e-aian':{label:'American Indian or Alaska Native (AI/AN)',detail:'American Indian or Alaska Natives, including individuals eligible for Indian Health Service coverage are exempt.'},
-  //'e-snap-snap-meets':{label:'Receiving '+CONFIG.foodProgramName+' \u2014 already required to meet '+CONFIG.foodProgramName+' work requirements',detail:'People who are receiving '+CONFIG.foodProgramName+' and required to meet the '+CONFIG.foodProgramName+' work requirements are exempt from Medicaid work requirements.'},
-  //'e-snap-snap-exempt':{label:'Receiving '+CONFIG.foodProgramName+' \u2014 exempt from '+CONFIG.foodProgramName+' work requirements',detail:'People who are exempt from '+CONFIG.foodProgramName+' work requirements are not automatically exempt from Medicaid work requirements.'},
-  //'e-snap-tanf-meets':{label:'Receiving '+CONFIG.cashProgramName+' \u2014 already required to meet '+CONFIG.cashProgramName+' work requirements',detail:'People who must already meet '+CONFIG.cashProgramName+' (cash assistance) work requirements are exempt from Medicaid work requirements.'},
-  //'e-incarcerated':{label:'In jail or prison now or in the past 3 months',detail:'People in jail or prison or those released in the last 3 months are exempt.'}
 };
 
 function makeSumItem(dotCls,key,label,detail,open){
@@ -1005,7 +1025,6 @@ function updateSummary(lastKey){
   else document.getElementById('sum-situation').style.display='none';
 
   var v=getVerdictForState(s);
-  console.log(v);
   updateVerdictCard(v);
   if (v) {
     document.getElementById('summary-empty').style.display='none';
@@ -1018,8 +1037,68 @@ function updateSummary(lastKey){
     document.getElementById('clear-btn-sum').style.display='none';
   }
   updateZone4Banner();
-  //if(typeof updateMobileFabBadge==='function')updateMobileFabBadge();
+  if(typeof updateMobileFabBadge==='function')updateMobileFabBadge();
 }
+
+// ── MOBILE SUMMARY DRAWER ────────────────────────────────────────────────────
+function updateMobileFabBadge(){
+  var badge=document.getElementById('mobile-fab-badge');
+  var fab=document.getElementById('mobile-fab');
+  if(!badge||!fab)return;
+  var s=getCurrentLiveState();
+  var count=(s.sitSet||[]).length+(s.disSet||[]).length+(s.reqSet||[]).length;
+  badge.textContent=count;
+  badge.style.display=count>0?'flex':'none';
+  fab.setAttribute('aria-label',count>0?'View your summary ('+count+' selections)':'View your summary');
+}
+function syncMobileDrawer(){
+  var body=document.getElementById('mobile-drawer-body');
+  if(!body)return;
+  var src=document.getElementById('summary-panel-title');
+  var title=document.getElementById('mobile-drawer-title');
+  if(src&&title)title.textContent=src.textContent.replace(/\s+/g,' ').trim();
+  var panel=document.getElementById('summary-content');
+  var empty=document.getElementById('summary-empty');
+  body.innerHTML='';
+  if(empty&&empty.style.display!=='none'){
+    var e=document.createElement('div');e.className='summary-empty';e.style.fontStyle='italic';e.style.fontSize='12px';e.style.color='#555';e.textContent=empty.textContent;body.appendChild(e);
+  } else if(panel&&panel.style.display!=='none'){
+    var clone=panel.cloneNode(true);clone.removeAttribute('aria-live');clone.id='summary-content-mobile';clone.style.display='block';body.appendChild(clone);
+  }
+  var mobileClrBtn=document.getElementById('clear-btn-mobile');
+  if(mobileClrBtn){mobileClrBtn.style.display=(empty&&empty.style.display!=='none')?'none':'block';}
+}
+window.openMobileSummary=function(){
+  syncMobileDrawer();
+  document.getElementById('mobile-summary-overlay').classList.add('open');
+  var drawer=document.getElementById('mobile-summary-drawer');
+  drawer.classList.add('open');
+  document.body.style.overflow='hidden';
+  document.getElementById('mobile-fab').setAttribute('aria-expanded','true');
+  drawer.querySelector('.mobile-drawer-close').focus();
+  drawer.addEventListener('keydown',mobileTrapFocus);
+};
+window.closeMobileSummary=function(){
+  document.getElementById('mobile-summary-overlay').classList.remove('open');
+  var drawer=document.getElementById('mobile-summary-drawer');
+  drawer.classList.remove('open');
+  document.body.style.overflow='';
+  var fab=document.getElementById('mobile-fab');
+  fab.setAttribute('aria-expanded','false');
+  drawer.removeEventListener('keydown',mobileTrapFocus);
+  fab.focus();
+};
+function mobileTrapFocus(e){
+  if(e.key==='Escape'){closeMobileSummary();return;}
+  if(e.key!=='Tab')return;
+  var drawer=document.getElementById('mobile-summary-drawer');
+  var focusable=Array.from(drawer.querySelectorAll('button,[href],[tabindex]:not([tabindex="-1"]),input')).filter(function(el){return!el.disabled&&el.offsetParent!==null;});
+  if(!focusable.length)return;
+  var first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey){if(document.activeElement===first){e.preventDefault();last.focus();}}
+  else{if(document.activeElement===last){e.preventDefault();first.focus();}}
+}
+
 
 
 // toggle situation

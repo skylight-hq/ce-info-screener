@@ -198,29 +198,10 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 .household-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#8a5a00;background:#FFF3E0;border:1px solid #F0C040;border-radius:20px;padding:3px 10px;margin-bottom:10px}
 .household-question-box{background:#FFFBF2;border:1.5px solid #F0C040;border-radius:10px;padding:1rem 1.1rem;margin:0.6rem 0}
 .household-question-note{font-size:12px;color:#7A5A00;margin-bottom:0.7rem;line-height:1.5}
-.inc-card.inc-locked{opacity:0.6;cursor:not-allowed;pointer-events:none}
 .info-icon-row{display:flex;align-items:center;gap:6px;margin-bottom:0.5rem}
 .info-icon-btn{display:none;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1.5px solid #8a5a00;color:#8a5a00;background:none;font-size:12px;font-weight:700;cursor:pointer;padding:0;line-height:1;font-family:inherit}
 .info-icon-btn:hover{background:#8a5a00;color:#fff}
 .info-popover{display:none;font-size:12.5px;color:#5a4300;line-height:1.55;margin-bottom:0.7rem;padding:0.7rem 0.85rem;background:#FFF3E0;border:1px solid #F0C040;border-radius:8px}
-yunction baseVars(name){
-  return {
-    name:name||'This person',
-    agency:CONFIG.agencyName,
-    agencyFull:CONFIG.agencyFullName,
-    plan:CONFIG.planNameDisplay,
-    portal:CONFIG.portalName,
-    portalUrl:CONFIG.portalUrl,
-    portalUrlShort:CONFIG.portalUrlShort,
-    workReqUrl:CONFIG.links.workReqInfo,
-    workReqUrlShort:CONFIG.links.workReqInfo.replace(/^https?:\/\//,''),
-    medicaidUrl:CONFIG.links.medicaidGeneral,
-    medicaidUrlShort:CONFIG.links.medicaidGeneral.replace(/^https?:\/\//,''),
-    incomeThreshold:CONFIG.incomeThreshold,
-    planAcronym:CONFIG.planAcronym,
-    implementationDate:CONFIG.implementationDate
-  };
-}
 .fpl-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .fpl-card{border:1px solid #c8d8e8;border-radius:7px;padding:0.6rem 0.75rem;cursor:pointer;background:#fff;transition:border-color 0.15s,background 0.15s}
 .fpl-card:hover{border-color:var(--c-primary);background:#f5faff}
@@ -251,17 +232,6 @@ yunction baseVars(name){
 .expand-btn[aria-expanded="true"]::after{content:' \25B2';font-size:9px;speak:never}
 .expand-content{font-size:12px;color:#555;margin-top:6px;padding:8px 10px;background:#f5f5f3;border-radius:8px;display:none;line-height:1.6}
 .expand-content.open{display:block}
-
-.inc-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem 1rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
-.inc-card:hover{border-color:#aaa}
-.inc-card.inc-yes-sel{border-color:#1A6636;background:#E6F4EC}
-.inc-card.inc-yes-sel .inc-label{color:#1A6636}
-.inc-card.inc-no-sel{border-color:#7A4000;background:#FFF3E0}
-.inc-card.inc-no-sel .inc-label{color:#7A4000}
-.inc-row{display:flex;align-items:flex-start;gap:10px}
-.inc-radio{width:18px;height:18px;border:1.5px solid #aaa;border-radius:50%;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center}
-.inc-label{font-size:14px;font-weight:600;color:#1a1a1a;line-height:1.4}
-.inc-sub{font-size:13px;color:#555;margin-top:3px;line-height:1.5}
 
 .step-block{border:1px solid #ddd;border-radius:10px;padding:1rem;margin-bottom:8px;background:#fafafa}
 .step-title{font-size:14px;font-weight:600;color:#1a1a1a;margin-bottom:0.6rem}
@@ -473,7 +443,7 @@ yunction baseVars(name){
     to meet work requirements. These are called specified exclusions. <strong>If any
       of these apply, work requirements do not apply to this person.</strong>
   </div>
-  <div class="card-grid" role="group" aria-label="Health-related exemptions">
+  <div class="card-grid" role="group" aria-label="Specified exclusions">
     <div class="hc-card" id="dis-indian" role="checkbox" aria-checked="false" tabindex="0"
       onclick="toggleDis('dis-indian')" onkeydown="ckKey(event,'dis-indian',null,'dis')">
       <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -578,107 +548,103 @@ yunction baseVars(name){
 <section class="zone" id="zone-4" aria-labelledby="zone4-heading">
   <div class="zone4-banner" id="zone4-banner" role="note">
     <span class="zone4-banner-icon" aria-hidden="true" focusable="false">!</span>
-    <span>Based on the current selections, this person does not need to meet work requirements and can skip this section.</span>
+    <span>Based on the current selections, this person do not need to meet work requirements and can skip this section.</span>
   </div>
 
   <div class="zone-header">
-    <div class="zone-num" style="background:#FFF3E0;color:#7A4000" aria-hidden="true" focusable="false">4</div>
+    <div class="zone-num" style="background:#FFF3E0;color:#7A4000" aria-hidden="true" focusable="false">3</div>
     <div class="zone-complete-check" aria-hidden="true" focusable="false"><svg width="12" height="12" viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     <div class="zone-header-text">
-      <h2 class="zone-big-title" id="zone4-title">Already meeting work requirements</h2>
-      <h2 class="zone-title" id="zone4-heading">Already meeting work requirements</h2>
+      <h2 class="zone-title" id="zone4-heading">Meeting work requirements</h2>
     </div>
   </div>
-  <div class="zone-sub">There are three ways to meet the Medicaid work requirement: meeting or exceeding a minimum household income threshold, being a student half-time or more, or reporting 80 hours of work activities in a month. Any one of these three is enough.</div>
-
-  <div class="step-block">
-    <div class="household-question-box">
-      <div class="household-badge">🏠 Household question</div>
-      <h3 class="step-title" id="income-q">Household income: Does this household make at least <span data-cfg="incomeThreshold">$580</span> in monthly income?</h3>
-      <div style="font-size:13px;color:#555;margin-bottom:0.5rem;line-height:1.5">Households making <span data-cfg="incomeThreshold">$580</span> or more count as meeting the work requirement, using MAGI household income calculations. Income includes all jobs, gig work, seasonal work, and unearned income such as unemployment. States will try to verify this income using wage data before asking for additional verification. Income from seasonal work can be averaged across 6 months.</div>
-      <div class="household-question-note">This is about the whole household's income, not just this person — you'll only need to answer it once, no matter how many household members you add.</div>
-      <div class="info-icon-row">
-        <span style="font-size:12px;color:#8a5a00;font-weight:600;display:none" id="inc-locked-label">Autofilled — based on your answer above</span>
-        <button type="button" class="info-icon-btn" id="inc-lock-info-btn" aria-expanded="false" aria-controls="inc-lock-info-panel" aria-label="Why is this answer autofilled?" onclick="toggleIncLockInfo(this)">i</button>
-      </div>
-      <div class="info-popover" id="inc-lock-info-panel" role="region" aria-label="Why this answer is autofilled">This answer is autofilled because it's already determined by the household income answer in the "Parent of a child under 18" question above. To change it, update that answer instead — this one will update automatically.</div>
-      <div class="card-grid" role="radiogroup" aria-labelledby="income-q">
-        <div class="inc-card" id="inc-yes" role="radio" aria-checked="false" tabindex="0" onclick="pickIncome('yes')" onkeydown="radioKey(event,pickIncome,'yes')">
-          <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="inc-radio-yes"></div>
-            <div><div class="inc-label">Yes — earned at least <span data-cfg="incomeThreshold">$580</span> this month, last month, or in at least one month since their last renewal</div><div class="inc-sub">This household is meeting the work requirement through income and does not need to report hours.</div></div>
-          </div>
-        </div>
-        <div class="inc-card" id="inc-no" role="radio" aria-checked="false" tabindex="0" onclick="pickIncome('no')" onkeydown="radioKey(event,pickIncome,'no')">
-          <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="inc-radio-no"></div>
-            <div><div class="inc-label">No — earns below <span data-cfg="incomeThreshold">$580</span> per month or monthly income is unknown</div><div class="inc-sub">This person will need to meet work requirements through work activities or school.</div></div>
-          </div>
-        </div>
-      </div>
-    </div>  </div>
-
-  <div class="step-block">
-    <h3 class="step-title" id="student-q">Student status: Is this person enrolled in a college, vocational, or GED equivalent program?</h3>
-    <div style="font-size:13px;color:#555;margin-bottom:0.75rem;line-height:1.5">Students enrolled at least half-time meet the work requirement. The number of hours considered as half-time enrollment is determined by each school or program. Part-time student hours can count towards the 80-hour requirement.</div>
-    <div class="card-grid" role="radiogroup" aria-labelledby="student-q">
-      <div class="inc-card" id="student-half" role="radio" aria-checked="false" tabindex="0" onclick="pickStudent('half')" onkeydown="radioKey(event,pickStudent,'half')">
-        <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="student-radio-half"></div>
-          <div><div class="inc-label">Yes — enrolled at least half-time</div><div class="inc-sub">Being a student at least half-time counts as meeting the work requirement. States will try to verify this using enrollment records before asking for more information.</div></div>
-        </div>
-      </div>
-      <div class="inc-card" id="student-no" role="radio" aria-checked="false" tabindex="0" onclick="pickStudent('no')" onkeydown="radioKey(event,pickStudent,'no')">
-        <div class="inc-row"><div class="inc-radio" aria-hidden="true" id="student-radio-no"></div>
-          <div><div class="inc-label">Not currently enrolled or enrolled less than half-time</div><div class="inc-sub">This person will need to meet work requirements through work activities or the income threshold. Part-time student hours can count toward the 80-hour requirement for work activities (see qualifying activities below).</div></div>
-        </div>
-      </div>
-    </div>
+  <div class="zone-sub">
+    You can fulfill work requirements by meeting a certain monthly
+    household income level, or with certain activities like work,
+    educational programs, and community service. <strong>If any of the following occurred in one month during the
+    lookback period, you may meet work requirements.</strong>
   </div>
 
-  <div class="step-block">
-    <h3 class="step-title" id="activities-q">Qualifying activities: Is this person already doing at least 80 hours of qualifying activities per month?</h3>
-    <div style="font-size:13px;color:#555;margin-bottom:0.75rem;line-height:1.5">Activities can be combined to reach 80 hours. Select each one that applies.</div>
-    <div class="card-grid" role="group" aria-labelledby="activities-q">
-      <div class="act-card" id="act-job" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-job',this)" onkeydown="actKey(event,'act-job',this)">
-        <div class="act-title">A job, internship, or gig work</div>
-        <div class="act-detail">Working people should report all work on their application or renewal. The state will try to verify automatically, no additional proof is needed unless requested by the state.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-job">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-job" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-job',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-self" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-self',this)" onkeydown="actKey(event,'act-self',this)">
-        <div class="act-title">Self-employment</div>
-        <div class="act-detail">Self-employed people should report all self-employment on their application or renewal. The state will try to verify automatically, but additional documentation such as bank statements, invoices, or a self-attestation form may be requested in a verification letter.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-self">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-self" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-self',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-unpaid" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-unpaid',this)" onkeydown="actKey(event,'act-unpaid',this)">
-        <div class="act-title">Unpaid work</div>
-        <div class="act-detail">Unpaid work includes work done in exchange for goods or services (sometimes called work "in-kind"). People doing unpaid work should report hours on their application or renewal.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-unpaid">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-unpaid" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-unpaid',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-workprog" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-workprog',this)" onkeydown="actKey(event,'act-workprog',this)">
-        <div class="act-title">Work program</div>
-        <div class="act-detail">Work programs include state-run programs like <span data-cfg="workProgramExample">SNAP employment and training</span>. People in a work program should report the program on their application or renewal. Participation records from the program usually count as verification, if requested in a verification letter.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-workprog">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-workprog" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-workprog',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-volunteer" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-volunteer',this)" onkeydown="actKey(event,'act-volunteer',this)">
-        <div class="act-title">Volunteering or community service</div>
-        <div class="act-detail">Community service includes volunteering with a non-profit, school, emergency relief organization, or other organization. Volunteers should report their hours on their application or renewal.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-volunteer">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-volunteer" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-volunteer',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-school" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-school',this)" onkeydown="actKey(event,'act-school',this)">
-        <div class="act-title">Part-time school or vocational program</div>
-        <div class="act-detail">For part-time students, 1 credit hour equals 13 work activity hours per month. For programs that do not use credit hours, any hours spent in class and participating in educational activities count (such as training, lab work, etc.). Students should report their student status on their application or renewal. Enrollment records can typically serve as verification, if requested in a verification letter.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-school">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-school" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-school',this.value)"></div>
-      </div>
-      <div class="act-card" id="act-caregiving" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-caregiving',this)" onkeydown="actKey(event,'act-caregiving',this)">
-        <div class="act-title">Caregiving</div>
-        <div class="act-detail">Caregivers of children under 14 or caregivers of people who need help with daily activities can count their caregiving hours. Caregivers should report their hours on their application or renewal.</div>
-        <div class="act-hours-row" onclick="event.stopPropagation()"><label class="act-hours-label" for="hours-act-caregiving">Hours per month:</label><input type="number" class="act-hours-input" id="hours-act-caregiving" min="0" max="744" inputmode="numeric" oninput="updateActHours('act-caregiving',this.value)"></div>
-      </div>
-      <div class="act-card none-card" id="act-none" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleAct('act-none',this)" onkeydown="actKey(event,'act-none',this)">
-        <div class="act-title" style="color:#555">Not currently completing any work activities</div>
+  <div class="card-grid" role="group" aria-label="Specified exclusions">
+    <div class="hc-card" id="req-income" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-income')" onkeydown="ckKey(event,'req-income',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">My household has a monthly income
+        of at least $580</div>
+          <div class="hc-sub">
+            This includes the individual and any household members
+          </div></div>
       </div>
     </div>
-    <div class="act-total-row" id="act-total-row"><span>Total hours</span><span><span id="act-total-count">0</span> out of 80</span></div>
-    <div class="divider"></div>
-    <div class="note"><strong style="font-weight:600">On verification:</strong> States check wage data and other existing data records first. People may only need to provide proof if the state can't verify information automatically. It may help to have records available when possible such as pay stubs, class schedules, or letters from organizations they volunteer with.</div>
+    <div class="hc-card" id="req-avg-income" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-avg-income')" onkeydown="ckKey(event,'req-avg-income',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">My household has an an average monthly
+            income of $580 from seasonal employment</div>
+          <div class="hc-sub">
+             Income that varies month to month, including seasonal income, is
+             reported and counted based on the amount an individual expects to
+             receive for a 12-month period, divided into an average monthly
+             amount.
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="req-job" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-job')" onkeydown="ckKey(event,'req-job',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I work at least 80 hours per month at a job</div>
+          <div class="hc-sub">
+            Work includes paid, unpaid (such as an unpaid internship), and
+            in-kind work. In-kind work is when a person is paid in the form of
+            non-monetary benefits, such as housing, meals, or reduced rent.
+            Work also includes self-employment due to starting a business,
+            owning a business, or as an independent contractor.
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="req-work-program" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-work-program')" onkeydown="ckKey(event,'req-work-program',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I participate in a work program at least 80
+          hours a month</div>
+          <div class="hc-sub">
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="req-service" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-service')" onkeydown="ckKey(event,'req-service',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I participate in community service for at
+            least 80 hours</div>
+          <div class="hc-sub">
+            Volunteered with a structured program for the benefit of the
+            community under a public or non-profit organization. This also
+            includes court-ordered community service.
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="req-education" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-education')" onkeydown="ckKey(event,'req-education',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I am enrolled in an educational program at
+          least half-time</div>
+          <div class="hc-sub">
+            high school or a high school equivalency program, college or
+            technical school, or a post-graduate program
+          </div></div>
+      </div>
+    </div>
+    <div class="hc-card" id="req-combo" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-combo')" onkeydown="ckKey(event,'req-combo',null,'req')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="hc-label">I do a combination of work, work program,
+            community service, or an educational program adding up to a total
+          of at least 80 hours a month</div>
+          <div class="hc-sub">
+          </div></div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -749,20 +715,13 @@ var CONFIG={
     verdictLabel:{
       nonexp:"Work requirements likely do not apply to this person",
       exempt:"Exempt from work requirements.",
-      income:"This person is meeting work requirements through household income.",
-      student:"This person is meeting work requirements through student status.",
-      incomestudent:"This person is meeting work requirements through household income and student status.",
-      report:"This person must meet the work requirement.",
-      activities:"This person is meeting work requirements through 80 hours or more of qualifying activities."
+      meets:"This person is meeting work requirements.",
     },
     verdictSubNote:{
       nonexp:"",
       exempt:"This person qualifies for an exemption and does not need to meet the work requirement. They should report all applicable exemptions to {agency}.",
-      income:"The state will use data they have to verify income — they should ensure they've reported all income to {agency}.",
-      student:"Being enrolled at least half-time (college, vocational, or GED equivalent) satisfies the requirement. This person should report their student status to {agency}.",
-      incomestudent:"The state will use data they have to verify information — this person should ensure they've reported their income and student status to {agency}.",
+      meets:"you may already be doing what is needed to get or keep your Medical Assistance coverage.  Make sure that your contact information is up to date. You should continue to submit necessary paperwork and responses to requests for information from your County or Tribal agency or from the Department of Human Services.  ",
       report:"People can meet the work requirement by: meeting a household income threshold, being a student, or reporting 80 hours of work activities in a month.",
-      activities:"See qualifying activities for what counts toward the 80-hour requirement."
     },
     badgeLabel:{
       nonexp:"Work requirements likely do not apply",
@@ -915,18 +874,23 @@ window.confirmResetEverything=function(){
 window.ckKey=function(e,key,type){
   if(e.key===' '||e.key==='Enter'){e.preventDefault();
     if(type==='dis') toggleDis(key);
-    else if(type==='other') toggleOther(key);
-
+    else if(type==='req') toggleReq(key);
     else toggleSit(key);
   }
 };
 
 function getCurrentLiveState(){
-  var sitArr=[],disArr=[],otherArr=[];
+  var sitArr=[],disArr=[],reqArr=[];
   ['s-age','s-ssi','s-pregnant','s-medicare','s-foster','s-disability'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))sitArr.push(id.replace('s-',''));});
   ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))disArr.push(id);});
-  // ['e-parent','e-caregiver','e-vet','e-aian','e-snap','e-incarcerated'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))otherArr.push(id);});
-  return{sitSet:sitArr,disSet:disArr,otherSet:otherArr};
+  ['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))reqArr.push(id);});
+  return{sitSet:sitArr,disSet:disArr,reqSet:reqArr};
+}
+
+function updateZone4Banner(){
+  var s=getCurrentLiveState(),v=getVerdictForState(s);
+  var banner=document.getElementById('zone4-banner');if(!banner)return;
+  banner.classList.toggle('show',!!(v&&(v.code==='nonexp'||v.code==='exempt')));
 }
 
 var sitContent={
@@ -997,9 +961,14 @@ function makeSumItem(dotCls,key,label,detail,open){
 window.toggleSumItem=function(key){var d=document.getElementById('det-'+key),a=document.getElementById('arr-'+key);if(!d||!a)return;var o=d.classList.contains('open');d.classList.toggle('open',!o);a.classList.toggle('open',!o);};
 
 function getVerdictForState(s){
-  var sitArr=s.sitSet||[],disArr=s.disSet||[],otherArr=s.otherSet||[];
+  var sitArr=s.sitSet||[],disArr=s.disSet||[],reqArr=s.reqSet||[];
   if(['age','ssi','pregnant','medicare','foster','disability'].some(function(k){return sitArr.indexOf(k)>-1;}))
     return{code:'nonexp',label:CONFIG.content.verdictLabel.nonexp,color:'#555'};
+  var ex=[];
+  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care'].forEach(function(k){if(disArr.indexOf(k)>-1)ex.push(k);});
+  if(ex.length>0)return{code:'exempt',label:CONFIG.content.verdictLabel.exempt,color:'#1A6636'};
+  if(['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo'].some(function(k){return reqArr.indexOf(k)>-1;}))
+    return{code:'meets',label:CONFIG.content.verdictLabel.meets,color:'#1A6636'};
   return null;
 }
 
@@ -1022,7 +991,7 @@ function updateSummary(lastKey){
   });
 
   ['dis-indian','dis-parent','dis-vet','dis-frail','dis-mfip','dis-snap','dis-sud-tx','dis-jail','dis-medical-travel','dis-medical-care','e-caregiver','e-vet','e-aian','e-incarcerated'].forEach(function(k){
-    if(s.disSet.indexOf(k)>-1||s.otherSet.indexOf(k)>-1){
+    if(s.disSet.indexOf(k)>-1){
       var c=exemptContent[k];
       html+=makeSumItem('summary-dot-green','ex-'+k,c.label,c.detail,lastKey==='ex-'+k);
     }
@@ -1036,9 +1005,9 @@ function updateSummary(lastKey){
   else document.getElementById('sum-situation').style.display='none';
 
   var v=getVerdictForState(s);
+  console.log(v);
   updateVerdictCard(v);
-  if (v) hasAny=true;
-  if (hasAny) {
+  if (v) {
     document.getElementById('summary-empty').style.display='none';
     document.getElementById('summary-content').style.display='block';
     document.getElementById('clear-btn-sum').style.display='inline-block';
@@ -1048,7 +1017,7 @@ function updateSummary(lastKey){
     document.getElementById('summary-content').style.display='none';
     document.getElementById('clear-btn-sum').style.display='none';
   }
-  //updateAllZoneCompletion();updateZone4Banner();
+  updateZone4Banner();
   //if(typeof updateMobileFabBadge==='function')updateMobileFabBadge();
 }
 
@@ -1064,6 +1033,13 @@ window.toggleSit=function(key){
 window.toggleDis=function(id){
   var el=document.getElementById(id);el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
   updateSummary(el.classList.contains('selected')?'ex-'+id:null);
+};
+
+//toggle requirement
+window.toggleReq=function(id){
+  var el=document.getElementById(id);
+  el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+  updateSummary(null);
 };
 
 // close modal on overlay click (outside the dialog) or Escape key

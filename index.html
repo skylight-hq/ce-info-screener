@@ -80,14 +80,13 @@ button:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
 .hh-chip.unknown{background:#f5f5f3;color:#555}
 
 .main-layout{display:grid;grid-template-columns:1fr 280px;gap:1rem;align-items:start}
-@media(max-width:720px){.main-layout{grid-template-columns:1fr}body{padding:0.75rem}}
+@media(max-width:550px){.main-layout{grid-template-columns:1fr}body{padding:0.75rem}}
 /* ── MOBILE FAB + SUMMARY DRAWER ─────────────────────────────────────────── */
 .mobile-fab{display:none;visibility:hidden}
 .mobile-summary-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:200}
 .mobile-summary-overlay.open{display:block}
 .mobile-summary-drawer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,0.15);z-index:201;max-height:80vh;display:flex;flex-direction:column;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.4,0,0.2,1)}
 .mobile-summary-drawer.open{transform:translateY(0)}
-.mobile-drawer-handle{width:36px;height:4px;background:#ddd;border-radius:2px;margin:10px auto 0}
 .mobile-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1.25rem 0.5rem;border-bottom:1px solid #eee;flex-shrink:0}
 .mobile-drawer-title{font-size:15px;font-weight:700;color:var(--c-primary-dark)}
 .mobile-drawer-close{background:none;border:none;font-size:22px;color:#555;cursor:pointer;padding:0 4px;line-height:1;font-family:inherit}
@@ -98,7 +97,7 @@ button:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
 .mobile-drawer-get-btn:hover{background:var(--c-primary-dark-hover)}
 .mobile-drawer-get-btn:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
 
-@media(max-width:720px){
+@media(max-width:550px){
   .mobile-fab{display:flex;align-items:center;gap:8px;position:fixed;bottom:1.25rem;right:1.25rem;background:var(--c-primary-dark);color:#fff;border:none;border-radius:99px;padding:0.7rem 1.1rem;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.22);z-index:100;transition:background 0.15s}
   .mobile-fab:hover{background:var(--c-primary-dark-hover)}
   .mobile-fab:focus-visible{outline:3px solid var(--c-primary);outline-offset:2px}
@@ -236,7 +235,7 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 .step-block{border:1px solid #ddd;border-radius:10px;padding:1rem;margin-bottom:8px;background:#fafafa}
 .step-title{font-size:14px;font-weight:600;color:#1a1a1a;margin-bottom:0.6rem}
 .act-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-@media(max-width:720px){.act-grid{grid-template-columns:1fr}}
+@media(max-width:550px){.act-grid{grid-template-columns:1fr}}
 .act-card{border:1px solid #ddd;border-radius:8px;padding:0.75rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;background:#fff}
 .act-card:hover{border-color:#aaa}
 .act-card.active,.act-card[aria-pressed="true"]{border-color:var(--c-primary);background:var(--c-primary-tint)}
@@ -677,6 +676,10 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 
 </div>
 
+</div>
+</div>
+</div><!-- end tool-wrapper -->
+
 <!-- MOBILE FAB -->
 <button class="mobile-fab" id="mobile-fab" onclick="openMobileSummary()" aria-label="View your summary" aria-controls="mobile-summary-drawer" aria-expanded="false">
   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="2" rx="1" fill="white"/><rect x="2" y="7" width="8" height="2" rx="1" fill="white"/><rect x="2" y="12" width="10" height="2" rx="1" fill="white"/></svg>
@@ -687,7 +690,6 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 <!-- MOBILE SUMMARY DRAWER -->
 <div class="mobile-summary-overlay" id="mobile-summary-overlay" onclick="closeMobileSummary()"></div>
 <div class="mobile-summary-drawer" id="mobile-summary-drawer" role="dialog" aria-modal="true" aria-labelledby="mobile-drawer-title">
-  <div class="mobile-drawer-handle" aria-hidden="true"></div>
   <div class="mobile-drawer-header">
     <h2 class="mobile-drawer-title" id="mobile-drawer-title">Your summary</h2>
     <button class="mobile-drawer-close" onclick="closeMobileSummary()" aria-label="Close summary">&times;</button>
@@ -696,11 +698,9 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
     <!-- Summary content mirrored here by JS -->
   </div>
   <div class="mobile-drawer-footer">
-    <button class="mobile-drawer-get-btn" onclick="closeMobileSummary();openTakehome()">
-      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="2" rx="1" fill="white"/><rect x="2" y="7" width="8" height="2" rx="1" fill="white"/><rect x="2" y="12" width="10" height="2" rx="1" fill="white"/></svg>
-      Get summary and next steps
-    </button>
-    <button id="clear-btn-mobile" style="display:none;margin-top:0.6rem;font-size:13px;color:#767676;cursor:pointer;border:none;background:none;padding:0;text-decoration:underline;font-family:inherit;width:100%;text-align:center" onclick="resetCurrent();closeMobileSummary()">Clear Person</button>
+    <button id="clear-btn-mobile"
+      style="display:none;margin-top:0.6rem;font-size:13px;color:#767676;cursor:pointer;border:none;background:none;padding:0;text-decoration:underline;font-family:inherit;width:100%;text-align:center"
+      onclick="openResetConfirm();closeMobileSummary()">Start over</button>
   </div>
 </div>
 
@@ -974,6 +974,65 @@ var exemptContent={
   },
 };
 
+// ── MOBILE SUMMARY DRAWER ────────────────────────────────────────────────────
+function updateMobileFabBadge(){
+  var badge=document.getElementById('mobile-fab-badge');
+  var fab=document.getElementById('mobile-fab');
+  if(!badge||!fab)return;
+  var s=getCurrentLiveState();
+  var count=(s.sitSet||[]).length+(s.disSet||[]).length+(s.reqSet||[]).length;
+  badge.textContent=count;
+  badge.style.display=count>0?'flex':'none';
+  fab.setAttribute('aria-label',count>0?'View your summary ('+count+' selections)':'View your summary');
+}
+function syncMobileDrawer(){
+  var body=document.getElementById('mobile-drawer-body');
+  if(!body)return;
+  var src=document.getElementById('summary-panel-title');
+  var title=document.getElementById('mobile-drawer-title');
+  if(src&&title)title.textContent=src.textContent.replace(/\s+/g,' ').trim();
+  var panel=document.getElementById('summary-content');
+  var empty=document.getElementById('summary-empty');
+  body.innerHTML='';
+  if(empty&&empty.style.display!=='none'){
+    var e=document.createElement('div');e.className='summary-empty';e.style.fontStyle='italic';e.style.fontSize='12px';e.style.color='#555';e.textContent=empty.textContent;body.appendChild(e);
+  } else if(panel&&panel.style.display!=='none'){
+    var clone=panel.cloneNode(true);clone.removeAttribute('aria-live');clone.id='summary-content-mobile';clone.style.display='block';body.appendChild(clone);
+  }
+  var mobileClrBtn=document.getElementById('clear-btn-mobile');
+  if(mobileClrBtn){mobileClrBtn.style.display=(empty&&empty.style.display!=='none')?'none':'block';}
+}
+window.openMobileSummary=function(){
+  syncMobileDrawer();
+  document.getElementById('mobile-summary-overlay').classList.add('open');
+  var drawer=document.getElementById('mobile-summary-drawer');
+  drawer.classList.add('open');
+  document.body.style.overflow='hidden';
+  document.getElementById('mobile-fab').setAttribute('aria-expanded','true');
+  drawer.querySelector('.mobile-drawer-close').focus();
+  drawer.addEventListener('keydown',mobileTrapFocus);
+};
+window.closeMobileSummary=function(){
+  document.getElementById('mobile-summary-overlay').classList.remove('open');
+  var drawer=document.getElementById('mobile-summary-drawer');
+  drawer.classList.remove('open');
+  document.body.style.overflow='';
+  var fab=document.getElementById('mobile-fab');
+  fab.setAttribute('aria-expanded','false');
+  drawer.removeEventListener('keydown',mobileTrapFocus);
+  fab.focus();
+};
+function mobileTrapFocus(e){
+  if(e.key==='Escape'){closeMobileSummary();return;}
+  if(e.key!=='Tab')return;
+  var drawer=document.getElementById('mobile-summary-drawer');
+  var focusable=Array.from(drawer.querySelectorAll('button,[href],[tabindex]:not([tabindex="-1"]),input')).filter(function(el){return!el.disabled&&el.offsetParent!==null;});
+  if(!focusable.length)return;
+  var first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey){if(document.activeElement===first){e.preventDefault();last.focus();}}
+  else{if(document.activeElement===last){e.preventDefault();first.focus();}}
+}
+
 function makeSumItem(dotCls,key,label,detail,open){
   var k=key.replace(/[^a-z0-9]/gi,'-'),o=open?' open':'';
   return '<div class="sum-item"><button class="sum-item-header" aria-expanded="'+(open?'true':'false')+'" onclick="toggleSumItem(\''+k+'\')"><div class="summary-dot '+dotCls+'" aria-hidden="true" style="margin-top:4px"></div><span class="sum-item-label">'+label+'</span><span class="sum-item-arrow'+o+'" id="arr-'+k+'" aria-hidden="true" focusable="false">&#9660;</span></button><div class="sum-item-detail'+o+'" id="det-'+k+'">'+detail+'</div></div>';
@@ -1040,65 +1099,6 @@ function updateSummary(lastKey){
   if(typeof updateMobileFabBadge==='function')updateMobileFabBadge();
 }
 
-// ── MOBILE SUMMARY DRAWER ────────────────────────────────────────────────────
-function updateMobileFabBadge(){
-  var badge=document.getElementById('mobile-fab-badge');
-  var fab=document.getElementById('mobile-fab');
-  if(!badge||!fab)return;
-  var s=getCurrentLiveState();
-  var count=(s.sitSet||[]).length+(s.disSet||[]).length+(s.reqSet||[]).length;
-  badge.textContent=count;
-  badge.style.display=count>0?'flex':'none';
-  fab.setAttribute('aria-label',count>0?'View your summary ('+count+' selections)':'View your summary');
-}
-function syncMobileDrawer(){
-  var body=document.getElementById('mobile-drawer-body');
-  if(!body)return;
-  var src=document.getElementById('summary-panel-title');
-  var title=document.getElementById('mobile-drawer-title');
-  if(src&&title)title.textContent=src.textContent.replace(/\s+/g,' ').trim();
-  var panel=document.getElementById('summary-content');
-  var empty=document.getElementById('summary-empty');
-  body.innerHTML='';
-  if(empty&&empty.style.display!=='none'){
-    var e=document.createElement('div');e.className='summary-empty';e.style.fontStyle='italic';e.style.fontSize='12px';e.style.color='#555';e.textContent=empty.textContent;body.appendChild(e);
-  } else if(panel&&panel.style.display!=='none'){
-    var clone=panel.cloneNode(true);clone.removeAttribute('aria-live');clone.id='summary-content-mobile';clone.style.display='block';body.appendChild(clone);
-  }
-  var mobileClrBtn=document.getElementById('clear-btn-mobile');
-  if(mobileClrBtn){mobileClrBtn.style.display=(empty&&empty.style.display!=='none')?'none':'block';}
-}
-window.openMobileSummary=function(){
-  syncMobileDrawer();
-  document.getElementById('mobile-summary-overlay').classList.add('open');
-  var drawer=document.getElementById('mobile-summary-drawer');
-  drawer.classList.add('open');
-  document.body.style.overflow='hidden';
-  document.getElementById('mobile-fab').setAttribute('aria-expanded','true');
-  drawer.querySelector('.mobile-drawer-close').focus();
-  drawer.addEventListener('keydown',mobileTrapFocus);
-};
-window.closeMobileSummary=function(){
-  document.getElementById('mobile-summary-overlay').classList.remove('open');
-  var drawer=document.getElementById('mobile-summary-drawer');
-  drawer.classList.remove('open');
-  document.body.style.overflow='';
-  var fab=document.getElementById('mobile-fab');
-  fab.setAttribute('aria-expanded','false');
-  drawer.removeEventListener('keydown',mobileTrapFocus);
-  fab.focus();
-};
-function mobileTrapFocus(e){
-  if(e.key==='Escape'){closeMobileSummary();return;}
-  if(e.key!=='Tab')return;
-  var drawer=document.getElementById('mobile-summary-drawer');
-  var focusable=Array.from(drawer.querySelectorAll('button,[href],[tabindex]:not([tabindex="-1"]),input')).filter(function(el){return!el.disabled&&el.offsetParent!==null;});
-  if(!focusable.length)return;
-  var first=focusable[0],last=focusable[focusable.length-1];
-  if(e.shiftKey){if(document.activeElement===first){e.preventDefault();last.focus();}}
-  else{if(document.activeElement===last){e.preventDefault();first.focus();}}
-}
-
 
 
 // toggle situation
@@ -1126,6 +1126,10 @@ document.getElementById('confirm-modal-overlay').addEventListener('click',functi
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeResetConfirm();});
 
 applyBrandColors();
+// Reveal FAB for mobile
+var fab=document.getElementById('mobile-fab');
+if(fab)fab.style.visibility='visible';
+updateMobileFabBadge();
 
 })();
 </script>

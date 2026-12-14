@@ -1198,7 +1198,7 @@ window.toggleDis=function(id){
       document.getElementById(id).classList.add('selected');
       document.getElementById(id).setAttribute('aria-checked','true');
     }
-    updateSummary(null);
+    updateSummary(!was?'ex-'+id:null);
   }
   else{
     var noneEl=document.getElementById('dis-none');

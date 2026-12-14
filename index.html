@@ -332,14 +332,12 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 
 </style>
 </head>
+
 <body>
 <div class="page" role="main">
 
-
 <!-- TOOL WRAPPER -->
 <div class="tool-wrapper" id="tool-wrapper">
-
-
 
 <div class="intro">
   <h2 class="intro-title">Work Requirements screener tool</h2>
@@ -423,6 +421,23 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
       <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <div class="ck-label">I am currently in foster care or under age 26 and
         aged out of foster care</div>
+      </div>
+    </div>
+    <div class="ck-card none-card" id="s-none" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('none')" onkeydown="ckKey(event,'none')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div>
+        <div class="ck-label">None of these apply to me</div>
+        <div class="ck-sub" id="s-none-more" style="display:none;">
+          Check below for other ways to address work requirements
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="ck-card none-card" id="s-not-sure" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleSit('not-sure')" onkeydown="ckKey(event,'not-sure')">
+      <div class="ck-row"><div class="ck-box" aria-hidden="true" focusable="false"><svg class="ck-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="ck-label">I'm not sure</div>
       </div>
     </div>
   </div>
@@ -537,6 +552,18 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
             for an extended period of time to get services not available
             within your community
           </div></div>
+      </div>
+    </div>
+    <div class="hc-card none-card" id="dis-none" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-none')" onkeydown="ckKey(event,'dis-none',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hc-label">None of these apply to me</div>
+      </div>
+    </div>
+    <div class="hc-card none-card" id="dis-not-sure" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleDis('dis-not-sure')" onkeydown="ckKey(event,'dis-not-sure',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hc-label">I'm not sure</div>
       </div>
     </div>
   </div>
@@ -910,7 +937,7 @@ window.ckKey=function(e,key,type){
 
 function getCurrentLiveState(){
   var sitArr=[],disArr=[],reqArr=[];
-  ['s-age','s-ssi','s-pregnant','s-medicare','s-foster','s-disability'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))sitArr.push(id.replace('s-',''));});
+  ['s-age','s-ssi','s-pregnant','s-medicare','s-foster','s-disability','s-none','s-not-sure'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))sitArr.push(id.replace('s-',''));});
   ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))disArr.push(id);});
   ['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))reqArr.push(id);});
   return{sitSet:sitArr,disSet:disArr,reqSet:reqArr};
@@ -929,6 +956,7 @@ var sitContent={
   medicare:{label:'Medicare Part A or Part B',detail:'Because this person has Medicare coverage, the new Medicaid work requirement does not apply to them.'},
   disability:{label:'MA with disability',detail:''},
   foster:{label:'Foster care',detail:'work requirements likely do not apply to you because you are in foster care or are under age 26 and aged out of foster care. Former foster care youth between the ages of 21 to 25 who were in foster care at age 18 are not subject to work requirements.'},
+  none:{label:'Work requirements may apply',detail:'You may need to take action to keep your coverage. Go to the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements page</a> to learn what you may need to do.'},
 };
 
 var exemptContent={
@@ -1062,7 +1090,8 @@ function updateVerdictCard(v){
 
 function updateSummary(lastKey){
   var hasAny=false,s=getCurrentLiveState();html='';
-  ['age','ssi','pregnant','medicare','disability','foster'].forEach(function(k){
+  console.log(s);
+  ['age','ssi','pregnant','medicare','disability','foster','none','not-sure'].forEach(function(k){
     if (s.sitSet.indexOf(k)>-1) {
       var c=sitContent[k];
       html+=makeSumItem('summary-dot-blue','sit-'+k,c.label,c.detail,true);
@@ -1084,6 +1113,7 @@ function updateSummary(lastKey){
   else document.getElementById('sum-situation').style.display='none';
 
   var v=getVerdictForState(s);
+  console.log(v);
   updateVerdictCard(v);
   if (v) {
     document.getElementById('summary-empty').style.display='none';
@@ -1103,15 +1133,50 @@ function updateSummary(lastKey){
 
 // toggle situation
 window.toggleSit=function(key){
-  var el=document.getElementById('s-' + key);
-  el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+  var zone1Ids=['s-age','s-medicare','s-ssi','s-disability','s-pregnant','s-foster','s-none','s-not-sure'];
+  var el=document.getElementById('s-'+key);
+  if(key==='none'||key==='not-sure'){
+    var was=el.classList.contains('selected');
+    zone1Ids.forEach(function(id){var e=document.getElementById(id);e.classList.remove('selected');e.setAttribute('aria-checked','false');});
+    if(!was){
+      el.classList.add('selected');
+      el.setAttribute('aria-checked','true');
+      if(key==='none'){document.getElementById('s-none-more').style.display='block'}else document.getElementById('s-none-more').style.display='none'
+    } else document.getElementById('s-none-more').style.display='none';
+  } else {
+    var noneEl=document.getElementById('s-none');noneEl.classList.remove('selected');noneEl.setAttribute('aria-checked','false');
+    document.getElementById('s-none-more').style.display='none';
+    noneEl=document.getElementById('s-not-sure');noneEl.classList.remove('selected');noneEl.setAttribute('aria-checked','false');
+    el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+  }
   updateSummary(el.classList.contains('selected')?'sit-'+key:null);
 };
 
 //toggle exemption
 window.toggleDis=function(id){
-  var el=document.getElementById(id);el.classList.toggle('selected');el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
-  updateSummary(el.classList.contains('selected')?'ex-'+id:null);
+  var all=['dis-indian','dis-parent','dis-vet','dis-frail','dis-snap','dis-mfip','dis-sud-tx','dis-jail','dis-medical-care','dis-medical-travel','dis-none','dis-not-sure'];
+  if(id==='dis-none'||id==='dis-not-sure'){
+    var was=document.getElementById(id).classList.contains('selected');
+    all.forEach(function(i){var e=document.getElementById(i);e.classList.remove('selected');e.setAttribute('aria-checked','false');});
+    if(!was){
+      document.getElementById(id).classList.add('selected');
+      document.getElementById(id).setAttribute('aria-checked','true');
+    }
+    updateSummary(null);
+  }
+  else{
+    var noneEl=document.getElementById('dis-none');
+    noneEl.classList.remove('selected');
+    noneEl.setAttribute('aria-checked','false');
+    noneEl=document.getElementById('dis-not-sure');
+    noneEl.classList.remove('selected');
+    noneEl.setAttribute('aria-checked','false');
+
+    var el=document.getElementById(id);
+    el.classList.toggle('selected');
+    el.setAttribute('aria-checked',el.classList.contains('selected')?'true':'false');
+    updateSummary(el.classList.contains('selected')?'ex-'+id:null);
+  }
 };
 
 //toggle requirement

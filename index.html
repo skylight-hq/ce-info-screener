@@ -573,7 +573,7 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
 <section class="zone" id="zone-4" aria-labelledby="zone4-heading">
   <div class="zone4-banner" id="zone4-banner" role="note">
     <span class="zone4-banner-icon" aria-hidden="true" focusable="false">!</span>
-    <span>Based on the current selections, this person do not need to meet work requirements and can skip this section.</span>
+    <span>Based on the current selections, this person does not need to meet work requirements and can skip this section.</span>
   </div>
 
   <div class="zone-header">
@@ -667,6 +667,12 @@ h2.zone-title{font-size:17px;font-weight:700;color:var(--c-primary-dark);line-he
           of at least 80 hours a month</div>
           <div class="hc-sub">
           </div></div>
+      </div>
+    </div>
+    <div class="hc-card none-card" id="req-none" role="checkbox" aria-checked="false" tabindex="0"
+      onclick="toggleReq('req-none')" onkeydown="ckKey(event,'req-none',null,'dis')">
+      <div class="hc-row"><div class="hc-box" aria-hidden="true" focusable="false"><svg class="hc-chk" viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hc-label">None of these apply to me</div>
       </div>
     </div>
 
@@ -769,15 +775,18 @@ var CONFIG={
     expansionCheckIntro:"To check if someone has {planAcronym} coverage they can:",
     expansionCheckList:["Visit mnsure.org/help/find-assister."],
     verdictLabel:{
+      none: "Work requirements may apply.",
       nonexp:"Work requirements likely do not apply to this person",
       exempt:"Exempt from work requirements.",
+      report:"This person must meet the work requirement.",
       meets:"This person is meeting work requirements.",
     },
     verdictSubNote:{
+      none:'You may need to take action to keep your coverage. Go to the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements page</a> to learn what you may need to do before your next renewal.',
       nonexp:"",
       exempt:"This person qualifies for an exemption and does not need to meet the work requirement. They should report all applicable exemptions to {agency}.",
       meets:"Make sure that your contact information is up to date. You should continue to submit necessary paperwork and responses to requests for information from your County or Tribal agency or from the Department of Human Services.  ",
-      report:"People can meet the work requirement by: meeting a household income threshold, being a student, or reporting 80 hours of work activities in a month.",
+      report:'People can meet the work requirement by: meeting a household income threshold, being a student, or reporting 80 hours of work activities in a month.<br/><br/> Go to the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements page</a> to learn what you may need to do before your next renewal.',
     },
     badgeLabel:{
       nonexp:"Work requirements likely do not apply",
@@ -938,8 +947,8 @@ window.ckKey=function(e,key,type){
 function getCurrentLiveState(){
   var sitArr=[],disArr=[],reqArr=[];
   ['s-age','s-ssi','s-pregnant','s-medicare','s-foster','s-disability','s-none','s-not-sure'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))sitArr.push(id.replace('s-',''));});
-  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))disArr.push(id);});
-  ['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))reqArr.push(id);});
+  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-sud-tx','dis-snap','dis-mfip','dis-jail','dis-medical-travel','dis-medical-care','dis-none','dis-not-sure'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))disArr.push(id);});
+  ['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo','req-none'].forEach(function(id){if(document.getElementById(id).classList.contains('selected'))reqArr.push(id);});
   return{sitSet:sitArr,disSet:disArr,reqSet:reqArr};
 }
 
@@ -956,7 +965,8 @@ var sitContent={
   medicare:{label:'Medicare Part A or Part B',detail:'Because this person has Medicare coverage, the new Medicaid work requirement does not apply to them.'},
   disability:{label:'MA with disability',detail:''},
   foster:{label:'Foster care',detail:'work requirements likely do not apply to you because you are in foster care or are under age 26 and aged out of foster care. Former foster care youth between the ages of 21 to 25 who were in foster care at age 18 are not subject to work requirements.'},
-  none:{label:'Work requirements may apply',detail:'You may need to take action to keep your coverage. Go to the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements page</a> to learn what you may need to do.'},
+  none:{label:'No exclusions apply',detail:''},
+  'not-sure':{label:'Not sure?',detail:'Please review the information in the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements section</a> of the <a href="http://mn.gov/dhs/federalchanges">federal Medicaid changes website</a> or <a href="https://mn.gov/dhs/health-care/contact-us/consumer-support/">contact the Health Care Consumer Support team</a> for assistance.'},
 };
 
 var exemptContent={
@@ -999,6 +1009,14 @@ var exemptContent={
   'dis-medical-care':{
     label:'Receiving medical care',
     detail:'This individual likely is not subject to work requirements because people who have experienced certain specific challenging circumstances related to access to health care services are not subject to the requirements.'
+  },
+  'dis-none':{
+    label:'No exemptions apply',
+    detail:'',
+  },
+  'dis-not-sure':{
+    label:'Not sure?',
+    detail:'Please review the information in the <a href="https://mn.gov/dhs/federalchanges/work-requirements/">work requirements section</a> of the <a href="http://mn.gov/dhs/federalchanges">federal Medicaid changes website</a> or <a href="https://mn.gov/dhs/health-care/contact-us/consumer-support/">contact the Health Care Consumer Support team</a> for assistance.',
   },
 };
 
@@ -1076,6 +1094,26 @@ function getVerdictForState(s){
   if(ex.length>0)return{code:'exempt',label:CONFIG.content.verdictLabel.exempt,color:'#1A6636'};
   if(['req-income','req-avg-income','req-job','req-work-program','req-service','req-education','req-combo'].some(function(k){return reqArr.indexOf(k)>-1;}))
     return{code:'meets',label:CONFIG.content.verdictLabel.meets,color:'#1A6636'};
+
+  // handle none and not sure
+  if(sitArr.indexOf('none')>-1){
+    if(disArr.indexOf('dis-none')>-1){
+      if(reqArr.indexOf('req-none')>-1){
+        // this is the big deal case
+        return{code:'report',label:CONFIG.content.verdictLabel.report,color:'#C05000'};
+      }
+    }
+    // sit has none, so return none
+    return{code:'none',label:CONFIG.content.verdictLabel.none,color:'#7A4000'}
+  }else{
+    if(disArr.indexOf('dis-none')>-1){
+      return{code:'none',label:CONFIG.content.verdictLabel.none,color:'#7A4000'}
+    }
+  }
+
+  if(sitArr.indexOf('not-sure')>-1)return{code:'none',label:CONFIG.content.verdictLabel.none,color:'#7A4000'}
+  if(disArr.indexOf('dis-not-sure')>-1)return{code:'none',label:CONFIG.content.verdictLabel.none,color:'#7A4000'}
+
   return null;
 }
 
@@ -1090,7 +1128,6 @@ function updateVerdictCard(v){
 
 function updateSummary(lastKey){
   var hasAny=false,s=getCurrentLiveState();html='';
-  console.log(s);
   ['age','ssi','pregnant','medicare','disability','foster','none','not-sure'].forEach(function(k){
     if (s.sitSet.indexOf(k)>-1) {
       var c=sitContent[k];
@@ -1098,7 +1135,7 @@ function updateSummary(lastKey){
     }
   });
 
-  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-mfip','dis-snap','dis-sud-tx','dis-jail','dis-medical-travel','dis-medical-care','e-caregiver','e-vet','e-aian','e-incarcerated'].forEach(function(k){
+  ['dis-indian','dis-parent','dis-vet','dis-frail','dis-mfip','dis-snap','dis-sud-tx','dis-jail','dis-medical-travel','dis-medical-care','dis-none','dis-not-sure'].forEach(function(k){
     if(s.disSet.indexOf(k)>-1){
       var c=exemptContent[k];
       html+=makeSumItem('summary-dot-green','ex-'+k,c.label,c.detail,lastKey==='ex-'+k);
@@ -1113,7 +1150,6 @@ function updateSummary(lastKey){
   else document.getElementById('sum-situation').style.display='none';
 
   var v=getVerdictForState(s);
-  console.log(v);
   updateVerdictCard(v);
   if (v) {
     document.getElementById('summary-empty').style.display='none';

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>MA Medical Frailty Diagnosis Codes</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        border-top: 8px solid #003865;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #000;
+        background-color: #fff;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 1.1;
+        color: #003865;
+      }
+
+      p {
+        margin: 0 0 16px;
+      }
+
+      a {
+        color: #336084;
+      }
+
+      form {
+        margin-top: 24px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 4px;
+        font-weight: 700;
+      }
+
+      input[type="search"] {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 400px;
+        height: 38px;
+        padding: 6px 12px;
+        margin-right: 8px;
+        font: inherit;
+        color: #555;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+      }
+
+      input[type="search"]:focus {
+        border-color: #66afe9;
+        outline: 0;
+        box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+      }
+
+      input[type="submit"] {
+        height: 38px;
+        padding: 6px 16px;
+        font: inherit;
+        color: #fff;
+        background-color: #003865;
+        border: 1px solid #002a4b;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #336084;
+        border-color: #336084;
+      }
+
+      #see-more button,
+      #clear-button {
+        height: 38px;
+        padding: 6px 16px;
+        font: inherit;
+        color: #fff;
+        background-color: #003865;
+        border: 1px solid #002a4b;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+
+      #see-more button:hover,
+      #clear-button:hover:not(:disabled) {
+        background-color: #336084;
+        border-color: #336084;
+      }
+
+      #see-more[disabled] button,
+      #clear-button:disabled {
+        background-color: #d9d9d9;
+        border-color: #b3b3b3;
+        color: #333;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Work requirements medical exemption look-up tool</h1>
+
+    <p>
+    Many adults (between the ages of 19 and 64) who get Medical Assistance
+    based on how much money they make have to meet new work requirements
+    starting in 2027.
+    </p>
+
+    <p>
+    There are several reasons someone may not need to meet the requirements.
+    One of them is something the law calls medical frailty. Medical frailty
+    has five main categories:
+    </p>
+
+
+    <ul>
+      <li>Certified blind or disabled</li>
+      <li>Substance use disorder</li>
+      <li>Disabling mental disorder</li>
+      <li>Physical, intellectual, or developmental disability</li>
+      <li>Serious or complex medical condition</li>
+    </ul>
+
+
+    <p>
+    Use this look up tool to find out if your medical condition qualifies as a
+    medical frailty exemption. If your condition is on the list, you’ll notice
+    that it will be labeled either Tier 1 or Tier 2.
+    </p>
+
+
+    <p>
+    If you have a Tier 1 condition, we will use data from your health care
+    providers to verify that you have been diagnosed with the condition and
+    have been seen at least once for the condition in the past year. 
+    </p>
+
+
+    <p>
+    If you have a Tier 2 condition, we will look look at your health care data
+    to see if you have had impatient treatment for the condition in the last
+    12 months, have been seen at least two times outpatient in the last 12
+    months, or have had at least one visit in the last year where additional
+    information is included in the details about your visit that show that you
+    should qualify for an exemption.
+    </p>
+
+    <p>
+    If you have a Tier 1 or Tier 2 condition and we are not able to find any
+    data in your health records, we will reach out to you about what to do
+    next.
+    </p>
+
+    <p>
+    Be sure to tell us you think you have a condition that means you don’t
+    have to meet work requirements in your application or during your renewal.</p>
+
+    <h2>Qualifying medical conditions</h2>
+
+    <div id="search">
+    <form>
+      <label for="search-input">Search</label>
+      <input type="search" id="search-input" name="q">
+      <input type="submit" value="Search">
+      <button type="button" id="clear-button" disabled>Clear</button>
+    </form>
+
+    <ul id="result-list">
+
+    </ul>
+    <div id="see-more"><button>See more</button></div>
+    </div>
+
+    <div id="tier-1">
+    </div>
+
+    <script>
+      const codeList = [
+        {
+          codeType: "ICD-10-CM",
+          code: "F19250",
+          tier: 1,
+          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PSYCH D/O W/DEL",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F19251",
+          tier: 1,
+          description: "OTH PSYCHOACTV SBSTNC DEPND IND PSYCH D/O HALLUC",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F1926",
+          tier: 1,
+          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST AMNES",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F1927",
+          tier: 1,
+          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST DEMENT",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F1997",
+          tier: 1,
+          description:
+            "Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "K7011",
+          tier: 1,
+          description: "Alcoholic hepatitis with ascites",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "K7031",
+          tier: 1,
+          description: "Alcoholic cirrhosis of liver with ascites",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F10221",
+          tier: 1,
+          description: "ALCOHOL DEPENDENCE WITH INTOXICATION DELIRIUM",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F10259",
+          tier: 1,
+          description: "ALCOHOL DEPENDENCE W/INDUCED PSYCHOTIC D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F11259",
+          tier: 1,
+          description: "OPIOID DEPEND W/INDUCD PSYCHOTIC D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F12259",
+          tier: 1,
+          description: "CANNABIS DEPENDENCE W/PSYCHOTIC DISORDER UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F14259",
+          tier: 1,
+          description: "COCAINE DEPENDENCE W/INDUCED PSYCHOT D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F15259",
+          tier: 1,
+          description: "OTH STIMULANT DEPEND W/INDUCED PSYCHOT D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F16259",
+          tier: 1,
+          description: "HALLUCINOGEN DEPENDENCE W/INDUCD PSYCHOT D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F18259",
+          tier: 1,
+          description: "INHALANT DEPEND W/INHAL-INDUCD PSYCHOT D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F19259",
+          tier: 1,
+          description: "OTH PSYCHOACTV SBSTNC DEPEND INDUC PSYCH D/O UNS",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "I426",
+          tier: 1,
+          description: "Alcoholic cardiomyopathy",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "K7040",
+          tier: 1,
+          description: "Alcoholic hepatic failure without coma",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F061",
+          tier: 1,
+          description: "Catatonic disorder due to known physiological condition",
+        },
+        {
+          codeType: "ICD-10-CM",
+          code: "F50012",
+          tier: 1,
+          description: "Anorexia nervosa, restricting type, severe",
+        },
+      ];
+      var currentEnd = 0;
+      var currentResults = codeList.map(obj => structuredClone(obj));
+
+      window.itemToHTML = function(item) {
+        return item.code + " " + item.description + " (tier" + item.tier + ")";
+      };
+
+      window.fillResults = function(items) {
+        const res = document.getElementById('result-list');
+        for (const item of items) {
+          const newEl = document.createElement('li');
+          newEl.innerHTML = itemToHTML(item);
+          res.appendChild(newEl);
+        }
+      };
+
+      window.seeMoreClicked = function() {
+        fillResults(currentResults.slice(currentEnd, currentEnd + 10));
+        currentEnd += 10;
+        if (currentEnd >= currentResults.length){
+          document.getElementById('see-more').setAttribute('disabled', '');
+        }
+      };
+
+      window.searchSubmitted = function(event) {
+        event.preventDefault();
+        const query = document.getElementById('search-input').value.toLowerCase();
+        currentResults = codeList.filter(function(item) {
+          return item.description.toLowerCase().includes(query);
+        });
+        currentEnd = 0;
+        document.getElementById('result-list').innerHTML = '';
+        document.getElementById('see-more').removeAttribute('disabled');
+        document.getElementById('clear-button').disabled = query === '';
+        seeMoreClicked();
+      };
+
+      window.clearClicked = function() {
+        document.getElementById('search-input').value = '';
+        currentResults = codeList.map(obj => structuredClone(obj));
+        currentEnd = 0;
+        document.getElementById('result-list').innerHTML = '';
+        document.getElementById('see-more').removeAttribute('disabled');
+        document.getElementById('clear-button').disabled = true;
+        seeMoreClicked();
+      };
+
+      document.querySelector('form').addEventListener('submit', searchSubmitted);
+      document.getElementById('clear-button').addEventListener('click', clearClicked);
+
+      document.getElementById('see-more').addEventListener('click', seeMoreClicked);
+
+      document.addEventListener('DOMContentLoaded', function() {
+        seeMoreClicked();
+      });
+    </script>
+  </body>
+
+</html>

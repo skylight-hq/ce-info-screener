@@ -176,6 +176,32 @@
     </p>
 
 
+    <h2>Qualifying medical conditions</h2>
+    <div class="tab-bar" role="tablist" aria-label="Qualifying medical conditions">
+      <h2 class="tab-title active" role="tab" tabindex="0" aria-selected="true" data-target="search">Search</h2>
+      <h2 class="tab-title" role="tab" tabindex="0" aria-selected="false" data-target="tier-1">Tier 1</h2>
+    </div>
+
+    <div id="search" class="tab-panel active" role="tabpanel">
+    <form>
+      <label for="search-input">Search</label>
+      <input type="search" id="search-input" name="q">
+      <input type="submit" value="Search">
+      <button type="button" id="clear-button" disabled>Clear</button>
+    </form>
+
+    <ul id="result-list">
+
+    </ul>
+    <div id="see-more"><button>See more</button></div>
+    </div>
+
+    <div id="tier-1" class="tab-panel" role="tabpanel">
+      <ul id="tier-1-list"></ul>
+    </div>
+
+
+
     <p>
     If you have a Tier 1 condition, we will use data from your health care
     providers to verify that you have been diagnosed with the condition and
@@ -202,30 +228,6 @@
     Be sure to tell us you think you have a condition that means you don’t
     have to meet work requirements in your application or during your renewal.</p>
 
-    <h2>Qualifying medical conditions</h2>
-
-    <div class="tab-bar" role="tablist" aria-label="Qualifying medical conditions">
-      <h2 class="tab-title active" role="tab" tabindex="0" aria-selected="true" data-target="search">Search</h2>
-      <h2 class="tab-title" role="tab" tabindex="0" aria-selected="false" data-target="tier-1">Tier 1</h2>
-    </div>
-
-    <div id="search" class="tab-panel active" role="tabpanel">
-    <form>
-      <label for="search-input">Search</label>
-      <input type="search" id="search-input" name="q">
-      <input type="submit" value="Search">
-      <button type="button" id="clear-button" disabled>Clear</button>
-    </form>
-
-    <ul id="result-list">
-
-    </ul>
-    <div id="see-more"><button>See more</button></div>
-    </div>
-
-    <div id="tier-1" class="tab-panel" role="tabpanel">
-      <ul id="tier-1-list"></ul>
-    </div>
 
     <script>
       const codeList = [

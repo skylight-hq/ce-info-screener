@@ -1,0 +1,2242 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1010",
+        "Code Description":"Alcohol abuse, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10120",
+        "Code Description":"Alcohol abuse with intoxication, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10121",
+        "Code Description":"ALCOHOL ABUSE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10129",
+        "Code Description":"Alcohol abuse with intoxication, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1014",
+        "Code Description":"ALCOHOL ABUSE WITH ALCOHOL-INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10150",
+        "Code Description":"ALCOHOL ABUSE W\/INDUCED PSYCHOTIC D\/O W\/DELUSION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10151",
+        "Code Description":"ALCOHOL ABUSE W\/INDUCED PSYCHOTIC D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10159",
+        "Code Description":"ALCOHOL ABUSE W\/ALCOHOL-INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10180",
+        "Code Description":"ALCOHOL ABUSE W\/ALCOHOL-INDUCED ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10182",
+        "Code Description":"Alcohol abuse with alcohol-induced sleep disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10188",
+        "Code Description":"Alcohol abuse with other alcohol-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1019",
+        "Code Description":"Alcohol abuse with unspecified alcohol-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1020",
+        "Code Description":"Alcohol dependence, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10220",
+        "Code Description":"Alcohol dependence with intoxication, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10221",
+        "Code Description":"ALCOHOL DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10229",
+        "Code Description":"Alcohol dependence with intoxication, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10230",
+        "Code Description":"Alcohol dependence with withdrawal, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10231",
+        "Code Description":"ALCOHOL DEPENDENCE WITH WITHDRAWAL DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10232",
+        "Code Description":"ALCOHOL DEPENDENCE WITHDRAWAL PERCEPTUAL DISTURB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10239",
+        "Code Description":"Alcohol dependence with withdrawal, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1024",
+        "Code Description":"ALCOHOL DEPENDENCE W\/ALCOHOL-INDUCED MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10250",
+        "Code Description":"ALCOHOL DEPENDENCE INDUCD PSYCHOT D\/O DELUSION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10251",
+        "Code Description":"ALCOHOL DEPENDENCE INDUCED PSYCHOTIC D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10259",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCED PSYCHOTIC D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1026",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCD-PERSIST AMNESTIC D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1027",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10280",
+        "Code Description":"ALCOHOL DEPENDENCE W\/ALCOHOL-INDUCED ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10282",
+        "Code Description":"Alcohol dependence with alcohol-induced sleep disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10288",
+        "Code Description":"Alcohol dependence with other alcohol-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1029",
+        "Code Description":"Alcohol dependence with unspecified alcohol-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1097",
+        "Code Description":"ALCOHOL USE UNS W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1110",
+        "Code Description":"Opioid abuse, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11120",
+        "Code Description":"Opioid abuse with intoxication, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11121",
+        "Code Description":"OPIOID ABUSE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11122",
+        "Code Description":"OPIOID ABUSE W\/INTOXICATION W\/PERCEPTUAL DISTURB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11129",
+        "Code Description":"Opioid abuse with intoxication, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1114",
+        "Code Description":"OPIOID ABUSE WITH OPIOID-INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11150",
+        "Code Description":"OPIOID ABUSE W\/INDUCD PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11151",
+        "Code Description":"OPIOID ABUSE W\/INDUCD PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11159",
+        "Code Description":"OPIOID ABUSE W\/OPIOID-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11182",
+        "Code Description":"Opioid abuse with opioid-induced sleep disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11188",
+        "Code Description":"Opioid abuse with other opioid-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1119",
+        "Code Description":"Opioid abuse with unspecified opioid-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1120",
+        "Code Description":"Opioid dependence, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11220",
+        "Code Description":"Opioid dependence with intoxication, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11221",
+        "Code Description":"OPIOID DEPEND W\/ INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11222",
+        "Code Description":"OPIOID DEPEND W\/ INTOXICATION W\/PERCEPTUAL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11229",
+        "Code Description":"Opioid dependence with intoxication, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1123",
+        "Code Description":"OPIOID DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1124",
+        "Code Description":"OPIOID DEPEND W\/INDUCD MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11250",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11251",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11259",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11282",
+        "Code Description":"Opioid dependence with opioid-induced sleep disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11288",
+        "Code Description":"Opioid dependence with other opioid-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1129",
+        "Code Description":"Opioid dependence with unspecified opioid-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1210",
+        "Code Description":"Cannabis abuse, uncomplicated                                                                                                                                                                                                                                  "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12120",
+        "Code Description":"Cannabis abuse with intoxication, uncomplicated                                                                                                                                                                                                                "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12121",
+        "Code Description":"CANNABIS ABUSE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12122",
+        "Code Description":"CANNABIS ABUSE W\/INTOX W\/PERCEPTUAL DISTURB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12129",
+        "Code Description":"Cannabis abuse with intoxication, unspecified                                                                                                                                                                                                                  "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12150",
+        "Code Description":"CANNABIS ABUSE W\/PSYCHOTIC DISORDER W\/ DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12151",
+        "Code Description":"CANNABIS ABUSE W\/PSYCHOT D\/O W\/HALLUCINATIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12159",
+        "Code Description":"CANNABIS ABUSE W\/ PSYCHOTIC DISORDER UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12180",
+        "Code Description":"CANNABIS ABUSE W\/CANNABIS-INDUCED ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12188",
+        "Code Description":"Cannabis abuse with other cannabis-induced disorder                                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1219",
+        "Code Description":"Cannabis abuse with unspecified cannabis-induced disorder                                                                                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1220",
+        "Code Description":"Cannabis dependence, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12220",
+        "Code Description":"Cannabis dependence with intoxication, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12221",
+        "Code Description":"CANNABIS DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12222",
+        "Code Description":"CANNABIS DEPENDENCE W\/INTOX W\/PERCEPTUAL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12229",
+        "Code Description":"Cannabis dependence with intoxication, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1223",
+        "Code Description":"Cannabis dependence with withdrawal"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12250",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12251",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12259",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOTIC DISORDER UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1228",
+        "Code Description":"Cannabis dependence with other cannabis-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12280",
+        "Code Description":"CANNABIS DEPENDENCE W\/CANNABIS-INDUC ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12288",
+        "Code Description":"Cannabis dependence with other cannabis-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1229",
+        "Code Description":"Cannabis dependence with unspecified cannabis-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1310",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse, uncomplicated                                                                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13120",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse with intoxication, uncomplicated                                                                                                                                                                                        "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13121",
+        "Code Description":"SEDATIVE HYPNOTIC\/ANXIOLYT ABUS W\/INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13129",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse with intoxication, unspecified                                                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1314",
+        "Code Description":"SEDATIVE HYP\/ANXIOLYTIC ABUSE W\/INDUCED MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13150",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC ABUSE IND PSYCH D\/O DELUS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13151",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC ABUSE IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13159",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC ABUSE IND PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13180",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC ABUSE W\/INDUCD ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13182",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sleep disorder                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13188",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced disorder                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1319",
+        "Code Description":"Sedative, hypnotic or anxiolytic abuse with unspecified sedative, hypnotic or anxiolytic-induced disorder                                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1320",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence, uncomplicated                                                                                                                                                                                                     "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13220",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with intoxication, uncomplicated                                                                                                                                                                                   "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13221",
+        "Code Description":"SEDATIVE HYP\/ANXIOLYTIC DEPEND W\/INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13229",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with intoxication, unspecified                                                                                                                                                                                     "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13230",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with withdrawal, uncomplicated                                                                                                                                                                                                                                                                                                                                                 "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13231",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/WITHDRWL DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13232",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/D W\/PERCEPTL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13239",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with withdrawal, unspecified                                                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1324",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/INDUCD MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13250",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/IND PSYCH D\/O DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13251",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13259",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1326",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST AMNES D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1327",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13280",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND W\/INDUC ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13282",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sleep disorder                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13288",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced disorder                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1329",
+        "Code Description":"Sedative, hypnotic or anxiolytic dependence with unspecified sedative, hypnotic or anxiolytic-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1397",
+        "Code Description":"Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1410",
+        "Code Description":"Cocaine abuse, uncomplicated                                                                                                                                                                                                                                   "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14120",
+        "Code Description":"Cocaine abuse with intoxication, uncomplicated                                                                                                                                                                                                                 "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14121",
+        "Code Description":"COCAINE ABUSE WITH INTOXICATION WITH DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14122",
+        "Code Description":"COCAINE ABUSE W\/INTOXICATION W\/PERCEPTUAL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14129",
+        "Code Description":"Cocaine abuse with intoxication, unspecified                                                                                                                                                                                                                   "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1414",
+        "Code Description":"COCAINE ABUSE WITH COCAINE-INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14150",
+        "Code Description":"COCAINE ABUSE W\/INDUCD PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14151",
+        "Code Description":"COCAINE ABUSE W\/INDUCD PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14159",
+        "Code Description":"COCAINE ABUSE W\/COCAINE-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14180",
+        "Code Description":"COCAINE ABUSE W\/COCAINE-INDUCED ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14182",
+        "Code Description":"Cocaine abuse with cocaine-induced sleep disorder                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14188",
+        "Code Description":"Cocaine abuse with other cocaine-induced disorder                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1419",
+        "Code Description":"Cocaine abuse with unspecified cocaine-induced disorder                                                                                                                                                                                                        "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1420",
+        "Code Description":"Cocaine dependence, uncomplicated                                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14220",
+        "Code Description":"Cocaine dependence with intoxication, uncomplicated                                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14221",
+        "Code Description":"COCAINE DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14222",
+        "Code Description":"COCAINE DEPENDENCE W\/INTOX W\/PERCEPTUAL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14229",
+        "Code Description":"Cocaine dependence with intoxication, unspecified                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1423",
+        "Code Description":"COCAINE DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1424",
+        "Code Description":"COCAINE DEPENDENCE W\/COCAINE-INDUCED MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14250",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/DELUSN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14251",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14259",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14280",
+        "Code Description":"COCAINE DEPENDENCE W\/COCAINE-INDUCED ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14282",
+        "Code Description":"Cocaine dependence with cocaine-induced sleep disorder                                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14288",
+        "Code Description":"Cocaine dependence with other cocaine-induced disorder                                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1429",
+        "Code Description":"Cocaine dependence with unspecified cocaine-induced disorder                                                                                                                                                                                                   "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1510",
+        "Code Description":"Other stimulant abuse, uncomplicated                                                                                                                                                                                                                           "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15120",
+        "Code Description":"Other stimulant abuse with intoxication, uncomplicated                                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15121",
+        "Code Description":"OTHER STIMULANT ABUSE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15122",
+        "Code Description":"OTHER STIMULANT ABUSE W\/INTOX W\/PERCEPTUAL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15129",
+        "Code Description":"Other stimulant abuse with intoxication, unspecified                                                                                                                                                                                                           "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1514",
+        "Code Description":"OTHER STIMULANT ABUSE W\/INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15150",
+        "Code Description":"OTHER STIMULANT ABUSE W\/INDUCD PSYCHOT D\/O W\/DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15151",
+        "Code Description":"OTHER STIMULANT ABUSE INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15159",
+        "Code Description":"OTHER STIMULANT ABUSE W\/INDUC PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15180",
+        "Code Description":"OTHER STIMULANT ABUSE W\/INDUCED ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15182",
+        "Code Description":"Other stimulant abuse with stimulant-induced sleep disorder                                                                                                                                                                                                    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15188",
+        "Code Description":"Other stimulant abuse with other stimulant-induced disorder                                                                                                                                                                                                    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1519",
+        "Code Description":"Other stimulant abuse with unspecified stimulant-induced disorder                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1520",
+        "Code Description":"Other stimulant dependence, uncomplicated                                                                                                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15220",
+        "Code Description":"Other stimulant dependence with intoxication, uncomplicated                                                                                                                                                                                                    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15221",
+        "Code Description":"OTHER STIMULANT DEPENDENCE W\/INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15222",
+        "Code Description":"OTHER STIMULANT DEPENDENCE INTOX W\/PERCEPTL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15229",
+        "Code Description":"Other stimulant dependence with intoxication, unspecified                                                                                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1523",
+        "Code Description":"OTHER STIMULANT DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1524",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15250",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O W\/DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15251",
+        "Code Description":"OTH STIMULANT DEPEND INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15259",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15280",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15282",
+        "Code Description":"Other stimulant dependence with stimulant-induced sleep disorder                                                                                                                                                                                               "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15288",
+        "Code Description":"Other stimulant dependence with other stimulant-induced disorder                                                                                                                                                                                               "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1529",
+        "Code Description":"Other stimulant dependence with unspecified stimulant-induced disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1610",
+        "Code Description":"Hallucinogen abuse, uncomplicated                                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16120",
+        "Code Description":"Hallucinogen abuse with intoxication, uncomplicated                                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16121",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INTOXICATION WITH DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16122",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INTOX W\/PERCEPTUAL DISTURB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16129",
+        "Code Description":"Hallucinogen abuse with intoxication, unspecified                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1614",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16150",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INDUCED PSYCHOT D\/O W\/DELUS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16151",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INDUCD PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16159",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INDUCD PSYCHOT DISORDER UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16180",
+        "Code Description":"HALLUCINOGEN ABUSE W\/INDUCED ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16183",
+        "Code Description":"HALLUCINOGEN ABUSE W\/PERSISTING PERCEPTION D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16188",
+        "Code Description":"Hallucinogen abuse with other hallucinogen-induced disorder                                                                                                                                                                                                    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1619",
+        "Code Description":"Hallucinogen abuse with unspecified hallucinogen-induced disorder                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1620",
+        "Code Description":"Hallucinogen dependence, uncomplicated                                                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16220",
+        "Code Description":"Hallucinogen dependence with intoxication, uncomplicated                                                                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16221",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INTOX W\/DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16229",
+        "Code Description":"Hallucinogen dependence with intoxication, unspecified                                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1624",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16250",
+        "Code Description":"HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/DELUSION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16251",
+        "Code Description":"HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16259",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16280",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INDUC ANXIETY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16283",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/PERSIST PERCEPTION D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16288",
+        "Code Description":"Hallucinogen dependence with other hallucinogen-induced disorder                                                                                                                                                                                               "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1629",
+        "Code Description":"Hallucinogen dependence with unspecified hallucinogen-induced disorder                                                                                                                                                                                         "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1650",
+        "Code Description":"Hallucinogen dependence with hallucinogen-induced psychotic disorder with delusions                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1810",
+        "Code Description":"Inhalant abuse, uncomplicated                                                                                                                                                                                                                                  "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18120",
+        "Code Description":"Inhalant abuse with intoxication, uncomplicated                                                                                                                                                                                                                "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18121",
+        "Code Description":"INHALANT ABUSE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18129",
+        "Code Description":"Inhalant abuse with intoxication, unspecified                                                                                                                                                                                                                  "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1814",
+        "Code Description":"INHALANT ABUSE W\/INHALANT-INDUCED MOOD DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18150",
+        "Code Description":"INHALANT ABUSE W\/INDUCED PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18151",
+        "Code Description":"INHALANT ABUSE W\/INDUCED PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18159",
+        "Code Description":"INHALANT ABUSE W\/INHALANT-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1817",
+        "Code Description":"INHALANT ABUSE WITH INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18180",
+        "Code Description":"INHALANT ABUSE W\/INHALANT-INDUCED ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18188",
+        "Code Description":"Inhalant abuse with other inhalant-induced disorder                                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1819",
+        "Code Description":"Inhalant abuse with unspecified inhalant-induced disorder                                                                                                                                                                                                      "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1820",
+        "Code Description":"Inhalant dependence, uncomplicated                                                                                                                                                                                                                             "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18220",
+        "Code Description":"Inhalant dependence with intoxication, uncomplicated                                                                                                                                                                                                           "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18221",
+        "Code Description":"INHALANT DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18229",
+        "Code Description":"Inhalant dependence with intoxication, unspecified                                                                                                                                                                                                             "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1824",
+        "Code Description":"INHALANT DEPENDENCE W\/INHALANT-INDUCED MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18250",
+        "Code Description":"INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18251",
+        "Code Description":"INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18259",
+        "Code Description":"INHALANT DEPEND W\/INHAL-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1827",
+        "Code Description":"INHALANT DEPENDENCE W\/INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18280",
+        "Code Description":"INHALANT DEPENDENCE W\/INHAL-INDUCD ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18288",
+        "Code Description":"Inhalant dependence with other inhalant-induced disorder                                                                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1829",
+        "Code Description":"Inhalant dependence with unspecified inhalant-induced disorder    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1897",
+        "Code Description":"Inhalant use, unspecified with inhalant-induced persisting dementia                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1910",
+        "Code Description":"Other psychoactive substance abuse, uncomplicated                                                                                                                                                                                                              "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19120",
+        "Code Description":"Other psychoactive substance abuse with intoxication, uncomplicated                                                                                                                                                                                            "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19121",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC ABUSE INTOXICAT DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19122",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC ABUSE INTOX PERCEPT DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19129",
+        "Code Description":"Other psychoactive substance abuse with intoxication, unspecified                                                                                                                                                                                                                                                                                                                                       "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1914",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC ABUSE W\/INDUCD MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19150",
+        "Code Description":"OTH PSYCHOACTIV SBSTNC ABUSE IND PSYCHOT D\/O DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19151",
+        "Code Description":"OTH PSYCHOACTV SBSTNC ABUSE IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19159",
+        "Code Description":"OTH PSYCHOACTIV SBSTNC ABUSE INDUC PSYCH D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1916",
+        "Code Description":"OTH PSYCHOACTV SBSTNC ABUS IND PERSIST AMNES D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1917",
+        "Code Description":"OTH PSYCHOACTV SBSTNC ABUSE INDUC PERSIST DEMENT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19180",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC ABUSE INDUCD ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19182",
+        "Code Description":"Other psychoactive substance abuse with psychoactive substance-induced sleep disorder                                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19188",
+        "Code Description":"Other psychoactive substance abuse with other psychoactive substance-induced disorder                                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1919",
+        "Code Description":"Other psychoactive substance abuse with unspecified psychoactive substance-induced disorder                                                                                                                                                                    "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19221",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEPEND INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19222",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND INTOX PERCEPTL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19231",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEPEND WITH W\/D DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19232",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND W\/D W\/PERCEPTL DIST"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1924",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEPEND W\/INDUCD MOOD D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19250",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PSYCH D\/O W\/DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19251",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19259",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND INDUC PSYCH D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1926",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST AMNES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1927",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST DEMENT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19280",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEP W\/INDUC ANXIETY D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19282",
+        "Code Description":"Other psychoactive substance dependence with psychoactive substance-induced sleep disorder                                                                                                                                                                     "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19288",
+        "Code Description":"Other psychoactive substance dependence with other psychoactive substance-induced disorder                                                                                                                                                                     "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1929",
+        "Code Description":"Other psychoactive substance dependence with unspecified psychoactive substance-induced disorder                                                                                                                                                               "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1997",
+        "Code Description":"Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G621",
+        "Code Description":"Alcoholic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I426",
+        "Code Description":"Alcoholic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2920",
+        "Code Description":"Alcoholic gastritis without bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2921",
+        "Code Description":"Alcoholic gastritis with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7010",
+        "Code Description":"Alcoholic hepatitis without ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7011",
+        "Code Description":"Alcoholic hepatitis with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K702",
+        "Code Description":"Alcoholic fibrosis and sclerosis of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7030",
+        "Code Description":"Alcoholic cirrhosis of liver without ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7031",
+        "Code Description":"Alcoholic cirrhosis of liver with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7040",
+        "Code Description":"Alcoholic hepatic failure without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7041",
+        "Code Description":"Alcoholic hepatic failure with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K709",
+        "Code Description":"Alcoholic liver disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0x2",
+        "Code Description":"intentional self- harm by poisoning by opium"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1x1",
+        "Code Description":"unintentional self- harm by poisoning by heroin"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1x2",
+        "Code Description":"intentional self- harm by poisoning by heroin"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2x1",
+        "Code Description":"unintentional self- harm by poisoning by other opioids"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2x2",
+        "Code Description":"intentional self- harm by poisoning by other opioids"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3x1",
+        "Code Description":"unintentional self- harm by poisoning by methadone"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3x2",
+        "Code Description":"intentional self- harm by poisoning by methadone"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.411",
+        "Code Description":"unintentional self- harm by poisoning by fentanyl and analogs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.412",
+        "Code Description":"intentional self- harm by poisoning by fentanyl and analogs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.421",
+        "Code Description":"unintentional self- harm by poisoning by tramadol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.422",
+        "Code Description":"intentional self- harm by poisoning by  tramadol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.491",
+        "Code Description":"unintentional self- harm by poisoning by other synthetic narcotics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.492",
+        "Code Description":"intentional self- harm by poisoning by  other synthetic narcotics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.5x1",
+        "Code Description":"unintentional self- harm by poisoning by cocaine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.5x2",
+        "Code Description":"intentional self- harm by poisoning by cocaine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.711",
+        "Code Description":"unintentional self- harm by poisoning by cannabis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.712",
+        "Code Description":"intentional self- harm by poisoning by cannabis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.721",
+        "Code Description":"unintentional self- harm by poisoning by cannabinoids"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.722",
+        "Code Description":"intentional self- harm by poisoning by cannabinoids"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T42.3x1",
+        "Code Description":"unintentional self- harm by poisoning by barbiturates"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T42.3x2",
+        "Code Description":"intentional self- harm by poisoning by barbiturates"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T42.4x1",
+        "Code Description":"unintentional self- harm by poisoning by benzodiazepines"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T42.4x2",
+        "Code Description":"intentional self- harm by poisoning by benzodiazepines"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.651",
+        "Code Description":"unintentional self- harm by poisoning by  methamphetamines"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.652",
+        "Code Description":"intentional self- harm by poisoning by methamphetamines"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0x1",
+        "Code Description":"unintentional Toxic effect of alcohol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0x2",
+        "Code Description":"intentional Toxic effect of alcohol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.0",
+        "Code Description":"Abuse of antacids"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.1",
+        "Code Description":"Abuse of herbal or folk remedies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.2",
+        "Code Description":"Abuse of laxatives"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.3",
+        "Code Description":"Abuse of steroids or hormones"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.4",
+        "Code Description":"Abuse of vitamins"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F55.8",
+        "Code Description":"Abuse of other non-psychoactive substances"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X1A        Poisoning by opium, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X1D        Poisoning by opium, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X1S        Poisoning by opium, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X2A        Poisoning by opium, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X2D        Poisoning by opium, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X2S        Poisoning by opium, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X3A        Poisoning by opium, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X3D        Poisoning by opium, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X3S        Poisoning by opium, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X4A        Poisoning by opium, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X4D        Poisoning by opium, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X4S        Poisoning by opium, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X5A        Adverse effect of opium, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X5D        Adverse effect of opium, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.0X5S        Adverse effect of opium, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X1A        Poisoning by heroin, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X1D        Poisoning by heroin, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X1S        Poisoning by heroin, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X2A        Poisoning by heroin, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X2D        Poisoning by heroin, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X2S        Poisoning by heroin, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X3A        Poisoning by heroin, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X3D        Poisoning by heroin, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X3S        Poisoning by heroin, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X4A        Poisoning by heroin, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X4D        Poisoning by heroin, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.1X4S        Poisoning by heroin, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X1A        Poisoning by other opioids, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X1D        Poisoning by other opioids, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X1S        Poisoning by other opioids, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X2A        Poisoning by other opioids, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X2D        Poisoning by other opioids, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X2S        Poisoning by other opioids, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X3A        Poisoning by other opioids, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X3D        Poisoning by other opioids, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X3S        Poisoning by other opioids, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X4A        Poisoning by other opioids, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X4D        Poisoning by other opioids, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X4S        Poisoning by other opioids, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X5A        Adverse effect of other opioids, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X5D        Adverse effect of other opioids, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.2X5S        Adverse effect of other opioids, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X1A        Poisoning by methadone, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X1D        Poisoning by methadone, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X1S        Poisoning by methadone, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X2A        Poisoning by methadone, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X2D        Poisoning by methadone, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X2S        Poisoning by methadone, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X3A        Poisoning by methadone, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X3D        Poisoning by methadone, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X3S        Poisoning by methadone, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X4A        Poisoning by methadone, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X4D        Poisoning by methadone, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X4S        Poisoning by methadone, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X5A        Adverse effect of methadone, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X5D        Adverse effect of methadone, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.3X5S        Adverse effect of methadone, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.411A        Poisoning by fentanyl or fentanyl analogs, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.411D        Poisoning by fentanyl or fentanyl analogs, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.411S        Poisoning by fentanyl or fentanyl analogs, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.412A        Poisoning by fentanyl or fentanyl analogs, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.412D        Poisoning by fentanyl or fentanyl analogs, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.412S        Poisoning by fentanyl or fentanyl analogs, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.413A        Poisoning by fentanyl or fentanyl analogs, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.413D        Poisoning by fentanyl or fentanyl analogs, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.413S        Poisoning by fentanyl or fentanyl analogs, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.414A        Poisoning by fentanyl or fentanyl analogs, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.414D        Poisoning by fentanyl or fentanyl analogs, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.414S        Poisoning by fentanyl or fentanyl analogs, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.415A        Adverse effect of fentanyl or fentanyl analogs, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.415D        Adverse effect of fentanyl or fentanyl analogs, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.415S        Adverse effect of fentanyl or fentanyl analogs, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.421A        Poisoning by tramadol, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.421D        Poisoning by tramadol, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.421S        Poisoning by tramadol, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.422A        Poisoning by tramadol, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.422D        Poisoning by tramadol, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.422S        Poisoning by tramadol, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.423A        Poisoning by tramadol, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.423D        Poisoning by tramadol, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.423S        Poisoning by tramadol, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.424A        Poisoning by tramadol, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.424D        Poisoning by tramadol, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.424S        Poisoning by tramadol, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.425A        Adverse effect of tramadol, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.425D        Adverse effect of tramadol, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.425S        Adverse effect of tramadol, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.491A        Poisoning by other synthetic narcotics, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.491D        Poisoning by other synthetic narcotics, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.491S        Poisoning by other synthetic narcotics, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.492A        Poisoning by other synthetic narcotics, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.492D        Poisoning by other synthetic narcotics, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.492S        Poisoning by other synthetic narcotics, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.493A        Poisoning by other synthetic narcotics, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.493D        Poisoning by other synthetic narcotics, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.493S        Poisoning by other synthetic narcotics, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.494A        Poisoning by other synthetic narcotics, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.494D        Poisoning by other synthetic narcotics, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.494S        Poisoning by other synthetic narcotics, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.495A        Adverse effect of other synthetic narcotics, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.495D        Adverse effect of other synthetic narcotics, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.495S        Adverse effect of other synthetic narcotics, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X1A        Poisoning by other synthetic narcotics, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X1D        Poisoning by other synthetic narcotics, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X1S        Poisoning by other synthetic narcotics, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X2A        Poisoning by other synthetic narcotics, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X2D        Poisoning by other synthetic narcotics, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X2S        Poisoning by other synthetic narcotics, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X3A        Poisoning by other synthetic narcotics, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X3D        Poisoning by other synthetic narcotics, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X3S        Poisoning by other synthetic narcotics, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X4A        Poisoning by other synthetic narcotics, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X4D        Poisoning by other synthetic narcotics, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X4S        Poisoning by other synthetic narcotics, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X5A        Adverse effect of other synthetic narcotics, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X5D        Adverse effect of other synthetic narcotics, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.4X5S        Adverse effect of other synthetic narcotics, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.601A        Poisoning by unspecified narcotics, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.601D        Poisoning by unspecified narcotics, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.601S        Poisoning by unspecified narcotics, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.602A        Poisoning by unspecified narcotics, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.602D        Poisoning by unspecified narcotics, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.602S        Poisoning by unspecified narcotics, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.603A        Poisoning by unspecified narcotics, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.603D        Poisoning by unspecified narcotics, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.603S        Poisoning by unspecified narcotics, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.604A        Poisoning by unspecified narcotics, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.604D        Poisoning by unspecified narcotics, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.604S        Poisoning by unspecified narcotics, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.605A        Adverse effect of unspecified narcotics, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.605D        Adverse effect of unspecified narcotics, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.605S        Adverse effect of unspecified narcotics, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.691A        Poisoning by other narcotics, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.691D        Poisoning by other narcotics, accidental (unintentional), subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.691S        Poisoning by other narcotics, accidental (unintentional), sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.692A        Poisoning by other narcotics, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.692D        Poisoning by other narcotics, intentional self-harm, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.692S        Poisoning by other narcotics, intentional self-harm, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.693A        Poisoning by other narcotics, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.693D        Poisoning by other narcotics, assault, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.693S        Poisoning by other narcotics, assault, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.694A        Poisoning by other narcotics, undetermined, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.694D        Poisoning by other narcotics, undetermined, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.694S        Poisoning by other narcotics, undetermined, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.695A        Adverse effect of other narcotics, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.695D        Adverse effect of other narcotics, subsequent encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.695S        Adverse effect of other narcotics, sequela",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.711A        Poisoning by cannabis, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.721A        Poisoning by synthetic cannabinoids, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.7X1A        Poisoning by cannabis (derivatives), accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.8X1A        Poisoning by lysergide [LSD], accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.901A        Poisoning by unspecified psychodysleptics [hallucinogens], accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40.991A        Poisoning by other psychodysleptics [hallucinogens], accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0X1A        Toxic effect of ethanol, accidental (unintentional), initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0X2A        Toxic effect of ethanol, intentional self-harm, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0X3A        Toxic effect of ethanol, assault, initial encounter",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T51.0X4A        Toxic effect of ethanol, undetermined, initial encounter",
+        "Code Description":null
+    }
+]

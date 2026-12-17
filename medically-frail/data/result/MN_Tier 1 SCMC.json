@@ -1,0 +1,2562 @@
+[
+    {
+        "Code Type":"Neurological",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1221",
+        "Code Description":"Amyotrophic lateral sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G800",
+        "Code Description":"Spastic quadriplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G801",
+        "Code Description":"Spastic diplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G802",
+        "Code Description":"Spastic hemiplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35C1",
+        "Code Description":"Active secondary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35B1",
+        "Code Description":"Active primary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G0491",
+        "Code Description":"Post-infectious encephalitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R403",
+        "Code Description":"persistent vegetative state"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40001",
+        "Code Description":"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40011",
+        "Code Description":"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40019",
+        "Code Description":"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40111",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40119",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40201",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40211",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40219",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40311",
+        "Code Description":"Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40319",
+        "Code Description":"Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40401",
+        "Code Description":"Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40411",
+        "Code Description":"Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40419",
+        "Code Description":"Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40501",
+        "Code Description":"Epileptic seizures related to external causes, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40801",
+        "Code Description":"Other epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40803",
+        "Code Description":"Other epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40804",
+        "Code Description":"Other epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40811",
+        "Code Description":"Lennox-Gastaut syndrome, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40813",
+        "Code Description":"Lennox-Gastaut syndrome, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40814",
+        "Code Description":"Lennox-Gastaut syndrome, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40821",
+        "Code Description":"Epileptic spasms, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40823",
+        "Code Description":"Epileptic spasms, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40824",
+        "Code Description":"Epileptic spasms, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40833",
+        "Code Description":"Dravet syndrome, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40834",
+        "Code Description":"Dravet syndrome, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40841",
+        "Code Description":"KCNQ2-related epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40843",
+        "Code Description":"KCNQ2-related epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40844",
+        "Code Description":"KCNQ2-related epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40901",
+        "Code Description":"Epilepsy, unspecified, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40911",
+        "Code Description":"Epilepsy, unspecified, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40919",
+        "Code Description":"Epilepsy, unspecified, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40A01",
+        "Code Description":"Absence epileptic syndrome, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40A11",
+        "Code Description":"Absence epileptic syndrome, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40A19",
+        "Code Description":"Absence epileptic syndrome, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G463",
+        "Code Description":"Brain stem stroke syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G464",
+        "Code Description":"Cerebellar stroke syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G465",
+        "Code Description":"Pure motor lacunar syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G702",
+        "Code Description":"Congenital and developmental myasthenia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G731",
+        "Code Description":"Lambert-Eaton syndrome in neoplastic disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69031",
+        "Code Description":"Monoplegia of R dominant upper limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69032",
+        "Code Description":"Monoplegia of L dominant upper limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69041",
+        "Code Description":"Monoplegia of R dominant lower limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69042",
+        "Code Description":"Monoplegia of L dominant lower limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69051",
+        "Code Description":"R dominant Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69052",
+        "Code Description":"L dominant Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69061",
+        "Code Description":"R dominant other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69062",
+        "Code Description":"L dominant other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69131",
+        "Code Description":"R dominant monoplegia of upper limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69132",
+        "Code Description":"L dominant monoplegia of upper limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69141",
+        "Code Description":"R dominant monoplegia of lower limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69142",
+        "Code Description":"L dominant monoplegia of lower limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69151",
+        "Code Description":"R dominant hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69152",
+        "Code Description":"L dominant hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69161",
+        "Code Description":"R dominant other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69162",
+        "Code Description":"L dominant other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69165",
+        "Code Description":"bilateral other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69065",
+        "Code Description":"bilateral other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69231",
+        "Code Description":"R dominant monoplegia of upper limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69232",
+        "Code Description":"L dominant monoplegia of upper limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69241",
+        "Code Description":"R dominant monoplegia of lower limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69242",
+        "Code Description":"L dominant monoplegia of lower limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69251",
+        "Code Description":"R dominant hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69252",
+        "Code Description":"L dominant hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69261",
+        "Code Description":"R dominant other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69262",
+        "Code Description":"L dominant other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69265",
+        "Code Description":"bilateral other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69351",
+        "Code Description":"Hemiplegia flw cerebral infarct aff rt dom side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69352",
+        "Code Description":"Hemiplegia flw cerebral infarct aff lt dom side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R402",
+        "Code Description":"coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R403",
+        "Code Description":"persistent vegetative state"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R4701",
+        "Code Description":"Aphasia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R532",
+        "Code Description":"Functional quadriplegia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.306",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.346",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.356",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.366",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.376",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.386",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X6",
+        "Code Description":"Epidural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X6",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X6",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X6",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G10",
+        "Code Description":"Huntington\u2019s Disease"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Cardiovascular",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"CPT",
+        "Code":33975,
+        "Code Description":"Insertion of ventricular assist device; extracorporeal, single ventricle"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":33976,
+        "Code Description":"Insertion of ventricular assist device; extracorporeal, biventricular"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"02YA0Z0",
+        "Code Description":"Transplantation of Heart, Allogeneic, Open Approach"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"02YA0Z1",
+        "Code Description":"Transplantation of Heart, Syngeneic, Open Approach"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"02YA0Z2",
+        "Code Description":"Transplantation of Heart, Zooplastic, Open Approach"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"33120-33130",
+        "Code Description":"Excision Procedures of Cardiac Tumor"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"33927-33945",
+        "Code Description":"Heart\/Lung Transplantation Procedures"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"33946-33959",
+        "Code Description":"Extracorporeal Membrane Oxygenation or Extracorporeal Life Support Services and Procedures"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I020",
+        "Code Description":"Rheumatic chorea with heart involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I120",
+        "Code Description":"HYPERTENSIVE CKD W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I132",
+        "Code Description":"HTN HEART & CKD W\/HF W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I1311",
+        "Code Description":"HTN HEART & CKD W\/O HF W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5084",
+        "Code Description":"End stage heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7131",
+        "Code Description":"Pararenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7132",
+        "Code Description":"Juxtarenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7133",
+        "Code Description":"Infrarenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Immunological",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D8131",
+        "Code Description":"Severe combined immunodeficiency due to adenosine deaminase"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D820",
+        "Code Description":"Wiskott-aldrich syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D821",
+        "Code Description":"Di georges syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D89833",
+        "Code Description":"Cytokine release syndrome, grade 3"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D89834",
+        "Code Description":"Cytokine release syndrome, grade 4"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M32.1x",
+        "Code Description":"SLE with organ or system involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D811",
+        "Code Description":"SEVERE COMBINED IMMUNODEF LOW T & B-CELL NUMBERS"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Hematological",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D610",
+        "Code Description":"Constitutional aplastic anemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D6103",
+        "Code Description":"Fanconi anemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D6109",
+        "Code Description":"Other constitutional aplastic anemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D613",
+        "Code Description":"Idiopathic aplastic anemia"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":38240,
+        "Code Description":"Hematopoietic progenitor cell (HPC); allogeneic transplantation per donor"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":38241,
+        "Code Description":"Hematopoietic progenitor cell (HPC); autologous transplantation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D5701",
+        "Code Description":"Hb-ss disease with acute chest syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D5702",
+        "Code Description":"Hb-ss disease with splenic sequestration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57211",
+        "Code Description":"Sickle-cell\/hb-c disease with acute chest syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57212",
+        "Code Description":"Sickle-cell\/hb-c disease with splenic sequestration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57213",
+        "Code Description":"Sickle-cell\/Hb-C disease with cerebral vascular involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57214",
+        "Code Description":"Sickle-cell\/Hb-C disease with dactylitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57218",
+        "Code Description":"Sickle-cell\/Hb-C disease with crisis with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57411",
+        "Code Description":"Sickle-cell thalassemia with acute chest syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57412",
+        "Code Description":"Sickle-cell thalassemia with splenic sequestration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57413",
+        "Code Description":"Sickle-cell thalassemia, unspecified, with cerebral vascular involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57414",
+        "Code Description":"Sickle-cell thalassemia, unspecified, with dactylitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57418",
+        "Code Description":"Sickle-cell thalassemia, unspecified, with crisis with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57811",
+        "Code Description":"Other sickle-cell disorders with acute chest syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57812",
+        "Code Description":"Other sickle-cell disorders with splenic sequestration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57813",
+        "Code Description":"Other sickle-cell disorders with cerebral vascular involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57814",
+        "Code Description":"Other sickle-cell disorders with dactylitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D57818",
+        "Code Description":"Other sickle-cell disorders with crisis with other specified complication"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Cancer",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7801",
+        "Code Description":"Secondary malignant neoplasm of right lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7802",
+        "Code Description":"Secondary malignant neoplasm of left lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C781",
+        "Code Description":"Secondary malignant neoplasm of mediastinum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C782",
+        "Code Description":"Secondary malignant neoplasm of pleura"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7839",
+        "Code Description":"Secondary malignant neoplasm of other respiratory organs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C784",
+        "Code Description":"Secondary malignant neoplasm of small intestine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C785",
+        "Code Description":"Secondary malignant neoplasm of large intestine and rectum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C786",
+        "Code Description":"Secondary malignant neoplasm of retroperitoneum and peritoneum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C787",
+        "Code Description":"Secondary malignant neoplasm of liver and intrahepatic bile duct"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7889",
+        "Code Description":"Secondary malignant neoplasm of other digestive organs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7901",
+        "Code Description":"Secondary malignant neoplasm of right kidney and renal pelvis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7902",
+        "Code Description":"Secondary malignant neoplasm of left kidney and renal pelvis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7911",
+        "Code Description":"Secondary malignant neoplasm of bladder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7919",
+        "Code Description":"Secondary malignant neoplasm of other urinary organs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C792",
+        "Code Description":"Secondary malignant neoplasm of skin"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7931",
+        "Code Description":"Secondary malignant neoplasm of brain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7932",
+        "Code Description":"Secondary malignant neoplasm of cerebral meninges"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7949",
+        "Code Description":"Secondary malignant neoplasm of other parts of nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7951",
+        "Code Description":"Secondary malignant neoplasm of bone"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7952",
+        "Code Description":"Secondary malignant neoplasm of bone marrow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7961",
+        "Code Description":"Secondary malignant neoplasm of right ovary"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7962",
+        "Code Description":"Secondary malignant neoplasm of left ovary"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7963",
+        "Code Description":"Secondary malignant neoplasm of bilateral ovaries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7971",
+        "Code Description":"Secondary malignant neoplasm of right adrenal gland"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7972",
+        "Code Description":"Secondary malignant neoplasm of left adrenal gland"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7981",
+        "Code Description":"Secondary malignant neoplasm of breast"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7982",
+        "Code Description":"Secondary malignant neoplasm of genital organs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7989",
+        "Code Description":"Secondary malignant neoplasm of other specified sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C220",
+        "Code Description":"Liver cell carcinoma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C221",
+        "Code Description":"Intrahepatic bile duct carcinoma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C222",
+        "Code Description":"Hepatoblastoma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C223",
+        "Code Description":"Angiosarcoma of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C224",
+        "Code Description":"Other sarcomas of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C227",
+        "Code Description":"Other specified carcinomas of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C228",
+        "Code Description":"Malignant neoplasm of liver, primary, unspecified as to type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C229",
+        "Code Description":"Malignant neoplasm of liver, not specified as primary or secondary"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C23",
+        "Code Description":"Malignant neoplasm of gallbladder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C250",
+        "Code Description":"Malignant neoplasm of head of pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C251",
+        "Code Description":"Malignant neoplasm of body of pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C252",
+        "Code Description":"Malignant neoplasm of tail of pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C253",
+        "Code Description":"Malignant neoplasm of pancreatic duct"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C254",
+        "Code Description":"Malignant neoplasm of endocrine pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C257",
+        "Code Description":"Malignant neoplasm of other parts of pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C258",
+        "Code Description":"Malignant neoplasm of overlapping sites of pancreas"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C259",
+        "Code Description":"Malignant neoplasm of pancreas, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7800",
+        "Code Description":"Secondary malignant neoplasm of unspecified lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7830",
+        "Code Description":"Secondary malignant neoplasm of unspecified respiratory organ"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7880",
+        "Code Description":"Secondary malignant neoplasm of unspecified digestive organ"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7900",
+        "Code Description":"Secondary malignant neoplasm of unspecified kidney and renal pelvis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7910",
+        "Code Description":"Secondary malignant neoplasm of unspecified urinary organs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7940",
+        "Code Description":"Secondary malignant neoplasm of unspecified part of nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7960",
+        "Code Description":"Secondary malignant neoplasm of unspecified ovary"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7970",
+        "Code Description":"Secondary malignant neoplasm of unspecified adrenal gland"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C799",
+        "Code Description":"Secondary malignant neoplasm of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B00",
+        "Code Description":"Secondary carcinoid tumors, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B01",
+        "Code Description":"Secondary carcinoid tumors of distant lymph nodes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B02",
+        "Code Description":"Secondary carcinoid tumors of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B03",
+        "Code Description":"Secondary carcinoid tumors of bone"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B04",
+        "Code Description":"Secondary carcinoid tumors of peritoneum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B09",
+        "Code Description":"Secondary carcinoid tumors of other sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B1",
+        "Code Description":"Secondary Merkel cell carcinoma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7B8",
+        "Code Description":"Other secondary neuroendocrine tumors"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9100",
+        "Code Description":"Acute lymphoblastic leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9102",
+        "Code Description":"Acute lymphoblastic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9110",
+        "Code Description":"Chronic lymphocytic leukemia of B-cell type not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9112",
+        "Code Description":"Chronic lymphocytic leukemia of B-cell type in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9130",
+        "Code Description":"Prolymphocytic leukemia of B-cell type not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9132",
+        "Code Description":"Prolymphocytic leukemia of B-cell type, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9140",
+        "Code Description":"Hairy cell leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9142",
+        "Code Description":"Hairy cell leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9150",
+        "Code Description":"Adult T-cell lymphoma\/leukemia (HTLV-1-associated) not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9152",
+        "Code Description":"Adult T-cell lymphoma\/leukemia (HTLV-1-associated), in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9160",
+        "Code Description":"Prolymphocytic leukemia of T-cell type not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9162",
+        "Code Description":"Prolymphocytic leukemia of T-cell type, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9190",
+        "Code Description":"Lymphoid leukemia, unspecified not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9192",
+        "Code Description":"Lymphoid leukemia, unspecified, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C91A0",
+        "Code Description":"Mature B-cell leukemia Burkitt-type not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C91A2",
+        "Code Description":"Mature B-cell leukemia Burkitt-type, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C91Z0",
+        "Code Description":"Other lymphoid leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C91Z2",
+        "Code Description":"Other lymphoid leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9200",
+        "Code Description":"Acute myeloblastic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9202",
+        "Code Description":"Acute myeloblastic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9210",
+        "Code Description":"Chronic myeloid leukemia, BCR\/ABL-positive, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9212",
+        "Code Description":"Chronic myeloid leukemia, BCR\/ABL-positive, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9220",
+        "Code Description":"Atypical chronic myeloid leukemia, BCR\/ABL-negative, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9222",
+        "Code Description":"Atypical chronic myeloid leukemia, BCR\/ABL-negative, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9230",
+        "Code Description":"Myeloid sarcoma, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9232",
+        "Code Description":"Myeloid sarcoma, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9240",
+        "Code Description":"Acute promyelocytic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9242",
+        "Code Description":"Acute promyelocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9250",
+        "Code Description":"Acute myelomonocytic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9252",
+        "Code Description":"Acute myelomonocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9260",
+        "Code Description":"Acute myeloid leukemia with 11q23-abnormality not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9262",
+        "Code Description":"Acute myeloid leukemia with 11q23-abnormality in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9290",
+        "Code Description":"Myeloid leukemia, unspecified, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9292",
+        "Code Description":"Myeloid leukemia, unspecified in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C92A0",
+        "Code Description":"Acute myeloid leukemia with multilineage dysplasia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C92A2",
+        "Code Description":"Acute myeloid leukemia with multilineage dysplasia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C92Z0",
+        "Code Description":"Other myeloid leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C92Z2",
+        "Code Description":"Other myeloid leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9300",
+        "Code Description":"Acute monoblastic\/monocytic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9302",
+        "Code Description":"Acute monoblastic\/monocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9310",
+        "Code Description":"Chronic myelomonocytic leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9312",
+        "Code Description":"Chronic myelomonocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9330",
+        "Code Description":"Juvenile myelomonocytic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9332",
+        "Code Description":"Juvenile myelomonocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9390",
+        "Code Description":"Monocytic leukemia, unspecified, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9392",
+        "Code Description":"Monocytic leukemia, unspecified in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C93Z0",
+        "Code Description":"Other monocytic leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C93Z2",
+        "Code Description":"Other monocytic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9400",
+        "Code Description":"Acute erythroid leukemia, not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9402",
+        "Code Description":"Acute erythroid leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9420",
+        "Code Description":"Acute megakaryoblastic leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9422",
+        "Code Description":"Acute megakaryoblastic leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9430",
+        "Code Description":"Mast cell leukemia not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9432",
+        "Code Description":"Mast cell leukemia, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9440",
+        "Code Description":"Acute panmyelosis with myelofibrosis not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9442",
+        "Code Description":"Acute panmyelosis with myelofibrosis, in relapse"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9480",
+        "Code Description":"Other specified leukemias not having achieved remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C9482",
+        "Code Description":"Other specified leukemias, in relapse"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96413,
+        "Code Description":"Chemotherapy administration, intravenous infusion technique; up to 1 hour, single or initial substance"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96415,
+        "Code Description":"Chemotherapy administration, intravenous infusion technique; each additional hour"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":77425,
+        "Code Description":"Radiation treatment delivery, complex"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":77423,
+        "Code Description":"High energy neutron radiation treatment delivery, 1 or more isocenter(s) with coplanar or non-coplanar geometry with blocking and\/or wedge, and\/or compensator(s)"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96409,
+        "Code Description":"Chemotherapy administration; intravenous, push technique, single or initial substance\/drug"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96411,
+        "Code Description":"Chemotherapy administration; intravenous, push technique, each additional substance\/drug (List separately in addition to code for primary procedure)"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96416,
+        "Code Description":"Chemotherapy administration, intravenous infusion technique; initiation of prolonged chemotherapy infusion (more than 8 hours), requiring use of a portable or implantable pump"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96417,
+        "Code Description":"Chemotherapy administration, intravenous infusion technique; each additional sequential infusion (different substance\/drug), up to 1 hour (List separately in addition to code for primary procedure)"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96420,
+        "Code Description":"Chemotherapy administration, intra-arterial; push technique"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96422,
+        "Code Description":"Chemotherapy administration, intra-arterial; infusion technique, up to 1 hour"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96423,
+        "Code Description":"Chemotherapy administration, intra-arterial; infusion technique, each additional hour (List separately in addition to code for primary procedure)"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96425,
+        "Code Description":"Chemotherapy administration, intra-arterial; infusion technique, initiation of prolonged infusion (more than 8 hours), requiring the use of a portable or implantable pump"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96440,
+        "Code Description":"Chemotherapy administration into pleural cavity, requiring and including thoracentesis"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96446,
+        "Code Description":"Chemotherapy administration into the peritoneal cavity via implanted port or catheter"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":96450,
+        "Code Description":"Chemotherapy administration, into CNS (eg, intrathecal), requiring and including spinal puncture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C716",
+        "Code Description":"Malignant neoplasm of cerebellum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C717",
+        "Code Description":"Malignant neoplasm of brain stem"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C718",
+        "Code Description":"Malignant neoplasm of overlapping sites of brain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7230",
+        "Code Description":"Malignant neoplasm of unspecified optic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7231",
+        "Code Description":"Malignant neoplasm of right optic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7232",
+        "Code Description":"Malignant neoplasm of left optic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7240",
+        "Code Description":"Malignant neoplasm of unspecified acoustic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7241",
+        "Code Description":"Malignant neoplasm of right acoustic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7242",
+        "Code Description":"Malignant neoplasm of left acoustic nerve"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C721",
+        "Code Description":"Malignant neoplasm of cauda equina"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C7A1",
+        "Code Description":"Malignant poorly differentiated neuroendocrine tumors"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"C802",
+        "Code Description":"Malignant neoplasm associated with transplanted organ"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Respiratory",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z9981",
+        "Code Description":"Dependence on supplemental oxygen"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z99.1",
+        "Code Description":"Dependence on respirator"
+    },
+    {
+        "Code Type":"HCPCS Level II",
+        "Code":"E0465",
+        "Code Description":"Home ventilator, any type, used with invasive interface, (e.g., tracheostomy tube)"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"0BY",
+        "Code Description":"Transplantation of lung"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":32851,
+        "Code Description":"lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":32852,
+        "Code Description":"lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":32853,
+        "Code Description":"lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":32854,
+        "Code Description":"lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4552",
+        "Code Description":"Severe persistent asthma with status asthmaticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4542",
+        "Code Description":"Moderate persistent asthma with status asthmaticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9611",
+        "Code Description":"Chronic respiratory failure with hypoxia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9612",
+        "Code Description":"Chronic respiratory failure with hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9621",
+        "Code Description":"Acute and chronic respiratory failure with hypoxia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9622",
+        "Code Description":"Acute and chronic respiratory failure with hypercapnia"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Gastrointestinal",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"0FY0",
+        "Code Description":"Transplantation of liver"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"0FYG",
+        "Code Description":"Transplantation of pancreas"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"47133-47147",
+        "Code Description":"Liver Transplantation Procedures"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"48550-48556",
+        "Code Description":"Pancreas Transplantation Procedures"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"S9365-S9368",
+        "Code Description":"TPN infusion"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B4216",
+        "Code Description":"TPN"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B4220",
+        "Code Description":"TPN"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B4222",
+        "Code Description":"TPN"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B4224",
+        "Code Description":"TPN"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"36555-36558",
+        "Code Description":"CVAD - Central Venous Access Device"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"36560-36561",
+        "Code Description":"CVAD - Central Venous Access Device"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"36568-36572",
+        "Code Description":"CVAD - Central Venous Access Device"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"36575-36576",
+        "Code Description":"CVAD repair"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"36578-36583",
+        "Code Description":"CVAD replacement"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B4164 -  B5200",
+        "Code Description":"TPN formulations for specific disease conditions"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B9004",
+        "Code Description":"Parenteral nutrition infusion pump"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"B9006",
+        "Code Description":"Parenteral nutrition infusion pump"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"37140-37183",
+        "Code Description":"Portal Decompression Procedures on Arteries and Veins"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K501",
+        "Code Description":"Crohn's\u00a0disease\u00a0of\u00a0the\u00a0small\u00a0intestine\u00a0with\u00a0complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5011",
+        "Code Description":"Crohn's\u00a0disease\u00a0of\u00a0the\u00a0large\u00a0intestine\u00a0with\u00a0complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7041",
+        "Code Description":"Alcoholic hepatic failure with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7201",
+        "Code Description":"Acute and subacute hepatic failure with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7211",
+        "Code Description":"Chronic hepatic failure with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7291",
+        "Code Description":"Hepatic failure, unspecified with coma"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Dermatological",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10",
+        "Code":"Q821",
+        "Code Description":"Xeroderma pigmentosum"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Genitourinary",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"0TY0",
+        "Code Description":"Transplantation of Kidney, right"
+    },
+    {
+        "Code Type":"ICD-10-PCS",
+        "Code":"0TY1",
+        "Code Description":"Transplantation of Kidney, left"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"50300 - 50380",
+        "Code Description":"renal transplantation procedures"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N185",
+        "Code Description":"CHRONIC KIDNEY DISEASE STAGE 5"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N184",
+        "Code Description":"CHRONIC KIDNEY DISEASE STAGE 4 SEVERE"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Critical care",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T86",
+        "Code Description":"organ transplant complications"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"End of life care",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"POS",
+        "Code":34,
+        "Code Description":"Hospice Medical Facility"
+    },
+    {
+        "Code Type":"UB-04\/Revenue",
+        "Code":"065",
+        "Code Description":"Hospice services"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":99377,
+        "Code Description":"Supervision of a hospice patient (patient not present) requiring complex and multidisciplinary care modalities involving regular development and\/or revision of care plans by that individual, review of subsequent reports of patient status, review of related laboratory and other studies, communication (including telephone calls) for purposes of assessment or care decisions with health care professional(s), family member(s), surrogate decision maker(s) (eg, legal guardian) and\/or key caregiver(s) involved in patient's care, integration of new information into the medical treatment plan and\/or adjustment of medical therapy, within a calendar month; 15-29 minutes"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":99378,
+        "Code Description":"Supervision of a hospice patient (patient not present) requiring complex and multidisciplinary care modalities involving regular development and\/or revision of care plans by that individual, review of subsequent reports of patient status, review of related laboratory and other studies, communication (including telephone calls) for purposes of assessment or care decisions with health care professional(s), family member(s), surrogate decision maker(s) (eg, legal guardian) and\/or key caregiver(s) involved in patient's care, integration of new information into the medical treatment plan and\/or adjustment of medical therapy, within a calendar month; 30 minutes or more"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Infectious Disease",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5214",
+        "Code Description":"Late syphilitic encephalitis"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Amputations and fractures",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S78",
+        "Code Description":"Traumatic amputation of hip and thigh"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S324",
+        "Code Description":"fracture of acetabulum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32811",
+        "Code Description":"Multiple fractures of pelvis with unstable disruption of pelvic ring"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S48",
+        "Code Description":"traumatic amputation at shoulder joint"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S58",
+        "Code Description":"Complete traumatic amputation of elbow and forearm encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S680",
+        "Code Description":"traumatic metacarpophalangeal amputation of thumb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S684",
+        "Code Description":"traumatic amputation of hand at wrist level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S82",
+        "Code Description":"Fracture of lower leg including ankle"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S88",
+        "Code Description":"Traumatic amputation of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12",
+        "Code Description":"fracture of  cervical spine"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27097 - 27187",
+        "Code Description":"Repair, Revision, and\/or Reconstruction Procedures on the Pelvis and Hip Joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27197 - 27269",
+        "Code Description":"fracture\/dislocation procedures on the pelvis and hip joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27278 - 27286",
+        "Code Description":"arthrodesis procedures on the pelvis and hip joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27299 - 27299",
+        "Code Description":"amputation procedure on the pelvis and hip joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27380 - 27499",
+        "Code Description":"Repair, Revision, and\/or Reconstruction Procedures on the femur and knee joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27500 - 27566",
+        "Code Description":"fracture\/dislocation procedures on the femur and knee joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":27580,
+        "Code Description":"arthrodesis procedures on the femur and knee joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27590 - 27598",
+        "Code Description":"amputation procedure on the femur and knee joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27650 - 27745",
+        "Code Description":"Repair, Revision, and\/or Reconstruction Procedures on the lower leg and ankle joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27870 - 27871",
+        "Code Description":"arthrodesis procedures on the lower leg and ankle joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"27880 - 27889",
+        "Code Description":"amputation procedure on the lower leg and ankle joint"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"23395 - 23491",
+        "Code Description":"Repair, Revision, and\/or Reconstruction Procedures on the shoulder"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"23800 - 23802",
+        "Code Description":"arthrodesis procedures on the on the shoulder"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"23900 - 23921",
+        "Code Description":"amputation procedure on the on the shoulder"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"24800 - 24802",
+        "Code Description":"arthrodesis procedures on the on the humerus and elbow"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"24900 - 24940",
+        "Code Description":"amputation procedure on the on the humerus and elbow"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"25900-25931",
+        "Code Description":"amputation procedure on the on the forearm and wrist"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Congenital",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q900",
+        "Code Description":"Trisomy 21, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q910",
+        "Code Description":"Trisomy 18, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q914",
+        "Code Description":"Trisomy 13, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q934 ",
+        "Code Description":"Cri-du-chat syndrome (5p deletion)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9351 ",
+        "Code Description":"Angelman syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9352",
+        "Code Description":"Phelan-McDermid syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9381",
+        "Code Description":"Velo-cardio-facial syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F78A1",
+        "Code Description":"SYNGAP1-related intellectual disability"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F842",
+        "Code Description":"Rett\u2019s syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7501 ",
+        "Code Description":"Sandhoff disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7502",
+        "Code Description":"Tay-Sachs Disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7511 ",
+        "Code Description":"Mucolipidosis IV"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7523 ",
+        "Code Description":"Krabbe disease "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75240",
+        "Code Description":"Niemann-Pick disease type A"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75241",
+        "Code Description":"Niemann-Pick disease type B"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75242",
+        "Code Description":"Niemann-Pick disease type C"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75243",
+        "Code Description":"Niemann-Pick disease type D"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75244",
+        "Code Description":"Niemann-Pick disease type A\/B"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75248",
+        "Code Description":"Other Niemann-Pick disease "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75249",
+        "Code Description":"Niemann-Pick disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7525",
+        "Code Description":"Metachromatic leukodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7526",
+        "Code Description":"Sulfatase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7527",
+        "Code Description":"Pelizaeus-Merzbacher disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7528",
+        "Code Description":"Canavan disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7529",
+        "Code Description":"Other Sphingolipidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E753",
+        "Code Description":"Sphingolipidosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E754",
+        "Code Description":"Neuronal ceroid lipofuscinosis "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E760",
+        "Code Description":"Mucopolysaccharidos, type I"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E761",
+        "Code Description":"Mucopolysaccharidos, type II"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E762",
+        "Code Description":"Other mucopolysaccharidoses "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E763",
+        "Code Description":"Mucopolysaccharidoses, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E840",
+        "Code Description":"CYSTIC FIBROSIS WITH PULMONARY MANIFESTATIONS"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Endocrine",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1011\u00a0",
+        "Code Description":"Type 1 diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103411",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103412",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103413",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103419",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103491",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103492",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103493",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103499",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103511",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103512",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103513",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103519",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103521",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103522",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103523",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103529",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103531",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103532",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103533",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103539",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103541",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103542",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103543",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103549",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1044",
+        "Code Description":"Type 1 diabetes mellitus with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1052",
+        "Code Description":"Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10641",
+        "Code Description":"Type 1 diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.01",
+        "Code Description":"Type 2 diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.11",
+        "Code Description":"Type 2 diabetes mellitus with ketoacidosiswith coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3411",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3412",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3413",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3419",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3491",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3492",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3493",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3499",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3511",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3512",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3513",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3521",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3522",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3523",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3529",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3531",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3532",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3533",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3539",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3541",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3542",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3543",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3549",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.641",
+        "Code Description":"Type 2 diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1301",
+        "Code Description":"Other specified diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1311",
+        "Code Description":"Other specified diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133411",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133412",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133413",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133419",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133491",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133492",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133493",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133499",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133511",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133512",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133513",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133519",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133521",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133522",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133523",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133529",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133531",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133532",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133533",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133539",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133541",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133542",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133543",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133549",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1352",
+        "Code Description":"Other specified diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E40",
+        "Code Description":"Kwashiorkor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E41",
+        "Code Description":"Severe malnutrition\/micronutrient deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E42",
+        "Code Description":"Marasmic kwashiorkor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E43",
+        "Code Description":"Severe protein-calorie malnutrition "
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"Ophthalamic",
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T868403",
+        "Code Description":"Corneal Transplant Rejection, Bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T868413",
+        "Code Description":"Corneal Transplant Failure, Bilateral"
+    }
+]

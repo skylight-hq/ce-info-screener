@@ -1,0 +1,412 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J43",
+        "Code Description":"Emphysema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J43.1",
+        "Code Description":"Panlobular emphysema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J43.2",
+        "Code Description":"Centrilobular emphysema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J43.8",
+        "Code Description":"Other emphysema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J43.9",
+        "Code Description":"Emphysema, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J430",
+        "Code Description":"Unilateral pulmonary emphysema MacLeod's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44",
+        "Code Description":"Other chronic obstructive pulmonary disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.0",
+        "Code Description":"Chronic obstructive pulmonary disease with (acute) lower respiratory infection"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.1",
+        "Code Description":"Chronic obstructive pulmonary disease with (acute) exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.8",
+        "Code Description":"Other specified chronic obstructive pulmonary disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.81",
+        "Code Description":"Bronchiolitis obliterans and bronchiolitis obliterans syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.89",
+        "Code Description":"Other specified chronic obstructive pulmonary disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J44.9",
+        "Code Description":"Chronic obstructive pulmonary disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4540",
+        "Code Description":"Moderate persistent asthma, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4541",
+        "Code Description":"Moderate persistent asthma with (acute) exacerbation"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4550",
+        "Code Description":"Severe persistent asthma, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4551",
+        "Code Description":"Severe persistent asthma with (acute) exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J45901",
+        "Code Description":"Unspecified asthma with (acute) exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J45902",
+        "Code Description":"Unspecified asthma with status asthmaticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J470",
+        "Code Description":"Bronchiectasis, with acute lower respiratory tract infection"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J471",
+        "Code Description":"Bronchiectasis, with acute exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J479",
+        "Code Description":"Brochiectasis, uncomplicated"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4A8",
+        "Code Description":"Other chronic lung allograft dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J60",
+        "Code Description":"Pneumonoconioses d\/t coalworkers"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J61",
+        "Code Description":"Pneumonoconioses d\/t asbestos"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J62",
+        "Code Description":"Pneumonoconioses d\/t silica"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J628",
+        "Code Description":"Pneumoconiosis due to other dust containing silica"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J63",
+        "Code Description":"Pneumonoconioses d\/t other inorganic dust"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J64",
+        "Code Description":"Pneumonoconioses unspec"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J65",
+        "Code Description":"Pneumonoconioses assoc w\/ TB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J66",
+        "Code Description":"hypersensitivity pneumonitis d\/t organic dust"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J67",
+        "Code Description":"hypersensitivity pneumonitis d\/t organic dust"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J670",
+        "Code Description":"Farmer's Lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J671",
+        "Code Description":"Bagassosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J672",
+        "Code Description":"Bird Fancier's Lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J673",
+        "Code Description":"Suberosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J674",
+        "Code Description":"Maltworker's Lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J675",
+        "Code Description":"Mushroom Worker's Lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J676",
+        "Code Description":"Maple Bark Stripper's Lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J678",
+        "Code Description":"Hypersensitivity Pneumonitis due to Other Organic Dusts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J679",
+        "Code Description":"Hypersensitivity Pneumonitis due to Unspecified Organic Dusts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J7190",
+        "Code Description":"Factor VIII (antihemophilic factor, human) per IU"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8281",
+        "Code Description":"CHRONIC EOSINOPHILIC PNEUMONIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8401",
+        "Code Description":"Alveolar proteinosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8402",
+        "Code Description":"Pulmonary alveolar microlithiasis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8403",
+        "Code Description":"Idiopathic pulmonary hemosiderosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8409",
+        "Code Description":"Other alveolar and parieto-alveolar conditions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8410",
+        "Code Description":"Pulmonary fibrosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84111",
+        "Code Description":"Idiopathic interstitial pneumonia, not otherwise specified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84112",
+        "Code Description":"Idiopathic pulmonary fibrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84113",
+        "Code Description":"Idiopathic non-specific interstitial pneumonitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84114",
+        "Code Description":"Acute interstitial pneumonitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84117",
+        "Code Description":"Desquamative interstitial pneumonia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84170",
+        "Code Description":"Interstitial lung disease with progressive fibrotic phenotype in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84178",
+        "Code Description":"Other interstitial pulmonary diseases with fibrosis in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J842",
+        "Code Description":"Lymphoid interstitial pneumonia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8481",
+        "Code Description":"Lymphangioleiomyomatosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8482",
+        "Code Description":"Adult pulmonary Langerhans cell histiocytosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J8483",
+        "Code Description":"Surfactant mutations of the lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84842",
+        "Code Description":"Pulmonary interstitial glycogenosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84843",
+        "Code Description":"Alveolar capillary dysplasia with vein misalignment"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9600",
+        "Code Description":"Acute respiratory failure, unspecified whether with hypoxia or hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9601",
+        "Code Description":"Acute respiratory failure with hypoxia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9602",
+        "Code Description":"Acute respiratory failure with hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9610",
+        "Code Description":"Chronic respiratory failure, unspecified whether with hypoxia or hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9620",
+        "Code Description":"Acute and chronic respiratory failure, unspecified whether with hypoxia or hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9690",
+        "Code Description":"Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9691",
+        "Code Description":"Respiratory failure, unspecified with hypoxia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J9692",
+        "Code Description":"Respiratory failure, unspecified with hypercapnia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I27.0",
+        "Code Description":"Primary Pulmonary Hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I27.2x ",
+        "Code Description":"Secondary Pulmonary Hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J410",
+        "Code Description":"Simple chronic bronchitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J411",
+        "Code Description":"Mucopurulent chronic bronchitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J418",
+        "Code Description":"Mixed simple and mucopurulent chronic bronchitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J42",
+        "Code Description":"Unspecified chronic bronchitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4A0",
+        "Code Description":"Restrictive allograft syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J4A9",
+        "Code Description":"Chronic lung allograft dysfunction, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J84116",
+        "Code Description":"Cryptogenic organizing pneumonia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J95851",
+        "Code Description":"Ventilator associated pneumonia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J982",
+        "Code Description":"Interstitial emphysema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J983",
+        "Code Description":"Compensatory emphysema"
+    }
+]

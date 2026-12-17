@@ -1,0 +1,802 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M050",
+        "Code Description":"Felty's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M058",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M059",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06",
+        "Code Description":"Other rheumatoid arthritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M060",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M061",
+        "Code Description":"Adult-onset Still's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M068",
+        "Code Description":"Other specified rheumatoid arthritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M069",
+        "Code Description":"Rheumatoid arthritis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08",
+        "Code Description":"juvenile arthritides "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0802",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M10",
+        "Code Description":"Gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A",
+        "Code Description":"Chronic gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.0",
+        "Code Description":"Idiopathic chronic gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.00X1",
+        "Code Description":"Idiopathic chronic gout, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.1",
+        "Code Description":"Lead-induced chronic gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.10X1",
+        "Code Description":"Lead-induced chronic gout, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.2",
+        "Code Description":"Drug-induced chronic gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.20X1",
+        "Code Description":"Drug-induced chronic gout, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.3",
+        "Code Description":"Chronic gout due to renal impairment"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.30X1",
+        "Code Description":"Chronic gout due to renal impairment, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.4",
+        "Code Description":"Other secondary chronic gout"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.40X1",
+        "Code Description":"Other secondary chronic gout, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A.9XX1 ",
+        "Code Description":"Chronic gout, with tophus (tophi)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1A9",
+        "Code Description":"Chronic gout, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M30",
+        "Code Description":"polyareritis nodosa and related conditions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M31",
+        "Code Description":"Giant cell arteritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M31.3",
+        "Code Description":"Granulomatosis with polyangiitis (Wegener\u2019s)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M31.7",
+        "Code Description":"Microscopic polyangiitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M32",
+        "Code Description":"systemic lupus erthyematosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M32.0",
+        "Code Description":"Drug-induced systemic lupus erythematosus"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M32.8",
+        "Code Description":"Other forms of systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M321",
+        "Code Description":"Lupus Erythematosus Disseminate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M33",
+        "Code Description":"dermatopolymyositis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3300",
+        "Code Description":"Juvenile dermatomyositis, organ involvement unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3301",
+        "Code Description":"Juvenile dermatomyositis with respiratory involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3302",
+        "Code Description":"Juvenile dermatomyositis with myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3303",
+        "Code Description":"Juvenile dermatomyositis without myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3309",
+        "Code Description":"Juvenile dermatomyositis with other organ involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3310",
+        "Code Description":"Other dermatomyositis, organ involvement unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3311",
+        "Code Description":"Other dermatomyositis with respiratory involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3312",
+        "Code Description":"Other dermatomyositis with myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3313",
+        "Code Description":"Other dermatomyositis without myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3319",
+        "Code Description":"Other dermatomyositis with other organ involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3320",
+        "Code Description":"Polymyositis, organ involvement unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3321",
+        "Code Description":"Polymyositis with respiratory involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3322",
+        "Code Description":"Polymyositis with myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3329",
+        "Code Description":"Polymyositis with other organ involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3390",
+        "Code Description":"Dermatopolymyositis, unspecified, organ involvement unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3391",
+        "Code Description":"Dermatopolymyositis, unspecified with respiratory involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3392",
+        "Code Description":"Dermatopolymyositis, unspecified with myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3393",
+        "Code Description":"Dermatopolymyositis, unspecified without myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3399",
+        "Code Description":"Dermatopolymyositis, unspecified with other organ involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M34",
+        "Code Description":"systemic sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M340",
+        "Code Description":"Progressive systemic sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M341",
+        "Code Description":"CR(E)ST syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M342",
+        "Code Description":"Systemic sclerosis induced by drug and chemical"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3481",
+        "Code Description":"Systemic sclerosis with lung involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3482",
+        "Code Description":"Systemic sclerosis with myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3483",
+        "Code Description":"Systemic sclerosis with polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M3489",
+        "Code Description":"Other systemic sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M349",
+        "Code Description":"Systemic sclerosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M35",
+        "Code Description":"other systemic connective tissue disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M35.0B",
+        "Code Description":"Vasculitis associated with Sj\u00f6gren\u2019s syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M35.1",
+        "Code Description":"Mixed connective tissue disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M35.2",
+        "Code Description":"Beh\u00e7et\u2019s disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M35.3",
+        "Code Description":"Polymyalgia rheumatica"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M36",
+        "Code Description":"systemic connective tissue disease classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45",
+        "Code Description":"Ankylosing spondylitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M46",
+        "Code Description":"other Spondyloarthropathies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M62.84",
+        "Code Description":"Sarcopenia"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G8922",
+        "Code Description":"Chronic post-thoracotomy pain"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G9050",
+        "Code Description":"Complex regional pain syndrome I, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90511",
+        "Code Description":"Complex regional pain syndrome I of right upper limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90512",
+        "Code Description":"Complex regional pain syndrome I of left upper limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90513",
+        "Code Description":"Complex regional pain syndrome I of upper limb, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90519",
+        "Code Description":"Complex regional pain syndrome I of unspecified upper limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90521",
+        "Code Description":"Complex regional pain syndrome I of right lower limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90522",
+        "Code Description":"Complex regional pain syndrome I of left lower limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"G90529",
+        "Code Description":"Complex regional pain syndrome I of unspecified lower limb"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M0579",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of multiple sites without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M0600",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M060A",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M1030",
+        "Code Description":"Gout due to renal impairment, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10311",
+        "Code Description":"Gout due to renal impairment, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10312",
+        "Code Description":"Gout due to renal impairment, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10319",
+        "Code Description":"Gout due to renal impairment, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10321",
+        "Code Description":"Gout due to renal impairment, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10322",
+        "Code Description":"Gout due to renal impairment, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10329",
+        "Code Description":"Gout due to renal impairment, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10331",
+        "Code Description":"Gout due to renal impairment, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10332",
+        "Code Description":"Gout due to renal impairment, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10339",
+        "Code Description":"Gout due to renal impairment, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10341",
+        "Code Description":"Gout due to renal impairment, right hand"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10342",
+        "Code Description":"Gout due to renal impairment, left hand"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10349",
+        "Code Description":"Gout due to renal impairment, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10351",
+        "Code Description":"Gout due to renal impairment, right hip"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10352",
+        "Code Description":"Gout due to renal impairment, left hip"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10359",
+        "Code Description":"Gout due to renal impairment, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10361",
+        "Code Description":"Gout due to renal impairment, right knee"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10362",
+        "Code Description":"Gout due to renal impairment, left knee"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10369",
+        "Code Description":"Gout due to renal impairment, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10371",
+        "Code Description":"Gout due to renal impairment, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10372",
+        "Code Description":"Gout due to renal impairment, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M10379",
+        "Code Description":"Gout due to renal impairment, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M1038",
+        "Code Description":"Gout due to renal impairment, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M1039",
+        "Code Description":"Gout due to renal impairment, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3210",
+        "Code Description":"Systemic lupus erythematosus, organ or system involvement unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3211",
+        "Code Description":"Endocarditis in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3212",
+        "Code Description":"Pericarditis in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3213",
+        "Code Description":"Lung involvement in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3214",
+        "Code Description":"Glomerular disease in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3215",
+        "Code Description":"Tubulo-interstitial nephropathy in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3219",
+        "Code Description":"Other organ or system involvement in systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M328",
+        "Code Description":"Other forms of systemic lupus erythematosus"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M329",
+        "Code Description":"Systemic lupus erythematosus, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M3504",
+        "Code Description":"Sjogren syndrome with tubulo-interstitial nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M350A",
+        "Code Description":"Sjogren syndrome with glomerular disease"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M450",
+        "Code Description":"Ankylosing spondylitis of multiple sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M45AB",
+        "Code Description":"Non-radiographic axial spondyloarthritis of multiple sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M461",
+        "Code Description":"Sacroiliitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M4800",
+        "Code Description":"Spinal stenosis, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M4802",
+        "Code Description":"Spinal stenosis, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M48061",
+        "Code Description":"Spinal stenosis, lumbar region without neurogenic claudication"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M48062",
+        "Code Description":"Spinal stenosis, lumbar region with neurogenic claudication"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M4807",
+        "Code Description":"Spinal stenosis, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M50321",
+        "Code Description":"Other cervical disc degeneration at C4-C5 level"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M50322",
+        "Code Description":"Other cervical disc degeneration at C5-C6 level"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M50323",
+        "Code Description":"Other cervical disc degeneration at C6-C7 level"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5116",
+        "Code Description":"Intervertebral disc disorders with radiculopathy, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5126",
+        "Code Description":"Other intervertebral disc displacement, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M532X7",
+        "Code Description":"Spinal instabilities, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5381",
+        "Code Description":"Other specified dorsopathies, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5410",
+        "Code Description":"Radiculopathy, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5411",
+        "Code Description":"Radiculopathy, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5412",
+        "Code Description":"Radiculopathy, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5413",
+        "Code Description":"Radiculopathy, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5414",
+        "Code Description":"Radiculopathy, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5415",
+        "Code Description":"Radiculopathy, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5416",
+        "Code Description":"Radiculopathy, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5417",
+        "Code Description":"Radiculopathy, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5418",
+        "Code Description":"Radiculopathy, sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M542",
+        "Code Description":"Cervicalgia"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5430",
+        "Code Description":"Sciatica, unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5431",
+        "Code Description":"Sciatica, right side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5432",
+        "Code Description":"Sciatica, left side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5440",
+        "Code Description":"Lumbago with sciatica, unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5441",
+        "Code Description":"Lumbago with sciatica, right side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5442",
+        "Code Description":"Lumbago with sciatica, left side"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M5451",
+        "Code Description":"Vertebrogenic low back pain"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M6249",
+        "Code Description":"Contracture of muscle, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75100",
+        "Code Description":"Unspecified rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75101",
+        "Code Description":"Unspecified rotator cuff tear or rupture of right shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75102",
+        "Code Description":"Unspecified rotator cuff tear or rupture of left shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75120",
+        "Code Description":"Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75121",
+        "Code Description":"Complete rotator cuff tear or rupture of right shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M75122",
+        "Code Description":"Complete rotator cuff tear or rupture of left shoulder, not specified as traumatic"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M879",
+        "Code Description":"Osteonecrosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"M961",
+        "Code Description":"Postlaminectomy syndrome, not elsewhere classified"
+    }
+]

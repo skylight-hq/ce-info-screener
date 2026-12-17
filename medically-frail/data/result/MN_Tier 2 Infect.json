@@ -1,0 +1,657 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A170",
+        "Code Description":"TUBERCULOUS MENINGITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A171",
+        "Code Description":"MENINGEAL TUBERCULOMA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1781",
+        "Code Description":"TUBERCULOMA OF BRAIN AND SPINAL CORD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1782",
+        "Code Description":"TUBERCULOUS MENINGOENCEPHALITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1783",
+        "Code Description":"TUBERCULOUS NEURITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1789",
+        "Code Description":"OTHER TUBERCULOSIS OF NERVOUS SYSTEM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A179",
+        "Code Description":"TUBERCULOSIS OF NERVOUS SYSTEM UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1801",
+        "Code Description":"TUBERCULOSIS OF SPINE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1802",
+        "Code Description":"TUBERCULOUS ARTHRITIS OF OTHER JOINTS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1803",
+        "Code Description":"TUBERCULOSIS OF OTHER BONES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1809",
+        "Code Description":"OTHER MUSCULOSKELETAL TUBERCULOSIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1810",
+        "Code Description":"TUBERCULOSIS OF GENITOURINARY SYSTEM UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1811",
+        "Code Description":"TUBERCULOSIS OF KIDNEY AND URETER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1812",
+        "Code Description":"TUBERCULOSIS OF BLADDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1813",
+        "Code Description":"TUBERCULOSIS OF OTHER URINARY ORGANS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1814",
+        "Code Description":"TUBERCULOSIS OF PROSTATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1815",
+        "Code Description":"TUBERCULOSIS OF OTHER MALE GENITAL ORGANS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1816",
+        "Code Description":"TUBERCULOSIS OF CERVIX"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1817",
+        "Code Description":"TUBERCULOUS FEMALE PELVIC INFLAMMATORY DISEASE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1818",
+        "Code Description":"TUBERCULOSIS OF OTHER FEMALE GENITAL ORGANS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A182",
+        "Code Description":"TUBERCULOUS PERIPHERAL LYMPHADENOPATHY"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1831",
+        "Code Description":"TUBERCULOUS PERITONITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1832",
+        "Code Description":"TUBERCULOUS ENTERITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1839",
+        "Code Description":"RETROPERITONEAL TUBERCULOSIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A184",
+        "Code Description":"TUBERCULOSIS OF SKIN AND SUBCUTANEOUS TISSUE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1850",
+        "Code Description":"TUBERCULOSIS OF EYE UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1851",
+        "Code Description":"TUBERCULOUS EPISCLERITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1852",
+        "Code Description":"TUBERCULOUS KERATITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1853",
+        "Code Description":"TUBERCULOUS CHORIORETINITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1854",
+        "Code Description":"TUBERCULOUS IRIDOCYCLITIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1859",
+        "Code Description":"OTHER TUBERCULOSIS OF EYE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A186",
+        "Code Description":"TUBERCULOSIS OF INNER MIDDLE EAR"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A187",
+        "Code Description":"TUBERCULOSIS OF ADRENAL GLANDS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1881",
+        "Code Description":"TUBERCULOSIS OF THYROID GLAND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1882",
+        "Code Description":"TUBERCULOSIS OF OTHER ENDOCRINE GLANDS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1883",
+        "Code Description":"TUBERCULOSIS OF DIGESTIVE TRACT ORGANS NEC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1884",
+        "Code Description":"TUBERCULOSIS OF HEART"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1885",
+        "Code Description":"TUBERCULOSIS OF SPLEEN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A1889",
+        "Code Description":"TUBERCULOSIS OF OTHER SITES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A40",
+        "Code Description":"Streptococcal sepsis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A41",
+        "Code Description":"Other sepsis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5210",
+        "Code Description":"Symptomatic neurosyphilis unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5211",
+        "Code Description":"Tabes Dorsalis (Locomotor Ataxia)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5212",
+        "Code Description":"Other cerebrospinal syphilis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5213",
+        "Code Description":"Late syphilitic meningitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5215",
+        "Code Description":"Late syphilitic neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5216",
+        "Code Description":"Charc\u00f4t's arthropathy (tabetic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5217",
+        "Code Description":"General paresis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5219",
+        "Code Description":"Other symptomatic neurosyphilis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A81.00",
+        "Code Description":"Creutzfeldt-Jakob disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A81.01",
+        "Code Description":"Variant Creutzfeldt-Jakob disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A81.09",
+        "Code Description":"Other Creutzfeldt-Jakob disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B180",
+        "Code Description":"Chronic viral hepatitis B with delta-agent"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B181",
+        "Code Description":"Chronic viral hepatitis B without delta-agent"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B182",
+        "Code Description":"Chronic viral hepatitis C"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B188",
+        "Code Description":"Other chronic viral hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B20",
+        "Code Description":"Human immunodeficiency virus hiv disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B250",
+        "Code Description":"Cytomegaloviral pneumonitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B251",
+        "Code Description":"Cytomegaloviral hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B252",
+        "Code Description":"Cytomegaloviral pancreatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B258",
+        "Code Description":"Other cytomegaloviral diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B259",
+        "Code Description":"Cytomegaloviral disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B4189",
+        "Code Description":"Parenteral nutrition solution; compounded amino acid and carbohydrates with electrolytes, trace elements, and vitamins, including preparation, any strength, 10 to 51 grams of protein - premix"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B901",
+        "Code Description":"SEQUELAE OF GENITOURINARY TUBERCULOSIS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B902",
+        "Code Description":"SEQUELAE OF TUBERCULOSIS OF BONES AND JOINTS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B908",
+        "Code Description":"SEQUELAE OF TUBERCULOSIS OF OTHER ORGANS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B909",
+        "Code Description":"Sequelae of respiratory and unspecified tuberculosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B9735",
+        "Code Description":"HIV infection type 2"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J13",
+        "Code Description":"Pneumonia due to Streptococcus pneumoniae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J14",
+        "Code Description":"Pneumonia due to Hemophilus influenzae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J15",
+        "Code Description":"Bacterial pneumonia, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"J16",
+        "Code Description":"Pneumonia due to other infectious organisms, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"U07.1 \u2013 COVID-19 (severe or complicated cases)",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G00.x \u2013 Bacterial meningitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G03.x \u2013 Meningitis due to other causes",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G04.x \u2013 Encephalitis, myelitis, and encephalomyelitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B94.x \u2013 Sequelae of infectious and parasitic diseases",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"U09.9 \u2013 Post COVID-19 condition (Long COVID)",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69.x \u2013 Sequelae of cerebrovascular disease following infection-related stroke",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G93.40\u2013G93.49 \u2013 Encephalopathy due to infection",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A40.x \u2013 Streptococcal sepsis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A41.x \u2013 Other sepsis (including septic shock)",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R65.20\u2013R65.21 \u2013 Severe sepsis and septic shock",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B37.7 \u2013 Candidal sepsis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A48.3 \u2013 Toxic shock syndrome",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A22.7 \u2013 Anthrax sepsis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A86 \u2013 Viral encephalitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B00.4 \u2013 Herpesviral encephalitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B94.1 \u2013 Sequelae of poliomyelitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B44.x \u2013 Aspergillosis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B45.x \u2013 Cryptococcosis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B38.x \u2013 Coccidioidomycosis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B39.x \u2013 Histoplasmosis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B46.x \u2013 Mucormycosis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B59 \u2013 Pneumocystis jirovecii pneumonia",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B27.x \u2013 Infectious mononucleosis with complications",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I33.x \u2013 Acute and subacute infective endocarditis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I38 \u2013 Endocarditis, valve unspecified",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I40.x \u2013 Infective myocarditis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M86.x \u2013 Osteomyelitis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M00.x \u2013 Pyogenic arthritis",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A39.x \u2013 Meningococcal infection",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A49.x \u2013 Bacterial infection of unspecified site",
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A150",
+        "Code Description":"Tuberculosis of lung"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A154",
+        "Code Description":"Tuberculosis of intrathoracic lymph nodes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A155",
+        "Code Description":"Tuberculosis of larynx, trachea and bronchus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A156",
+        "Code Description":"Tuberculous pleurisy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A157",
+        "Code Description":"Primary respiratory tuberculosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A158",
+        "Code Description":"Other respiratory tuberculosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A159",
+        "Code Description":"Respiratory tuberculosis unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A190",
+        "Code Description":"Acute miliary tuberculosis of a single specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A191",
+        "Code Description":"Acute miliary tuberculosis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A192",
+        "Code Description":"Acute miliary tuberculosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A198",
+        "Code Description":"Other miliary tuberculosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A199",
+        "Code Description":"Miliary tuberculosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A310",
+        "Code Description":"Pulmonary mycobacterial infection"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5004",
+        "Code Description":"Early congenital syphilitic pneumonia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"A5275",
+        "Code Description":"Syphilis of kidney and ureter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B0222",
+        "Code Description":"Postherpetic trigeminal neuralgia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B0223",
+        "Code Description":"Postherpetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B150",
+        "Code Description":"Hepatitis A with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B160",
+        "Code Description":"Acute hepatitis B with delta-agent with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B162",
+        "Code Description":"Acute hepatitis B without delta-agent with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B17111",
+        "Code Description":"Acute hepatitis C with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B179",
+        "Code Description":"Acute viral hepatitis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B189",
+        "Code Description":"Chronic viral hepatitis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B1911",
+        "Code Description":"Unspecified viral hepatitis B with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B1921",
+        "Code Description":"Unspecified viral hepatitis C with hepatic coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B520",
+        "Code Description":"Plasmodium malariae malaria with nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"B59",
+        "Code Description":"Pneumocystosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R75",
+        "Code Description":"Inconclusive laboratory evidence of human immunodeficiency virus [HIV]"
+    }
+]

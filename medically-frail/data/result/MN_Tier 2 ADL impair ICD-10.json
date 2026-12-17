@@ -1,0 +1,5922 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H54",
+        "Code Description":"Blindness and low vision (category)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0150",
+        "Code Description":"VASCULAR DEMENTIA WITHOUT BEHAVIORAL DISTURBANCE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A0",
+        "Code Description":"Vascular dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A3",
+        "Code Description":"Vascular dementia, mild, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A4",
+        "Code Description":"Vascular dementia, mild, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B0",
+        "Code Description":"Vascular dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0280",
+        "Code Description":"DEMENTIA OTH DZ CLASS ELSW W\/O BEHAVRL DISTURB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A0",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A3",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A4",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B0",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0390",
+        "Code Description":"UNSPEC DEMENTIA WITHOUT BEHAVIORAL DISTURBANCE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B0",
+        "Code Description":"Unspecified dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F70",
+        "Code Description":"Mild intellectual disabilities "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F78A1",
+        "Code Description":"SYNGAP1-related intellectual disability"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F78A9",
+        "Code Description":"Other genetic related intellectual disability"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F79",
+        "Code Description":"Unspecified intellectual Disabilities "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F842",
+        "Code Description":"Rett\u2019s syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F843",
+        "Code Description":"Other childhood disintegrative disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G301",
+        "Code Description":"Alzheimer's disease with late onset"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G308",
+        "Code Description":"Other Alzheimer's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G309",
+        "Code Description":"Alzheimer's disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3109",
+        "Code Description":"Other frontotemporal neurocognitive disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G318",
+        "Code Description":"Other specified degenerative diseases of nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G319",
+        "Code Description":"Degenerative disease of nervous system, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8500",
+        "Code Description":"Neurofibromatosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8501",
+        "Code Description":"Neurofibromatosis, Type 1"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8502",
+        "Code Description":"Neurofibromatosis, Type 2"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8503",
+        "Code Description":"Schwannomatosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q851 ",
+        "Code Description":"Tuberous sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G041",
+        "Code Description":"Tropical spastic paraplegia "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7100",
+        "Code Description":"Muscular dystrophy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7102",
+        "Code Description":"\u00a0Facioscapulohumeral muscular dystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7111",
+        "Code Description":"Myotonia Congenita"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7120",
+        "Code Description":"Congenital myopathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7121",
+        "Code Description":"Nemaline myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7122",
+        "Code Description":"Centronuclear myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71220",
+        "Code Description":"X-linked myotubular myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71228",
+        "Code Description":"Other centronuclear myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7129",
+        "Code Description":"Other congenital myopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8100",
+        "Code Description":"Flaccid hemiplegia affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8103",
+        "Code Description":"Flaccid hemiplegia affecting right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8104",
+        "Code Description":"Flaccid hemiplegia affecting left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8110",
+        "Code Description":"Spastic hemiplegia affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8113",
+        "Code Description":"Spastic hemiplegia affecting right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8114",
+        "Code Description":"Spastic hemiplegia affecting left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8190",
+        "Code Description":"Hemiplegia, unspecified affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8193",
+        "Code Description":"Hemiplegia, unspecified affecting right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8194",
+        "Code Description":"Hemiplegia, unspecified affecting left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8220",
+        "Code Description":"Paraplegia Unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8222",
+        "Code Description":"Paraplegia Incomplete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8310",
+        "Code Description":"Monoplegia lower limb affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8313",
+        "Code Description":"Monoplegia lower limb right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8314",
+        "Code Description":"Monoplegia lower limb left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8320",
+        "Code Description":"Monoplegia upper limb affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8323",
+        "Code Description":"Monoplegia upper limb right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8324",
+        "Code Description":"Monoplegia upper limb left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8330",
+        "Code Description":"Monoplegia uns affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8333",
+        "Code Description":"Monoplegia uns affecting right nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8334",
+        "Code Description":"Monoplegia uns affecting left nondominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q055",
+        "Code Description":"Cervical spina bifida without hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q056",
+        "Code Description":"Thoracic spina bifida without hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q057",
+        "Code Description":"Lumbar spina bifida without hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q058",
+        "Code Description":"Sacral spina bifida without hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q059",
+        "Code Description":"Spina bifida unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q0700",
+        "Code Description":"Arnold-Chiari Syndrome without spina bifida or hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"z73.6",
+        "Code Description":"Limitation of activities due to disability"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z74.8",
+        "Code Description":"Other problems related to care provider dependency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z74.9",
+        "Code Description":"Problem related to care provider dependency, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.011",
+        "Code Description":"Acquired absence of right thumb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.012",
+        "Code Description":"Acquired absence of left thumb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.019",
+        "Code Description":"Acquired absence of unspecified thumb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.111",
+        "Code Description":"Acquired absence of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.112",
+        "Code Description":"Acquired absence of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.119",
+        "Code Description":"Acquired absence of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.121",
+        "Code Description":"Acquired absence of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.122",
+        "Code Description":"Acquired absence of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.129",
+        "Code Description":"Acquired absence of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.201",
+        "Code Description":"Acquired absence of right upper limb, unspecified level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.202",
+        "Code Description":"Acquired absence of left upper limb, unspecified level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.209",
+        "Code Description":"Acquired absence of unspecified upper limb, unspecified level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.211",
+        "Code Description":"Acquired absence of right upper limb below elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.212",
+        "Code Description":"Acquired absence of left upper limb below elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.219",
+        "Code Description":"Acquired absence of unspecified upper limb below elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.221",
+        "Code Description":"Acquired absence of right upper limb above elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.222",
+        "Code Description":"Acquired absence of left upper limb above elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.229",
+        "Code Description":"Acquired absence of unspecified upper limb above elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.231",
+        "Code Description":"Acquired absence of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.232",
+        "Code Description":"Acquired absence of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.239",
+        "Code Description":"Acquired absence of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.411",
+        "Code Description":"Acquired absence of right great toe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.412",
+        "Code Description":"Acquired absence of left great toe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.419",
+        "Code Description":"Acquired absence of unspecified great toe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.431",
+        "Code Description":"Acquired absence of right foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.432",
+        "Code Description":"Acquired absence of left foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.439",
+        "Code Description":"Acquired absence of unspecified foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.441",
+        "Code Description":"Acquired absence of right ankle"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.442",
+        "Code Description":"Acquired absence of left ankle"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.449",
+        "Code Description":"Acquired absence of unspecified ankle"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.511",
+        "Code Description":"Acquired absence of right leg below knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.512",
+        "Code Description":"Acquired absence of left leg below knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.519",
+        "Code Description":"Acquired absence of unspecified leg below knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.521",
+        "Code Description":"Acquired absence of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.522",
+        "Code Description":"Acquired absence of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.529",
+        "Code Description":"Acquired absence of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.611",
+        "Code Description":"Acquired absence of right leg above knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.612",
+        "Code Description":"Acquired absence of left leg above knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.619",
+        "Code Description":"Acquired absence of unspecified leg above knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.621",
+        "Code Description":"Acquired absence of right hip joint"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.622",
+        "Code Description":"Acquired absence of left hip joint"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z89.629",
+        "Code Description":"Acquired absence of unspecified hip joint"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q920",
+        "Code Description":"Whole chromosome trisomy, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q922",
+        "Code Description":"Partial trisomy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q928",
+        "Code Description":"Other specified trisomies and partial trisomies of autosomes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q929",
+        "Code Description":"Trisomy and partial trisomy of autosomes, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q930",
+        "Code Description":"Whole chromosome monosomy, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q932",
+        "Code Description":"Chromosome replaced with ring, dicentric or isochromosome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q933",
+        "Code Description":"Deletion of short arm of chromosome 4"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q937",
+        "Code Description":"Deletions with other complex rearrangements"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9381",
+        "Code Description":"Velo-cardio-facial syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9382 ",
+        "Code Description":"Williams Syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q952",
+        "Code Description":"Balanced autosomal rearrangement in abnormal individual"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q953",
+        "Code Description":"Balanced sex\/autosomal rearrangement in abnormal individual"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q980",
+        "Code Description":"Klinefelter syndrome karyotype 47, XXY"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q981",
+        "Code Description":"Klinefelter syndrome, male with more than two X chromosomes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q983",
+        "Code Description":"Other male with 46, XX karyotype"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q984",
+        "Code Description":" Klinefelter syndrome, unspecified "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q992",
+        "Code Description":"Fragile x chromosome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E001",
+        "Code Description":"Congenital iodine-deficiency syndrome, myxedematous type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E002",
+        "Code Description":"Congenital iodine-deficiency syndrome, mixed type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E009",
+        "Code Description":"Congenital iodine-deficiency syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E030",
+        "Code Description":"Congenital hypothyroidism with diffuse goiter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E031",
+        "Code Description":"Congenital hypothyroidism without goiter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E250",
+        "Code Description":"Congenital adrenogenital disorders associated with enzyme deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E258",
+        "Code Description":"Other adrenogenital disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E259",
+        "Code Description":"Adrenogenital disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E700",
+        "Code Description":"Classical phenylketonuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E701",
+        "Code Description":"Other hyperphenylalaninemias"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7020",
+        "Code Description":"Disorder of tyrosine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7021",
+        "Code Description":"Tyrosinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7029",
+        "Code Description":"Other disorders of tyrosine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E705",
+        "Code Description":"Disorders of tryptophan metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E708",
+        "Code Description":"Other disorders of aromatic amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7081",
+        "Code Description":"Aromatic L-amino acid decarboxylase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7089",
+        "Code Description":"Other disorders of aromatic amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E709",
+        "Code Description":"Disorder of aromatic amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E710",
+        "Code Description":"Maple-syrup-urine disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71110",
+        "Code Description":"Isovaleric acidemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71111",
+        "Code Description":"3-methylglutaconic aciduria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71118",
+        "Code Description":"Other branched-chain organic acidurias"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7119",
+        "Code Description":"Other disorders of branched-chain amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E712",
+        "Code Description":"Disorder of branched-chain amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71310",
+        "Code Description":"Long chain\/very long chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71311",
+        "Code Description":"Medium chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71312",
+        "Code Description":"Short chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71313",
+        "Code Description":"Glutaric aciduria type II"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71314",
+        "Code Description":"Muscle carnitine palmitoyltransferase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71318",
+        "Code Description":"Other disorders of fatty-acid oxidation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7132",
+        "Code Description":"Disorders of ketone metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7141",
+        "Code Description":"Primary carnitine deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7210",
+        "Code Description":"Disorders of sulfur-bearing amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7211",
+        "Code Description":"Homocystinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7212",
+        "Code Description":"Methylenetetrahydrofolate reductase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7219",
+        "Code Description":"Other disorders of sulfur-bearing amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7220",
+        "Code Description":"Disorder of urea cycle metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7221",
+        "Code Description":"Argininemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7222",
+        "Code Description":"Arginosuccinic aciduria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7223",
+        "Code Description":"Citrullinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7229",
+        "Code Description":"Other disorders of urea cycle metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E723",
+        "Code Description":"Disorders of lysine and hydroxylysine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E724",
+        "Code Description":"Disorders of ornithine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7250",
+        "Code Description":"Disorder of glycine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7251",
+        "Code Description":"Non-ketotic hyperglycinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7259",
+        "Code Description":"Other disorders of glycine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E728",
+        "Code Description":"Other specified disorders of amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7420",
+        "Code Description":"Disorders of galactose metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7421",
+        "Code Description":"Galactosemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7429",
+        "Code Description":"Other disorders of galactose metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74810",
+        "Code Description":"Glucose transporter protein type 1 deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74818",
+        "Code Description":"Other disorders of glucose transport"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74819",
+        "Code Description":"Disorders of glucose transport, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74820",
+        "Code Description":"SLC13A5 Citrate Transporter Disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74829",
+        "Code Description":"Other disorders of citrate metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7489",
+        "Code Description":"Other specified disorders of carbohydrate metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7502",
+        "Code Description":"Tay-Sachs disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7521",
+        "Code Description":"Fabry (-Anderson) disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75249",
+        "Code Description":"Niemann-Pick disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7871",
+        "Code Description":"Barth syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7872",
+        "Code Description":"Smith-Lemli-Opitz syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8882",
+        "Code Description":"Obesity due to disruption of MC4R pathway"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F78",
+        "Code Description":"Other intellectual disabilities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F84.0",
+        "Code Description":"Autistic disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F845",
+        "Code Description":"Asperger's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F848",
+        "Code Description":"Other pervasive developmental disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F849",
+        "Code Description":"Pervasive developmental disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G114",
+        "Code Description":"Hereditary spastic paraplegia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G710",
+        "Code Description":"Muscular dystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71031",
+        "Code Description":"Autosomal dominant limb girdle muscular dystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71032",
+        "Code Description":"Autosomal recessive limb girdle muscular dystrophy due to calpain-3 dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71033",
+        "Code Description":"Limb girdle muscular dystrophy due to dysferlin dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G710340",
+        "Code Description":"Limb girdle muscular dystrophy due to sarcoglycan dysfunction, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G710341",
+        "Code Description":"Limb girdle muscular dystrophy due to alpha sarcoglycan dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G710342",
+        "Code Description":"Limb girdle muscular dystrophy due to beta sarcoglycan dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G710349",
+        "Code Description":"Limb girdle muscular dystrophy due to other sarcoglycan dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71035",
+        "Code Description":"Limb girdle muscular dystrophy due to anoctamin-5 dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71038",
+        "Code Description":"Other limb girdle muscular dystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G71039",
+        "Code Description":"Limb girdle muscular dystrophy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7109",
+        "Code Description":"Other specified muscular dystrophies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G712",
+        "Code Description":"Congenital myopathies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G808",
+        "Code Description":"Other cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G809",
+        "Code Description":"Cerebral palsy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G834",
+        "Code Description":"Cauda equina syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G835",
+        "Code Description":"Locked-in state"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8381",
+        "Code Description":"Brown-Sequard syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8382",
+        "Code Description":"Anterior cord syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8383",
+        "Code Description":"Posterior cord syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8384",
+        "Code Description":"Todd's paralysis (postepileptic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8389",
+        "Code Description":"Other specified paralytic syndromes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G839",
+        "Code Description":"Paralytic syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G901",
+        "Code Description":"Familial dysautonomia [Riley-Day]"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9611",
+        "Code Description":"Dural tear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H903",
+        "Code Description":"Sensorineural hearing loss, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H906",
+        "Code Description":"Mixed conductive and sensorineural hearing loss, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H90A21",
+        "Code Description":"Sensorineural hearing loss, unilateral, right ear, with restricted hearing on the contralateral side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H90A22",
+        "Code Description":"Sensorineural hearing loss, unilateral, left ear, with restricted hearing on the contralateral side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H90A31",
+        "Code Description":"Mixed conductive and sensorineural hearing loss, unilateral, right ear with restricted hearing on the contralateral side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H90A32",
+        "Code Description":"Mixed conductive and sensorineural hearing loss, unilateral, left ear with restricted hearing on the contralateral side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H9103",
+        "Code Description":"Ototoxic hearing loss, bilateral"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H918X3",
+        "Code Description":"Other specified hearing loss, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69031",
+        "Code Description":"Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69032",
+        "Code Description":"Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69033",
+        "Code Description":"Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69034",
+        "Code Description":"Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69039",
+        "Code Description":"Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69041",
+        "Code Description":"Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69042",
+        "Code Description":"Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69043",
+        "Code Description":"Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69044",
+        "Code Description":"Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69049",
+        "Code Description":"Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69051",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69052",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69053",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69054",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69059",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69061",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69062",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69063",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69064",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69065",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69069",
+        "Code Description":"Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69131",
+        "Code Description":"Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69132",
+        "Code Description":"Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69133",
+        "Code Description":"Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69134",
+        "Code Description":"Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69139",
+        "Code Description":"Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69141",
+        "Code Description":"Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69142",
+        "Code Description":"Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69143",
+        "Code Description":"Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69144",
+        "Code Description":"Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69149",
+        "Code Description":"Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69151",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69152",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69153",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69154",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69159",
+        "Code Description":"Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69161",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69162",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69163",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69164",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69165",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69169",
+        "Code Description":"Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69231",
+        "Code Description":"Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69232",
+        "Code Description":"Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69233",
+        "Code Description":"Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69234",
+        "Code Description":"Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69239",
+        "Code Description":"Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69241",
+        "Code Description":"Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69242",
+        "Code Description":"Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69243",
+        "Code Description":"Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69244",
+        "Code Description":"Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69249",
+        "Code Description":"Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69251",
+        "Code Description":"Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69252",
+        "Code Description":"Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69253",
+        "Code Description":"Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69254",
+        "Code Description":"Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69259",
+        "Code Description":"Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69261",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69262",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69263",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69264",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69265",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69269",
+        "Code Description":"Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69331",
+        "Code Description":"Monoplegia of upper limb following cerebral infarction affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69332",
+        "Code Description":"Monoplegia of upper limb following cerebral infarction affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69333",
+        "Code Description":"Monoplegia of upper limb following cerebral infarction affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69334",
+        "Code Description":"Monoplegia of upper limb following cerebral infarction affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69339",
+        "Code Description":"Monoplegia of upper limb following cerebral infarction affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69341",
+        "Code Description":"Monoplegia of lower limb following cerebral infarction affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69342",
+        "Code Description":"Monoplegia of lower limb following cerebral infarction affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69343",
+        "Code Description":"Monoplegia of lower limb following cerebral infarction affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69344",
+        "Code Description":"Monoplegia of lower limb following cerebral infarction affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69349",
+        "Code Description":"Monoplegia of lower limb following cerebral infarction affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69351",
+        "Code Description":"Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69352",
+        "Code Description":"Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69353",
+        "Code Description":"Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69354",
+        "Code Description":"Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69359",
+        "Code Description":"Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69361",
+        "Code Description":"Other paralytic syndrome following cerebral infarction affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69362",
+        "Code Description":"Other paralytic syndrome following cerebral infarction affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69363",
+        "Code Description":"Other paralytic syndrome following cerebral infarction affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69364",
+        "Code Description":"Other paralytic syndrome following cerebral infarction affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69365",
+        "Code Description":"Other paralytic syndrome following cerebral infarction, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69369",
+        "Code Description":"Other paralytic syndrome following cerebral infarction affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69831",
+        "Code Description":"Monoplegia of upper limb following other cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69832",
+        "Code Description":"Monoplegia of upper limb following other cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69833",
+        "Code Description":"Monoplegia of upper limb following other cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69834",
+        "Code Description":"Monoplegia of upper limb following other cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69839",
+        "Code Description":"Monoplegia of upper limb following other cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69841",
+        "Code Description":"Monoplegia of lower limb following other cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69842",
+        "Code Description":"Monoplegia of lower limb following other cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69843",
+        "Code Description":"Monoplegia of lower limb following other cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69844",
+        "Code Description":"Monoplegia of lower limb following other cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69849",
+        "Code Description":"Monoplegia of lower limb following other cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69851",
+        "Code Description":"Hemiplegia and hemiparesis following other cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69852",
+        "Code Description":"Hemiplegia and hemiparesis following other cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69853",
+        "Code Description":"Hemiplegia and hemiparesis following other cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69854",
+        "Code Description":"Hemiplegia and hemiparesis following other cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69859",
+        "Code Description":"Hemiplegia and hemiparesis following other cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69861",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69862",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69863",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69864",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69865",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69869",
+        "Code Description":"Other paralytic syndrome following other cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69931",
+        "Code Description":"Monoplegia of upper limb following unspecified cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69932",
+        "Code Description":"Monoplegia of upper limb following unspecified cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69933",
+        "Code Description":"Monoplegia of upper limb following unspecified cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69934",
+        "Code Description":"Monoplegia of upper limb following unspecified cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69939",
+        "Code Description":"Monoplegia of upper limb following unspecified cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69941",
+        "Code Description":"Monoplegia of lower limb following unspecified cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69942",
+        "Code Description":"Monoplegia of lower limb following unspecified cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69943",
+        "Code Description":"Monoplegia of lower limb following unspecified cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69944",
+        "Code Description":"Monoplegia of lower limb following unspecified cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69949",
+        "Code Description":"Monoplegia of lower limb following unspecified cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69951",
+        "Code Description":"Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69952",
+        "Code Description":"Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69953",
+        "Code Description":"Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69954",
+        "Code Description":"Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69959",
+        "Code Description":"Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69961",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69962",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69963",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease affecting right non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69964",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease affecting left non-dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69965",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69969",
+        "Code Description":"Other paralytic syndrome following unspecified cerebrovascular disease affecting unspecified side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"L4050",
+        "Code Description":"Arthropathic psoriasis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"L4051",
+        "Code Description":"Distal interphalangeal psoriatic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"L4054",
+        "Code Description":"Psoriatic juvenile arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"L4059",
+        "Code Description":"Other psoriatic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0500",
+        "Code Description":"Felty's syndrome, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05011",
+        "Code Description":"Felty's syndrome, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05012",
+        "Code Description":"Felty's syndrome, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05019",
+        "Code Description":"Felty's syndrome, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05021",
+        "Code Description":"Felty's syndrome, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05022",
+        "Code Description":"Felty's syndrome, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05029",
+        "Code Description":"Felty's syndrome, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05031",
+        "Code Description":"Felty's syndrome, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05032",
+        "Code Description":"Felty's syndrome, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05039",
+        "Code Description":"Felty's syndrome, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05041",
+        "Code Description":"Felty's syndrome, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05042",
+        "Code Description":"Felty's syndrome, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05049",
+        "Code Description":"Felty's syndrome, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05051",
+        "Code Description":"Felty's syndrome, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05052",
+        "Code Description":"Felty's syndrome, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05059",
+        "Code Description":"Felty's syndrome, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05061",
+        "Code Description":"Felty's syndrome, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05062",
+        "Code Description":"Felty's syndrome, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05069",
+        "Code Description":"Felty's syndrome, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05071",
+        "Code Description":"Felty's syndrome, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05072",
+        "Code Description":"Felty's syndrome, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05079",
+        "Code Description":"Felty's syndrome, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0509",
+        "Code Description":"Felty's syndrome, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0510",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05111",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05112",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05119",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05121",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05122",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05129",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05131",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05132",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05139",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05141",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05142",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05149",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05151",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05152",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05159",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05161",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05162",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05169",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05171",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05172",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05179",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0519",
+        "Code Description":"Rheumatoid lung disease with rheumatoid arthritis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0520",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05211",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05212",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05219",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05221",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05222",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05229",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05231",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05232",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05239",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05241",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05242",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05249",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05251",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05252",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05259",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05261",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05262",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05269",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05271",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05272",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05279",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0529",
+        "Code Description":"Rheumatoid vasculitis with rheumatoid arthritis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0530",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05311",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05312",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05319",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05321",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05322",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05329",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05331",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05332",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05339",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05341",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05342",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05349",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05351",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05352",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05359",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05361",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05362",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05369",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05371",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05372",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05379",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0539",
+        "Code Description":"Rheumatoid heart disease with rheumatoid arthritis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0540",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05411",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05412",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05419",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05421",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05422",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05429",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05431",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05432",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05439",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05441",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05442",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05449",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05451",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05452",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05459",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05461",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05462",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05469",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05471",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05472",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05479",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0549",
+        "Code Description":"Rheumatoid myopathy with rheumatoid arthritis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0550",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05511",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05512",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05519",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05521",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05522",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05529",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05531",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05532",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05539",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05541",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05542",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05549",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05551",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05552",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05559",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05561",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05562",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05569",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05571",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05572",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05579",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0559",
+        "Code Description":"Rheumatoid polyneuropathy with rheumatoid arthritis of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0560",
+        "Code Description":"Rheumatoid arthritis of unspecified site with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05611",
+        "Code Description":"Rheumatoid arthritis of right shoulder with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05612",
+        "Code Description":"Rheumatoid arthritis of left shoulder with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05619",
+        "Code Description":"Rheumatoid arthritis of unspecified shoulder with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05621",
+        "Code Description":"Rheumatoid arthritis of right elbow with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05622",
+        "Code Description":"Rheumatoid arthritis of left elbow with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05629",
+        "Code Description":"Rheumatoid arthritis of unspecified elbow with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05631",
+        "Code Description":"Rheumatoid arthritis of right wrist with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05632",
+        "Code Description":"Rheumatoid arthritis of left wrist with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05639",
+        "Code Description":"Rheumatoid arthritis of unspecified wrist with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05641",
+        "Code Description":"Rheumatoid arthritis of right hand with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05642",
+        "Code Description":"Rheumatoid arthritis of left hand with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05649",
+        "Code Description":"Rheumatoid arthritis of unspecified hand with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05651",
+        "Code Description":"Rheumatoid arthritis of right hip with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05652",
+        "Code Description":"Rheumatoid arthritis of left hip with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05659",
+        "Code Description":"Rheumatoid arthritis of unspecified hip with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05661",
+        "Code Description":"Rheumatoid arthritis of right knee with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05662",
+        "Code Description":"Rheumatoid arthritis of left knee with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05669",
+        "Code Description":"Rheumatoid arthritis of unspecified knee with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05671",
+        "Code Description":"Rheumatoid arthritis of right ankle and foot with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05672",
+        "Code Description":"Rheumatoid arthritis of left ankle and foot with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05679",
+        "Code Description":"Rheumatoid arthritis of unspecified ankle and foot with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0569",
+        "Code Description":"Rheumatoid arthritis of multiple sites with involvement of other organs and systems"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0570",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified site without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05711",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right shoulder without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05712",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left shoulder without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05719",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified shoulder without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05721",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right elbow without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05722",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left elbow without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05729",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified elbow without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05731",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right wrist without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05732",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left wrist without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05739",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified wrist without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05741",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right hand without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05742",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left hand without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05749",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified hand without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05751",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right hip without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05752",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left hip without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05759",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified hip without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05761",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right knee without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05762",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left knee without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05769",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified knee without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05771",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of right ankle and foot without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05772",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of left ankle and foot without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05779",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of unspecified ankle and foot without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M057A",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor of other specified site without organ or systems involvement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0580",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05811",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05812",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05819",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05821",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05822",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05829",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05831",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05832",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05839",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05841",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05842",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05849",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05851",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05852",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05859",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05861",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05862",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05869",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05871",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05872",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M05879",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0589",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M058A",
+        "Code Description":"Other rheumatoid arthritis with rheumatoid factor of other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M059",
+        "Code Description":"Rheumatoid arthritis with rheumatoid factor, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06011",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06012",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06019",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06021",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06022",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06029",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06031",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06032",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06039",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06041",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06042",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06049",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06051",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06052",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06059",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06061",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06062",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06069",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06071",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06072",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06079",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0608",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0609",
+        "Code Description":"Rheumatoid arthritis without rheumatoid factor, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M061",
+        "Code Description":"Adult-onset Still's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0620",
+        "Code Description":"Rheumatoid bursitis, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06211",
+        "Code Description":"Rheumatoid bursitis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06212",
+        "Code Description":"Rheumatoid bursitis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06219",
+        "Code Description":"Rheumatoid bursitis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06221",
+        "Code Description":"Rheumatoid bursitis, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06222",
+        "Code Description":"Rheumatoid bursitis, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06229",
+        "Code Description":"Rheumatoid bursitis, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06231",
+        "Code Description":"Rheumatoid bursitis, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06232",
+        "Code Description":"Rheumatoid bursitis, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06239",
+        "Code Description":"Rheumatoid bursitis, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06241",
+        "Code Description":"Rheumatoid bursitis, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06242",
+        "Code Description":"Rheumatoid bursitis, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06249",
+        "Code Description":"Rheumatoid bursitis, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06251",
+        "Code Description":"Rheumatoid bursitis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06252",
+        "Code Description":"Rheumatoid bursitis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06259",
+        "Code Description":"Rheumatoid bursitis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06261",
+        "Code Description":"Rheumatoid bursitis, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06262",
+        "Code Description":"Rheumatoid bursitis, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06269",
+        "Code Description":"Rheumatoid bursitis, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06271",
+        "Code Description":"Rheumatoid bursitis, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06272",
+        "Code Description":"Rheumatoid bursitis, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06279",
+        "Code Description":"Rheumatoid bursitis, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0628",
+        "Code Description":"Rheumatoid bursitis, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0629",
+        "Code Description":"Rheumatoid bursitis, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0680",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06811",
+        "Code Description":"Other specified rheumatoid arthritis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06812",
+        "Code Description":"Other specified rheumatoid arthritis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06819",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06821",
+        "Code Description":"Other specified rheumatoid arthritis, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06822",
+        "Code Description":"Other specified rheumatoid arthritis, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06829",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06831",
+        "Code Description":"Other specified rheumatoid arthritis, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06832",
+        "Code Description":"Other specified rheumatoid arthritis, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06839",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06841",
+        "Code Description":"Other specified rheumatoid arthritis, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06842",
+        "Code Description":"Other specified rheumatoid arthritis, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06849",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06851",
+        "Code Description":"Other specified rheumatoid arthritis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06852",
+        "Code Description":"Other specified rheumatoid arthritis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06859",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06861",
+        "Code Description":"Other specified rheumatoid arthritis, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06862",
+        "Code Description":"Other specified rheumatoid arthritis, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06869",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06871",
+        "Code Description":"Other specified rheumatoid arthritis, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06872",
+        "Code Description":"Other specified rheumatoid arthritis, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M06879",
+        "Code Description":"Other specified rheumatoid arthritis, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0688",
+        "Code Description":"Other specified rheumatoid arthritis, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0689",
+        "Code Description":"Other specified rheumatoid arthritis, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M068A",
+        "Code Description":"Other specified rheumatoid arthritis, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0800",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08011",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08012",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08019",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08021",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08022",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08029",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08031",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08032",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08039",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08041",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08042",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08049",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08051",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08052",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08059",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08061",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08062",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08069",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08071",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08072",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08079",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0808",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0809",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M080A",
+        "Code Description":"Unspecified juvenile rheumatoid arthritis, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M081",
+        "Code Description":"Juvenile ankylosing spondylitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0820",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08211",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08212",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08219",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08221",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08222",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08229",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08231",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08232",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08239",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08241",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08242",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08249",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08251",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08252",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08259",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08261",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08262",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08269",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08271",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08272",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08279",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0828",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0829",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M082A",
+        "Code Description":"Juvenile rheumatoid arthritis with systemic onset, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M083",
+        "Code Description":"Juvenile rheumatoid polyarthritis (seronegative)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0840",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08411",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08412",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08419",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08421",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08422",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08429",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08431",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08432",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08439",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08441",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08442",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08449",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08451",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08452",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08459",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08461",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08462",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08469",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08471",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08472",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08479",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0848",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M084A",
+        "Code Description":"Pauciarticular juvenile rheumatoid arthritis, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0880",
+        "Code Description":"Other juvenile arthritis, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08811",
+        "Code Description":"Other juvenile arthritis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08812",
+        "Code Description":"Other juvenile arthritis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08819",
+        "Code Description":"Other juvenile arthritis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08821",
+        "Code Description":"Other juvenile arthritis, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08822",
+        "Code Description":"Other juvenile arthritis, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08829",
+        "Code Description":"Other juvenile arthritis, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08831",
+        "Code Description":"Other juvenile arthritis, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08832",
+        "Code Description":"Other juvenile arthritis, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08839",
+        "Code Description":"Other juvenile arthritis, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08841",
+        "Code Description":"Other juvenile arthritis, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08842",
+        "Code Description":"Other juvenile arthritis, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08849",
+        "Code Description":"Other juvenile arthritis, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08851",
+        "Code Description":"Other juvenile arthritis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08852",
+        "Code Description":"Other juvenile arthritis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08859",
+        "Code Description":"Other juvenile arthritis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08861",
+        "Code Description":"Other juvenile arthritis, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08862",
+        "Code Description":"Other juvenile arthritis, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08869",
+        "Code Description":"Other juvenile arthritis, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08871",
+        "Code Description":"Other juvenile arthritis, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08872",
+        "Code Description":"Other juvenile arthritis, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08879",
+        "Code Description":"Other juvenile arthritis, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0888",
+        "Code Description":"Other juvenile arthritis, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0889",
+        "Code Description":"Other juvenile arthritis, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0890",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08911",
+        "Code Description":"Juvenile arthritis, unspecified, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08912",
+        "Code Description":"Juvenile arthritis, unspecified, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08919",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08921",
+        "Code Description":"Juvenile arthritis, unspecified, right elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08922",
+        "Code Description":"Juvenile arthritis, unspecified, left elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08929",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified elbow"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08931",
+        "Code Description":"Juvenile arthritis, unspecified, right wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08932",
+        "Code Description":"Juvenile arthritis, unspecified, left wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08939",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified wrist"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08941",
+        "Code Description":"Juvenile arthritis, unspecified, right hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08942",
+        "Code Description":"Juvenile arthritis, unspecified, left hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08949",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified hand"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08951",
+        "Code Description":"Juvenile arthritis, unspecified, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08952",
+        "Code Description":"Juvenile arthritis, unspecified, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08959",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08961",
+        "Code Description":"Juvenile arthritis, unspecified, right knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08962",
+        "Code Description":"Juvenile arthritis, unspecified, left knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08969",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08971",
+        "Code Description":"Juvenile arthritis, unspecified, right ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08972",
+        "Code Description":"Juvenile arthritis, unspecified, left ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M08979",
+        "Code Description":"Juvenile arthritis, unspecified, unspecified ankle and foot"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0898",
+        "Code Description":"Juvenile arthritis, unspecified, vertebrae"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M0899",
+        "Code Description":"Juvenile arthritis, unspecified, multiple sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M089A",
+        "Code Description":"Juvenile arthritis, unspecified, other specified site"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M154",
+        "Code Description":"Erosive (osteo)arthritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M158",
+        "Code Description":"Other polyosteoarthritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M162",
+        "Code Description":"Bilateral osteoarthritis resulting from hip dysplasia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1630",
+        "Code Description":"Unilateral osteoarthritis resulting from hip dysplasia, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1631",
+        "Code Description":"Unilateral osteoarthritis resulting from hip dysplasia, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1632",
+        "Code Description":"Unilateral osteoarthritis resulting from hip dysplasia, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M164",
+        "Code Description":"Bilateral post-traumatic osteoarthritis of hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1650",
+        "Code Description":"Unilateral post-traumatic osteoarthritis, unspecified hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1651",
+        "Code Description":"Unilateral post-traumatic osteoarthritis, right hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M1652",
+        "Code Description":"Unilateral post-traumatic osteoarthritis, left hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M166",
+        "Code Description":"Other bilateral secondary osteoarthritis of hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M167",
+        "Code Description":"Other unilateral secondary osteoarthritis of hip"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M169",
+        "Code Description":"Osteoarthritis of hip, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M172",
+        "Code Description":"Bilateral post-traumatic osteoarthritis of knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M174",
+        "Code Description":"Other bilateral secondary osteoarthritis of knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M175",
+        "Code Description":"Other unilateral secondary osteoarthritis of knee"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M19111",
+        "Code Description":"Post-traumatic osteoarthritis, right shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M19112",
+        "Code Description":"Post-traumatic osteoarthritis, left shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M19119",
+        "Code Description":"Post-traumatic osteoarthritis, unspecified shoulder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M451",
+        "Code Description":"Ankylosing spondylitis of occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M452",
+        "Code Description":"Ankylosing spondylitis of cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M453",
+        "Code Description":"Ankylosing spondylitis of cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M454",
+        "Code Description":"Ankylosing spondylitis of thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M455",
+        "Code Description":"Ankylosing spondylitis of thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M456",
+        "Code Description":"Ankylosing spondylitis lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M457",
+        "Code Description":"Ankylosing spondylitis of lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M458",
+        "Code Description":"Ankylosing spondylitis sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M459",
+        "Code Description":"Ankylosing spondylitis of unspecified sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A0",
+        "Code Description":"Non-radiographic axial spondyloarthritis of unspecified sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A1",
+        "Code Description":"Non-radiographic axial spondyloarthritis of occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A2",
+        "Code Description":"Non-radiographic axial spondyloarthritis of cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A3",
+        "Code Description":"Non-radiographic axial spondyloarthritis of cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A4",
+        "Code Description":"Non-radiographic axial spondyloarthritis of thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A5",
+        "Code Description":"Non-radiographic axial spondyloarthritis of thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A6",
+        "Code Description":"Non-radiographic axial spondyloarthritis of lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A7",
+        "Code Description":"Non-radiographic axial spondyloarthritis of lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M45A8",
+        "Code Description":"Non-radiographic axial spondyloarthritis of sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4680",
+        "Code Description":"Other specified inflammatory spondylopathies, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4681",
+        "Code Description":"Other specified inflammatory spondylopathies, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4682",
+        "Code Description":"Other specified inflammatory spondylopathies, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4683",
+        "Code Description":"Other specified inflammatory spondylopathies, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4684",
+        "Code Description":"Other specified inflammatory spondylopathies, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4685",
+        "Code Description":"Other specified inflammatory spondylopathies, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4686",
+        "Code Description":"Other specified inflammatory spondylopathies, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4687",
+        "Code Description":"Other specified inflammatory spondylopathies, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4688",
+        "Code Description":"Other specified inflammatory spondylopathies, sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4689",
+        "Code Description":"Other specified inflammatory spondylopathies, multiple sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4690",
+        "Code Description":"Unspecified inflammatory spondylopathy, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4691",
+        "Code Description":"Unspecified inflammatory spondylopathy, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4692",
+        "Code Description":"Unspecified inflammatory spondylopathy, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4693",
+        "Code Description":"Unspecified inflammatory spondylopathy, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4694",
+        "Code Description":"Unspecified inflammatory spondylopathy, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4695",
+        "Code Description":"Unspecified inflammatory spondylopathy, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4696",
+        "Code Description":"Unspecified inflammatory spondylopathy, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4697",
+        "Code Description":"Unspecified inflammatory spondylopathy, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4698",
+        "Code Description":"Unspecified inflammatory spondylopathy, sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4699",
+        "Code Description":"Unspecified inflammatory spondylopathy, multiple sites in spine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47011",
+        "Code Description":"Anterior spinal artery compression syndromes, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47012",
+        "Code Description":"Anterior spinal artery compression syndromes, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47013",
+        "Code Description":"Anterior spinal artery compression syndromes, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47014",
+        "Code Description":"Anterior spinal artery compression syndromes, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47015",
+        "Code Description":"Anterior spinal artery compression syndromes, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47016",
+        "Code Description":"Anterior spinal artery compression syndromes, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47019",
+        "Code Description":"Anterior spinal artery compression syndromes, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47021",
+        "Code Description":"Vertebral artery compression syndromes, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47022",
+        "Code Description":"Vertebral artery compression syndromes, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M47029",
+        "Code Description":"Vertebral artery compression syndromes, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4710",
+        "Code Description":"Other spondylosis with myelopathy, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4711",
+        "Code Description":"Other spondylosis with myelopathy, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4712",
+        "Code Description":"Other spondylosis with myelopathy, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4713",
+        "Code Description":"Other spondylosis with myelopathy, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4714",
+        "Code Description":"Other spondylosis with myelopathy, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4715",
+        "Code Description":"Other spondylosis with myelopathy, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4716",
+        "Code Description":"Other spondylosis with myelopathy, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4720",
+        "Code Description":"Other spondylosis with radiculopathy, site unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4721",
+        "Code Description":"Other spondylosis with radiculopathy, occipito-atlanto-axial region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4722",
+        "Code Description":"Other spondylosis with radiculopathy, cervical region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4723",
+        "Code Description":"Other spondylosis with radiculopathy, cervicothoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4724",
+        "Code Description":"Other spondylosis with radiculopathy, thoracic region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4725",
+        "Code Description":"Other spondylosis with radiculopathy, thoracolumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4726",
+        "Code Description":"Other spondylosis with radiculopathy, lumbar region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4727",
+        "Code Description":"Other spondylosis with radiculopathy, lumbosacral region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M4728",
+        "Code Description":"Other spondylosis with radiculopathy, sacral and sacrococcygeal region"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M84550A",
+        "Code Description":"Pathological fracture in neoplastic disease, pelvis, initial encounter for fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M84551A",
+        "Code Description":"Pathological fracture in neoplastic disease, right femur, initial encounter for fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M84552A",
+        "Code Description":"Pathological fracture in neoplastic disease, left femur, initial encounter for fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M84553A",
+        "Code Description":"Pathological fracture in neoplastic disease, unspecified femur, initial encounter for fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M84559A",
+        "Code Description":"Pathological fracture in neoplastic disease, hip, unspecified, initial encounter for fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"P043",
+        "Code Description":"Newborn affected by maternal use of alcohol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q000",
+        "Code Description":"Anencephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q001",
+        "Code Description":"Craniorachischisis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q002",
+        "Code Description":"Iniencephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q010",
+        "Code Description":"Frontal encephalocele"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q011",
+        "Code Description":"Nasofrontal encephalocele"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q012",
+        "Code Description":"Occipital encephalocele"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q018",
+        "Code Description":"Encephalocele of other sites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q019",
+        "Code Description":"Encephalocele, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q02",
+        "Code Description":"Microcephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q030",
+        "Code Description":"Malformations of aqueduct of Sylvius"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q031",
+        "Code Description":"Atresia of foramina of Magendie and Luschka"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q038",
+        "Code Description":"Other congenital hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q039",
+        "Code Description":"Congenital hydrocephalus, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q040",
+        "Code Description":"Congenital malformations of corpus callosum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q041",
+        "Code Description":"Arhinencephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q042",
+        "Code Description":"Holoprosencephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q043",
+        "Code Description":"Other reduction deformities of brain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q044",
+        "Code Description":"Septo-optic dysplasia of brain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q045",
+        "Code Description":"Megalencephaly"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q046",
+        "Code Description":"Congenital cerebral cysts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q048",
+        "Code Description":"Other specified congenital malformations of brain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q049",
+        "Code Description":"Congenital malformation of brain, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q060",
+        "Code Description":"Amyelia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q061",
+        "Code Description":"Hypoplasia and dysplasia of spinal cord"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q062",
+        "Code Description":"Diastematomyelia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q063",
+        "Code Description":"Other congenital cauda equina malformations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q064",
+        "Code Description":"Hydromyelia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q068",
+        "Code Description":"Other specified congenital malformations of spinal cord"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q069",
+        "Code Description":"Congenital malformation of spinal cord, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q078",
+        "Code Description":"Other specified congenital malformations of nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q079",
+        "Code Description":"Congenital malformation of nervous system, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q860",
+        "Code Description":"Fetal alcohol syndrome (dysmorphic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q871",
+        "Code Description":"Congenital malformation syndromes predominantly associated with short stature"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8719",
+        "Code Description":"Other congenital malformation syndromes predominantly associated with short stature"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q872",
+        "Code Description":"Congenital malformation syndromes predominantly involving limbs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q873",
+        "Code Description":"Congenital malformation syndromes involving early overgrowth"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q875",
+        "Code Description":"Other congenital malformation syndromes with other skeletal changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8781",
+        "Code Description":"Alport syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8783",
+        "Code Description":"Bardet-Biedl syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8784",
+        "Code Description":"Laurence-Moon syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8785",
+        "Code Description":"MED13L syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8786",
+        "Code Description":"Kleefstra syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8789",
+        "Code Description":"Other specified congenital malformation syndromes, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q897",
+        "Code Description":"Multiple congenital malformations, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q898",
+        "Code Description":"Other specified congenital malformations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q925",
+        "Code Description":"Duplications with other complex rearrangements"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9261",
+        "Code Description":"Marker chromosomes in normal individual"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9262",
+        "Code Description":"Marker chromosomes in abnormal individual"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q931",
+        "Code Description":"Whole chromosome monosomy, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q934",
+        "Code Description":"Deletion of short arm of chromosome 5"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q935",
+        "Code Description":"Other deletions of part of a chromosome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9351",
+        "Code Description":"Angelman syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9359",
+        "Code Description":"Other deletions of part of a chromosome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9388",
+        "Code Description":"Other microdeletions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9389",
+        "Code Description":"Other deletions from the autosomes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q939",
+        "Code Description":"Deletion from autosomes, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12000A",
+        "Code Description":"Unspecified displaced fracture of first cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12000B",
+        "Code Description":"Unspecified displaced fracture of first cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12001A",
+        "Code Description":"Unspecified nondisplaced fracture of first cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12001B",
+        "Code Description":"Unspecified nondisplaced fracture of first cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12100A",
+        "Code Description":"Unspecified displaced fracture of second cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12100B",
+        "Code Description":"Unspecified displaced fracture of second cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12101A",
+        "Code Description":"Unspecified nondisplaced fracture of second cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12101B",
+        "Code Description":"Unspecified nondisplaced fracture of second cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12200A",
+        "Code Description":"Unspecified displaced fracture of third cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12200B",
+        "Code Description":"Unspecified displaced fracture of third cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12201A",
+        "Code Description":"Unspecified nondisplaced fracture of third cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12201B",
+        "Code Description":"Unspecified nondisplaced fracture of third cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12300A",
+        "Code Description":"Unspecified displaced fracture of fourth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12300B",
+        "Code Description":"Unspecified displaced fracture of fourth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12301A",
+        "Code Description":"Unspecified nondisplaced fracture of fourth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12301B",
+        "Code Description":"Unspecified nondisplaced fracture of fourth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12400A",
+        "Code Description":"Unspecified displaced fracture of fifth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12400B",
+        "Code Description":"Unspecified displaced fracture of fifth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12401A",
+        "Code Description":"Unspecified nondisplaced fracture of fifth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12401B",
+        "Code Description":"Unspecified nondisplaced fracture of fifth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12500A",
+        "Code Description":"Unspecified displaced fracture of sixth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12500B",
+        "Code Description":"Unspecified displaced fracture of sixth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12501A",
+        "Code Description":"Unspecified nondisplaced fracture of sixth cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12501B",
+        "Code Description":"Unspecified nondisplaced fracture of sixth cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12600A",
+        "Code Description":"Unspecified displaced fracture of seventh cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12600B",
+        "Code Description":"Unspecified displaced fracture of seventh cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12601A",
+        "Code Description":"Unspecified nondisplaced fracture of seventh cervical vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S12601B",
+        "Code Description":"Unspecified nondisplaced fracture of seventh cervical vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S129XXA",
+        "Code Description":"Fracture of neck, unspecified, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S140XXA",
+        "Code Description":"Concussion and edema of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S140XXS",
+        "Code Description":"Concussion and edema of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14101A",
+        "Code Description":"Unspecified injury at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14101S",
+        "Code Description":"Unspecified injury at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14102A",
+        "Code Description":"Unspecified injury at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14102S",
+        "Code Description":"Unspecified injury at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14103A",
+        "Code Description":"Unspecified injury at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14103S",
+        "Code Description":"Unspecified injury at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14104A",
+        "Code Description":"Unspecified injury at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14104S",
+        "Code Description":"Unspecified injury at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14105A",
+        "Code Description":"Unspecified injury at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14105S",
+        "Code Description":"Unspecified injury at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14106A",
+        "Code Description":"Unspecified injury at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14106S",
+        "Code Description":"Unspecified injury at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14107A",
+        "Code Description":"Unspecified injury at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14107S",
+        "Code Description":"Unspecified injury at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14108A",
+        "Code Description":"Unspecified injury at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14108S",
+        "Code Description":"Unspecified injury at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14109A",
+        "Code Description":"Unspecified injury at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14109S",
+        "Code Description":"Unspecified injury at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14111A",
+        "Code Description":"Complete lesion at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14111S",
+        "Code Description":"Complete lesion at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14112A",
+        "Code Description":"Complete lesion at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14112S",
+        "Code Description":"Complete lesion at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14113A",
+        "Code Description":"Complete lesion at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14113S",
+        "Code Description":"Complete lesion at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14114A",
+        "Code Description":"Complete lesion at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14114S",
+        "Code Description":"Complete lesion at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14115A",
+        "Code Description":"Complete lesion at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14115S",
+        "Code Description":"Complete lesion at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14116A",
+        "Code Description":"Complete lesion at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14116S",
+        "Code Description":"Complete lesion at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14117A",
+        "Code Description":"Complete lesion at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14117S",
+        "Code Description":"Complete lesion at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14118A",
+        "Code Description":"Complete lesion at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14118S",
+        "Code Description":"Complete lesion at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14119A",
+        "Code Description":"Complete lesion at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14119S",
+        "Code Description":"Complete lesion at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14121A",
+        "Code Description":"Central cord syndrome at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14121S",
+        "Code Description":"Central cord syndrome at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14122A",
+        "Code Description":"Central cord syndrome at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14122S",
+        "Code Description":"Central cord syndrome at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14123A",
+        "Code Description":"Central cord syndrome at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14123S",
+        "Code Description":"Central cord syndrome at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14124A",
+        "Code Description":"Central cord syndrome at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14124S",
+        "Code Description":"Central cord syndrome at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14125A",
+        "Code Description":"Central cord syndrome at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14125S",
+        "Code Description":"Central cord syndrome at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14126A",
+        "Code Description":"Central cord syndrome at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14126S",
+        "Code Description":"Central cord syndrome at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14127A",
+        "Code Description":"Central cord syndrome at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14127S",
+        "Code Description":"Central cord syndrome at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14128A",
+        "Code Description":"Central cord syndrome at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14128S",
+        "Code Description":"Central cord syndrome at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14129A",
+        "Code Description":"Central cord syndrome at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14129S",
+        "Code Description":"Central cord syndrome at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14131A",
+        "Code Description":"Anterior cord syndrome at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14131S",
+        "Code Description":"Anterior cord syndrome at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14132A",
+        "Code Description":"Anterior cord syndrome at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14132S",
+        "Code Description":"Anterior cord syndrome at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14133A",
+        "Code Description":"Anterior cord syndrome at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14133S",
+        "Code Description":"Anterior cord syndrome at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14134A",
+        "Code Description":"Anterior cord syndrome at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14134S",
+        "Code Description":"Anterior cord syndrome at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14135A",
+        "Code Description":"Anterior cord syndrome at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14135S",
+        "Code Description":"Anterior cord syndrome at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14136A",
+        "Code Description":"Anterior cord syndrome at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14136S",
+        "Code Description":"Anterior cord syndrome at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14137A",
+        "Code Description":"Anterior cord syndrome at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14137S",
+        "Code Description":"Anterior cord syndrome at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14138A",
+        "Code Description":"Anterior cord syndrome at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14138S",
+        "Code Description":"Anterior cord syndrome at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14139A",
+        "Code Description":"Anterior cord syndrome at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14139S",
+        "Code Description":"Anterior cord syndrome at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14141A",
+        "Code Description":"Brown-Sequard syndrome at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14141S",
+        "Code Description":"Brown-Sequard syndrome at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14142A",
+        "Code Description":"Brown-Sequard syndrome at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14142S",
+        "Code Description":"Brown-Sequard syndrome at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14143A",
+        "Code Description":"Brown-Sequard syndrome at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14143S",
+        "Code Description":"Brown-Sequard syndrome at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14144A",
+        "Code Description":"Brown-Sequard syndrome at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14144S",
+        "Code Description":"Brown-Sequard syndrome at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14145A",
+        "Code Description":"Brown-Sequard syndrome at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14145S",
+        "Code Description":"Brown-Sequard syndrome at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14146A",
+        "Code Description":"Brown-Sequard syndrome at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14146S",
+        "Code Description":"Brown-Sequard syndrome at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14147A",
+        "Code Description":"Brown-Sequard syndrome at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14147S",
+        "Code Description":"Brown-Sequard syndrome at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14148A",
+        "Code Description":"Brown-Sequard syndrome at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14148S",
+        "Code Description":"Brown-Sequard syndrome at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14149A",
+        "Code Description":"Brown-Sequard syndrome at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14149S",
+        "Code Description":"Brown-Sequard syndrome at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14151A",
+        "Code Description":"Other incomplete lesion at C1 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14151S",
+        "Code Description":"Other incomplete lesion at C1 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14152A",
+        "Code Description":"Other incomplete lesion at C2 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14152S",
+        "Code Description":"Other incomplete lesion at C2 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14153A",
+        "Code Description":"Other incomplete lesion at C3 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14153S",
+        "Code Description":"Other incomplete lesion at C3 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14154A",
+        "Code Description":"Other incomplete lesion at C4 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14154S",
+        "Code Description":"Other incomplete lesion at C4 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14155A",
+        "Code Description":"Other incomplete lesion at C5 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14155S",
+        "Code Description":"Other incomplete lesion at C5 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14156A",
+        "Code Description":"Other incomplete lesion at C6 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14156S",
+        "Code Description":"Other incomplete lesion at C6 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14157A",
+        "Code Description":"Other incomplete lesion at C7 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14157S",
+        "Code Description":"Other incomplete lesion at C7 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14158A",
+        "Code Description":"Other incomplete lesion at C8 level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14158S",
+        "Code Description":"Other incomplete lesion at C8 level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14159A",
+        "Code Description":"Other incomplete lesion at unspecified level of cervical spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S14159S",
+        "Code Description":"Other incomplete lesion at unspecified level of cervical spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22009A",
+        "Code Description":"Unspecified fracture of unspecified thoracic vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22009B",
+        "Code Description":"Unspecified fracture of unspecified thoracic vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22019A",
+        "Code Description":"Unspecified fracture of first thoracic vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22019B",
+        "Code Description":"Unspecified fracture of first thoracic vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22029A",
+        "Code Description":"Unspecified fracture of second thoracic vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22029B",
+        "Code Description":"Unspecified fracture of second thoracic vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22039A",
+        "Code Description":"Unspecified fracture of third thoracic vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22039B",
+        "Code Description":"Unspecified fracture of third thoracic vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22049A",
+        "Code Description":"Unspecified fracture of fourth thoracic vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22049B",
+        "Code Description":"Unspecified fracture of fourth thoracic vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22059A",
+        "Code Description":"Unspecified fracture of T5-T6 vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22059B",
+        "Code Description":"Unspecified fracture of T5-T6 vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22069A",
+        "Code Description":"Unspecified fracture of T7-T8 vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22069B",
+        "Code Description":"Unspecified fracture of T7-T8 vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22079A",
+        "Code Description":"Unspecified fracture of T9-T10 vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22079B",
+        "Code Description":"Unspecified fracture of T9-T10 vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22089A",
+        "Code Description":"Unspecified fracture of T11-T12 vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S22089B",
+        "Code Description":"Unspecified fracture of T11-T12 vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S240XXA",
+        "Code Description":"Concussion and edema of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S240XXS",
+        "Code Description":"Concussion and edema of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24101A",
+        "Code Description":"Unspecified injury at T1 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24101S",
+        "Code Description":"Unspecified injury at T1 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24102A",
+        "Code Description":"Unspecified injury at T2-T6 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24102S",
+        "Code Description":"Unspecified injury at T2-T6 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24103A",
+        "Code Description":"Unspecified injury at T7-T10 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24103S",
+        "Code Description":"Unspecified injury at T7-T10 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24104A",
+        "Code Description":"Unspecified injury at T11-T12 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24104S",
+        "Code Description":"Unspecified injury at T11-T12 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24109A",
+        "Code Description":"Unspecified injury at unspecified level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24109S",
+        "Code Description":"Unspecified injury at unspecified level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24111A",
+        "Code Description":"Complete lesion at T1 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24111S",
+        "Code Description":"Complete lesion at T1 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24112A",
+        "Code Description":"Complete lesion at T2-T6 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24112S",
+        "Code Description":"Complete lesion at T2-T6 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24113A",
+        "Code Description":"Complete lesion at T7-T10 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24113S",
+        "Code Description":"Complete lesion at T7-T10 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24114A",
+        "Code Description":"Complete lesion at T11-T12 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24114S",
+        "Code Description":"Complete lesion at T11-T12 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24119A",
+        "Code Description":"Complete lesion at unspecified level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24119S",
+        "Code Description":"Complete lesion at unspecified level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24131A",
+        "Code Description":"Anterior cord syndrome at T1 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24131S",
+        "Code Description":"Anterior cord syndrome at T1 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24132A",
+        "Code Description":"Anterior cord syndrome at T2-T6 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24132S",
+        "Code Description":"Anterior cord syndrome at T2-T6 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24133A",
+        "Code Description":"Anterior cord syndrome at T7-T10 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24133S",
+        "Code Description":"Anterior cord syndrome at T7-T10 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24134A",
+        "Code Description":"Anterior cord syndrome at T11-T12 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24134S",
+        "Code Description":"Anterior cord syndrome at T11-T12 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24139A",
+        "Code Description":"Anterior cord syndrome at unspecified level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24139S",
+        "Code Description":"Anterior cord syndrome at unspecified level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24141A",
+        "Code Description":"Brown-Sequard syndrome at T1 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24141S",
+        "Code Description":"Brown-Sequard syndrome at T1 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24142A",
+        "Code Description":"Brown-Sequard syndrome at T2-T6 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24142S",
+        "Code Description":"Brown-Sequard syndrome at T2-T6 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24143A",
+        "Code Description":"Brown-Sequard syndrome at T7-T10 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24143S",
+        "Code Description":"Brown-Sequard syndrome at T7-T10 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24144A",
+        "Code Description":"Brown-Sequard syndrome at T11-T12 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24144S",
+        "Code Description":"Brown-Sequard syndrome at T11-T12 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24149A",
+        "Code Description":"Brown-Sequard syndrome at unspecified level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24149S",
+        "Code Description":"Brown-Sequard syndrome at unspecified level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24151A",
+        "Code Description":"Other incomplete lesion at T1 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24151S",
+        "Code Description":"Other incomplete lesion at T1 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24152A",
+        "Code Description":"Other incomplete lesion at T2-T6 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24152S",
+        "Code Description":"Other incomplete lesion at T2-T6 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24153A",
+        "Code Description":"Other incomplete lesion at T7-T10 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24153S",
+        "Code Description":"Other incomplete lesion at T7-T10 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24154A",
+        "Code Description":"Other incomplete lesion at T11-T12 level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24154S",
+        "Code Description":"Other incomplete lesion at T11-T12 level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24159A",
+        "Code Description":"Other incomplete lesion at unspecified level of thoracic spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S24159S",
+        "Code Description":"Other incomplete lesion at unspecified level of thoracic spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32009A",
+        "Code Description":"Unspecified fracture of unspecified lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32009B",
+        "Code Description":"Unspecified fracture of unspecified lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32019A",
+        "Code Description":"Unspecified fracture of first lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32019B",
+        "Code Description":"Unspecified fracture of first lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32029A",
+        "Code Description":"Unspecified fracture of second lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32029B",
+        "Code Description":"Unspecified fracture of second lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32039A",
+        "Code Description":"Unspecified fracture of third lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32039B",
+        "Code Description":"Unspecified fracture of third lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32049A",
+        "Code Description":"Unspecified fracture of fourth lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32049B",
+        "Code Description":"Unspecified fracture of fourth lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32059A",
+        "Code Description":"Unspecified fracture of fifth lumbar vertebra, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S32059B",
+        "Code Description":"Unspecified fracture of fifth lumbar vertebra, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3210XA",
+        "Code Description":"Unspecified fracture of sacrum, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3210XB",
+        "Code Description":"Unspecified fracture of sacrum, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S322XXA",
+        "Code Description":"Fracture of coccyx, initial encounter for closed fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S322XXB",
+        "Code Description":"Fracture of coccyx, initial encounter for open fracture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3401XA",
+        "Code Description":"Concussion and edema of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3401XS",
+        "Code Description":"Concussion and edema of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3402XA",
+        "Code Description":"Concussion and edema of sacral spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S3402XS",
+        "Code Description":"Concussion and edema of sacral spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34101A",
+        "Code Description":"Unspecified injury to L1 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34101S",
+        "Code Description":"Unspecified injury to L1 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34102A",
+        "Code Description":"Unspecified injury to L2 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34102S",
+        "Code Description":"Unspecified injury to L2 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34103A",
+        "Code Description":"Unspecified injury to L3 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34103S",
+        "Code Description":"Unspecified injury to L3 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34104A",
+        "Code Description":"Unspecified injury to L4 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34104S",
+        "Code Description":"Unspecified injury to L4 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34105A",
+        "Code Description":"Unspecified injury to L5 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34105S",
+        "Code Description":"Unspecified injury to L5 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34109A",
+        "Code Description":"Unspecified injury to unspecified level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34109S",
+        "Code Description":"Unspecified injury to unspecified level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34111A",
+        "Code Description":"Complete lesion of L1 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34111S",
+        "Code Description":"Complete lesion of L1 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34112A",
+        "Code Description":"Complete lesion of L2 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34112S",
+        "Code Description":"Complete lesion of L2 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34113A",
+        "Code Description":"Complete lesion of L3 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34113S",
+        "Code Description":"Complete lesion of L3 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34114A",
+        "Code Description":"Complete lesion of L4 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34114S",
+        "Code Description":"Complete lesion of L4 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34115A",
+        "Code Description":"Complete lesion of L5 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34115S",
+        "Code Description":"Complete lesion of L5 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34119A",
+        "Code Description":"Complete lesion of unspecified level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34119S",
+        "Code Description":"Complete lesion of unspecified level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34121A",
+        "Code Description":"Incomplete lesion of L1 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34121S",
+        "Code Description":"Incomplete lesion of L1 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34122A",
+        "Code Description":"Incomplete lesion of L2 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34122S",
+        "Code Description":"Incomplete lesion of L2 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34123A",
+        "Code Description":"Incomplete lesion of L3 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34123S",
+        "Code Description":"Incomplete lesion of L3 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34124A",
+        "Code Description":"Incomplete lesion of L4 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34124S",
+        "Code Description":"Incomplete lesion of L4 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34125A",
+        "Code Description":"Incomplete lesion of L5 level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34125S",
+        "Code Description":"Incomplete lesion of L5 level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34129A",
+        "Code Description":"Incomplete lesion of unspecified level of lumbar spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34129S",
+        "Code Description":"Incomplete lesion of unspecified level of lumbar spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34131A",
+        "Code Description":"Complete lesion of sacral spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34131S",
+        "Code Description":"Complete lesion of sacral spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34132A",
+        "Code Description":"Incomplete lesion of sacral spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34132S",
+        "Code Description":"Incomplete lesion of sacral spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34139A",
+        "Code Description":"Unspecified injury to sacral spinal cord, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S34139S",
+        "Code Description":"Unspecified injury to sacral spinal cord, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S343XXA",
+        "Code Description":"Injury of cauda equina, initial encounter"
+    }
+]

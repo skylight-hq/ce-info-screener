@@ -1,0 +1,3562 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0501",
+        "Code Description":"Thyrotoxicosis with diffuse goiter with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0510",
+        "Code Description":"Thyrotoxicosis with toxic single thyroid nodule without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0511",
+        "Code Description":"Thyrotoxicosis with toxic single thyroid nodule with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0520",
+        "Code Description":"Thyrotoxicosis with toxic multinodular goiter without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0521",
+        "Code Description":"Thyrotoxicosis with toxic multinodular goiter with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0530",
+        "Code Description":"Thyrotoxicosis from ectopic thyroid tissue without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0531",
+        "Code Description":"Thyrotoxicosis from ectopic thyroid tissue with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0540",
+        "Code Description":"Thyrotoxicosis factitia without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0541",
+        "Code Description":"Thyrotoxicosis factitia with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0580",
+        "Code Description":"Other thyrotoxicosis without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0581",
+        "Code Description":"Other thyrotoxicosis with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0590",
+        "Code Description":"Thyrotoxicosis, unspecified without thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0591",
+        "Code Description":"Thyrotoxicosis, unspecified with thyrotoxic crisis or storm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E063",
+        "Code Description":"Autoimmune thyroiditis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E071",
+        "Code Description":"Dyshormogenetic goiter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1010\u00a0",
+        "Code Description":"Type 1 diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E102",
+        "Code Description":"Type 1 diabetes mellitus with kidney complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1021",
+        "Code Description":"Type 1 diabetes mellitus with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1022",
+        "Code Description":"ype 1 diabetes mellitus with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1029",
+        "Code Description":"Type 1 diabetes mellitus with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103",
+        "Code Description":"Type 1 diabetes mellitus with ophthalmic complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10311",
+        "Code Description":"Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10319",
+        "Code Description":"Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103211",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103212",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103213",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103219",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103291",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103292",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103293",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103299",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103311",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103312",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103313",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103319",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103391",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103392",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103393",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103399",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103551",
+        "Code Description":"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103552",
+        "Code Description":"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103553",
+        "Code Description":"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103559",
+        "Code Description":"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103591",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103592",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103593",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E103599",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1037X1",
+        "Code Description":"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1037X2",
+        "Code Description":"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1037X3",
+        "Code Description":"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1037X9",
+        "Code Description":"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1039",
+        "Code Description":"Type 1 diabetes mellitus with other diabetic ophthalmic complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E104",
+        "Code Description":"Type 1 diabetes mellitus with neurological complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1040",
+        "Code Description":"Type 1 diabetes mellitus with diabetic neuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1041",
+        "Code Description":"Type 1 diabetes mellitus with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1042",
+        "Code Description":"Type 1 diabetes mellitus with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1043",
+        "Code Description":"Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1049",
+        "Code Description":"Type 1 diabetes mellitus with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E105",
+        "Code Description":"Type 1 diabetes mellitus with circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1051",
+        "Code Description":"Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1059",
+        "Code Description":"Type 1 diabetes mellitus with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E106",
+        "Code Description":"Type 1 diabetes mellitus with other specified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10610",
+        "Code Description":"Type 1 diabetes mellitus with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10618",
+        "Code Description":"Type 1 diabetes mellitus with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10620",
+        "Code Description":"Type 1 diabetes mellitus with diabetic dermatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10621",
+        "Code Description":"Type 1 diabetes mellitus with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10622",
+        "Code Description":"Type 1 diabetes mellitus with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10628",
+        "Code Description":"Type 1 diabetes mellitus with other skin complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10630",
+        "Code Description":"Type 1 diabetes mellitus with periodontal disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10638",
+        "Code Description":"Type 1 diabetes mellitus with other oral complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10649",
+        "Code Description":"Type 1 diabetes mellitus with hypoglycemia without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1065",
+        "Code Description":"Type 1 diabetes mellitus with hyperglycemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1069",
+        "Code Description":"Type 1 diabetes mellitus with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E108",
+        "Code Description":"Type 1 diabetes mellitus with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E109",
+        "Code Description":"Type 1 diabetes mellitus without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10A0",
+        "Code Description":"Type 1 diabetes mellitus, presymptomatic, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10A1",
+        "Code Description":"Type 1 diabetes mellitus, presymptomatic, Stage 1"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10A2",
+        "Code Description":"Type 1 diabetes mellitus, presymptomatic, Stage 2"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.10",
+        "Code Description":"Type 2 diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.21",
+        "Code Description":"Type 2 diabetes mellitus with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.22",
+        "Code Description":"Type 2 diabetes mellitus with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.29",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.311",
+        "Code Description":"Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.319",
+        "Code Description":"Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3211",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3212",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3213",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3219",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3291",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3299",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3311",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3312",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3313",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3319",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3391",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3392",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3393",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3399",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3519",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3551",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3552",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3553",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3559",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3591",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3592",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3593",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.3599",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.36",
+        "Code Description":"Type 2 diabetes mellitus with diabetic cataract"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.37X1",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.37X2",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.37X3",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.37X9",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.41",
+        "Code Description":"Type 2 diabetes mellitus with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.42",
+        "Code Description":"Type 2 diabetes mellitus with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.43",
+        "Code Description":"Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.44",
+        "Code Description":"Type 2 diabetes mellitus with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.49",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.51",
+        "Code Description":"Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.52",
+        "Code Description":"Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.59",
+        "Code Description":"Type 2 diabetes mellitus with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.610",
+        "Code Description":"Type 2 diabetes mellitus with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.618",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.620",
+        "Code Description":"Type 2 diabetes mellitus with diabetic dermatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.621",
+        "Code Description":"Type 2 diabetes mellitus with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.622",
+        "Code Description":"Type 2 diabetes mellitus with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.628",
+        "Code Description":"Type 2 diabetes mellitus with other skin complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.630",
+        "Code Description":"Type 2 diabetes mellitus with periodontal disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.638",
+        "Code Description":"Type 2 diabetes mellitus with other oral complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.649",
+        "Code Description":"Type 2 diabetes mellitus with hypoglycemia without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.65",
+        "Code Description":"Type 2 diabetes mellitus with hyperglycemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11.69",
+        "Code Description":"Type 2 diabetes mellitus with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1100",
+        "Code Description":"Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E112",
+        "Code Description":"Type 2 diabetes mellitus with kidney complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113",
+        "Code Description":"Type 2 diabetes mellitus with ophthalmic complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113292",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113293",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1139",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic ophthalmic complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E114",
+        "Code Description":"Type 2 diabetes mellitus with neurological complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1140",
+        "Code Description":"Type 2 diabetes mellitus with diabetic neuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E115",
+        "Code Description":"Type 2 diabetes mellitus with circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E116",
+        "Code Description":"Type 2 diabetes mellitus with other specified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E118",
+        "Code Description":"Type 2 diabetes mellitus with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1300",
+        "Code Description":"Other specified diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1310",
+        "Code Description":"Other specified diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1321",
+        "Code Description":"Other specified diabetes mellitus with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1322",
+        "Code Description":"Other specified diabetes mellitus with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1329",
+        "Code Description":"Other specified diabetes mellitus with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13311",
+        "Code Description":"Other specified diabetes mellitus with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13319",
+        "Code Description":"Other specified diabetes mellitus with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133211",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133212",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133213",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133219",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133291",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133292",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133293",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133299",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133311",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133312",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133313",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133319",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133391",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133392",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133393",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133399",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133551",
+        "Code Description":"Other specified diabetes mellitus with stable proliferative retinopathy, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133552",
+        "Code Description":"Other specified diabetes mellitus with stable proliferative retinopathy, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133553",
+        "Code Description":"Other specified diabetes mellitus with stable proliferative retinopathy, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133559",
+        "Code Description":"Other specified diabetes mellitus with stable proliferative retinopathy, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133591",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133592",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133593",
+        "Code Description":"Other specified diabetes mellitus with proliferative retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1336",
+        "Code Description":"Other specified diabetes mellitus with diabetic cataract"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1337X1",
+        "Code Description":"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1337X2",
+        "Code Description":"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1337X3",
+        "Code Description":"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1337X9",
+        "Code Description":"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1339",
+        "Code Description":"Other specified diabetes mellitus with other diabetic ophthalmic complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1340",
+        "Code Description":"Other specified diabetes mellitus with diabetic neuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1341",
+        "Code Description":"Other specified diabetes mellitus with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1342",
+        "Code Description":"Other specified diabetes mellitus with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1343",
+        "Code Description":"Other specified diabetes mellitus with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1344",
+        "Code Description":"Other specified diabetes mellitus with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1349",
+        "Code Description":"Other specified diabetes mellitus with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1351",
+        "Code Description":"Other specified diabetes mellitus with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1359",
+        "Code Description":"Other specified diabetes mellitus with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13610",
+        "Code Description":"Other specified diabetes mellitus with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13618",
+        "Code Description":"Other specified diabetes mellitus with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13620",
+        "Code Description":"Other specified diabetes mellitus with diabetic dermatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13621",
+        "Code Description":"Other specified diabetes mellitus with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13622",
+        "Code Description":"Other specified diabetes mellitus with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13628",
+        "Code Description":"Other specified diabetes mellitus with other skin complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13630",
+        "Code Description":"Other specified diabetes mellitus with periodontal disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13638",
+        "Code Description":"Other specified diabetes mellitus with other oral complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13641",
+        "Code Description":"Other specified diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13649",
+        "Code Description":"Other specified diabetes mellitus with hypoglycemia without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1365",
+        "Code Description":"Other specified diabetes mellitus with hyperglycemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1369",
+        "Code Description":"Other specified diabetes mellitus with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E138",
+        "Code Description":"Other specified diabetes mellitus with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E210",
+        "Code Description":"Primary hyperparathyroidism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E211",
+        "Code Description":"Secondary hyperparathyroidism, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E212",
+        "Code Description":"Other hyperparathyroidism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E213",
+        "Code Description":"Hyperparathyroidism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E220",
+        "Code Description":"Acromegaly and pituitary gigantism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E221",
+        "Code Description":"Hyperprolactinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E222",
+        "Code Description":"Syndrome of inappropriate secretion of antidiuretic hormone"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E228",
+        "Code Description":"Other hyperfunction of pituitary gland"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E229",
+        "Code Description":"Hyperfunction of pituitary gland, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E230",
+        "Code Description":"Hypopituitarism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E233",
+        "Code Description":"Hypothalamic dysfunction, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E240",
+        "Code Description":"Pituitary-dependent Cushing's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E241",
+        "Code Description":"Nelson's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E243",
+        "Code Description":"Ectopic ACTH syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E248",
+        "Code Description":"Other Cushing's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E249",
+        "Code Description":"Cushing's syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E250",
+        "Code Description":"Congenital adrenogenital disorders associated with enzyme deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2601",
+        "Code Description":"Conn's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2602",
+        "Code Description":"Glucocorticoid-remediable aldosteronism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2609",
+        "Code Description":"Other primary hyperaldosteronism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E261",
+        "Code Description":"Secondary hyperaldosteronism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2681",
+        "Code Description":"Bartter's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2689",
+        "Code Description":"Other hyperaldosteronism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E269",
+        "Code Description":"Hyperaldosteronism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E270",
+        "Code Description":"Other adrenocortical overactivity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E271",
+        "Code Description":"Primary adrenocortical insufficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E272",
+        "Code Description":"Addisonian crisis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2740",
+        "Code Description":"Unspecified adrenocortical insufficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E2749",
+        "Code Description":"Other adrenocortical insufficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E275",
+        "Code Description":"Adrenomedullary hyperfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E282",
+        "Code Description":"Polycystic ovarian syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E288",
+        "Code Description":"Other ovarian dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E311",
+        "Code Description":"Polyglandular hyperfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3120",
+        "Code Description":"Multiple endocrine neoplasia [MEN] syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3121",
+        "Code Description":"Multiple endocrine neoplasia [MEN] type I"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3122",
+        "Code Description":"Multiple endocrine neoplasia [MEN] type IIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3123",
+        "Code Description":"Multiple endocrine neoplasia [MEN] type IIB"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E318",
+        "Code Description":"Other polyglandular dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E319",
+        "Code Description":"Polyglandular dysfunction, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E320",
+        "Code Description":"Persistent hyperplasia of thymus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E340",
+        "Code Description":"Carcinoid syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3400",
+        "Code Description":"Carcinoid syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E3409",
+        "Code Description":"Other carcinoid syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E341",
+        "Code Description":"Other hypersecretion of intestinal hormones"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E342",
+        "Code Description":"Ectopic hormone secretion, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E440",
+        "Code Description":"Moderate protein-calorie malnutrition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E441",
+        "Code Description":"Mild protein-calorie malnutrition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E46",
+        "Code Description":"Unspecified protein-calorie malnutrition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E500",
+        "Code Description":"Vitamin A deficiency with conjunctival xerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E501",
+        "Code Description":"Vitamin A deficiency with Bitot's spot and conjunctival xerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E502",
+        "Code Description":"Vitamin A deficiency with corneal xerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E503",
+        "Code Description":"Vitamin A deficiency with corneal ulceration and xerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E504",
+        "Code Description":"Vitamin A deficiency with keratomalacia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E505",
+        "Code Description":"Vitamin A deficiency with night blindness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E506",
+        "Code Description":"Vitamin A deficiency with xerophthalmic scars of cornea"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E507",
+        "Code Description":"Other ocular manifestations of vitamin A deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E508",
+        "Code Description":"Other manifestations of vitamin A deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E550",
+        "Code Description":"Rickets, active"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E700 ",
+        "Code Description":"Phenylketonuria (PKU)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E701",
+        "Code Description":"OTHER HYPERPHENYLALANINEMIAS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7020",
+        "Code Description":"Disorder of tyrosine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7021",
+        "Code Description":"Tyrosinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7029",
+        "Code Description":"Other disorders of tyrosine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E70330",
+        "Code Description":"Chediak-Higashi syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E70331",
+        "Code Description":"Hermansky-Pudlak syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E70338",
+        "Code Description":"Other albinism with hematologic abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E70339",
+        "Code Description":"Albinism with hematologic abnormality, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7040",
+        "Code Description":"Disorders of histidine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7041",
+        "Code Description":"Histidinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7049",
+        "Code Description":"Other disorders of histidine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E705",
+        "Code Description":"Disorders of tryptophan metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7081",
+        "Code Description":"Aromatic L-amino acid decarboxylase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7089",
+        "Code Description":"Other disorders of aromatic amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E709",
+        "Code Description":"Disorder of aromatic amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E710",
+        "Code Description":"Maple-syrup-urine disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71110",
+        "Code Description":"Isovaleric acidemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71111",
+        "Code Description":"3-methylglutaconic aciduria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71118",
+        "Code Description":"Other branched-chain organic acidurias"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71120",
+        "Code Description":"Methylmalonic acidemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71121",
+        "Code Description":"Propionic acidemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71128",
+        "Code Description":"Other disorders of propionate metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7119",
+        "Code Description":"Other disorders of branched-chain amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E712",
+        "Code Description":"Disorder of branched-chain amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7130",
+        "Code Description":"Disorder of fatty-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71310",
+        "Code Description":"Long chain\/very long chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71311",
+        "Code Description":"Medium chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71312",
+        "Code Description":"Short chain acyl CoA dehydrogenase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71313",
+        "Code Description":"Glutaric aciduria type II"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71314",
+        "Code Description":"Muscle carnitine palmitoyltransferase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71318",
+        "Code Description":"Other disorders of fatty-acid oxidation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7132",
+        "Code Description":"Disorders of ketone metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7139",
+        "Code Description":"Other disorders of fatty-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7140",
+        "Code Description":"Disorder of carnitine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7141",
+        "Code Description":"Primary carnitine deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7142",
+        "Code Description":"Carnitine deficiency due to inborn errors of metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7143",
+        "Code Description":"Iatrogenic carnitine deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71440",
+        "Code Description":"Ruvalcaba-Myhre-Smith syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71448",
+        "Code Description":"Other secondary carnitine deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7150",
+        "Code Description":"Peroxisomal disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71510",
+        "Code Description":"Zellweger syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71511",
+        "Code Description":"Neonatal adrenoleukodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71518",
+        "Code Description":"Other disorders of peroxisome biogenesis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71520",
+        "Code Description":"Childhood cerebral X-linked adrenoleukodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71521",
+        "Code Description":"Adolescent X-linked adrenoleukodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71522",
+        "Code Description":"Adrenomyeloneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71528",
+        "Code Description":"Other X-linked adrenoleukodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71529",
+        "Code Description":"X-linked adrenoleukodystrophy, unspecified type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7153",
+        "Code Description":"Other group 2 peroxisomal disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71540",
+        "Code Description":"Rhizomelic chondrodysplasia punctata"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71541",
+        "Code Description":"Zellweger-like syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71542",
+        "Code Description":"Other group 3 peroxisomal disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E71548",
+        "Code Description":"Other peroxisomal disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7200",
+        "Code Description":"Disorders of amino-acid transport, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7201",
+        "Code Description":"Cystinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7202",
+        "Code Description":"Hartnup's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7203",
+        "Code Description":"Lowe's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7204",
+        "Code Description":"Cystinosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7209",
+        "Code Description":"Other disorders of amino-acid transport"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7210",
+        "Code Description":"Disorders of sulfur-bearing amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7211",
+        "Code Description":"Homocystinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7212",
+        "Code Description":"Methylenetetrahydrofolate reductase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7219",
+        "Code Description":"Other disorders of sulfur-bearing amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7220",
+        "Code Description":"Disorder of urea cycle metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7221",
+        "Code Description":"Argininemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7222",
+        "Code Description":"Arginosuccinic aciduria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7223",
+        "Code Description":"Citrullinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7229",
+        "Code Description":"Other disorders of urea cycle metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E723",
+        "Code Description":"Disorders of lysine and hydroxylysine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E724",
+        "Code Description":"Disorders of ornithine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7250",
+        "Code Description":"Disorder of glycine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7251",
+        "Code Description":"Non-ketotic hyperglycinemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7252",
+        "Code Description":"Trimethylaminuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7253",
+        "Code Description":"Primary hyperoxaluria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7259",
+        "Code Description":"Other disorders of glycine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7281",
+        "Code Description":"Disorders of gamma aminobutyric acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7289",
+        "Code Description":"Other specified disorders of amino-acid metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E729",
+        "Code Description":"Disorder of amino-acid metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7400",
+        "Code Description":"Glycogen storage disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7401",
+        "Code Description":"von Gierke disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7402",
+        "Code Description":"Pompe disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7403",
+        "Code Description":"Cori disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7404",
+        "Code Description":"McArdle disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7405",
+        "Code Description":"Lysosome-associated membrane protein 2 [LAMP2] deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7409",
+        "Code Description":"Other glycogen storage disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7410",
+        "Code Description":"Disorder of fructose metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7411",
+        "Code Description":"Essential fructosuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7412",
+        "Code Description":"Hereditary fructose intolerance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7419",
+        "Code Description":"Other disorders of fructose metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7420",
+        "Code Description":"Disorders of galactose metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7421",
+        "Code Description":"Galactosemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7429",
+        "Code Description":"Other disorders of galactose metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7431",
+        "Code Description":"Sucrase-isomaltase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7439",
+        "Code Description":"Other disorders of intestinal carbohydrate absorption"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E744",
+        "Code Description":"Disorders of pyruvate metabolism and gluconeogenesis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74810",
+        "Code Description":"Glucose transporter protein type 1 deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74818",
+        "Code Description":"Other disorders of glucose transport"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74819",
+        "Code Description":"Disorders of glucose transport, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74820",
+        "Code Description":"SLC13A5 Citrate Transporter Disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E74829",
+        "Code Description":"Other disorders of citrate metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7489",
+        "Code Description":"Other specified disorders of carbohydrate metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E749",
+        "Code Description":"Disorder of carbohydrate metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E75",
+        "Code Description":"Disorders of sphingolipid metabolism and other lipid storage disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E76",
+        "Code Description":"Disorders of glycosaminoglycan metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E768",
+        "Code Description":"Other disorders of glucosaminoglycan metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E769",
+        "Code Description":"Glucosaminoglycan metabolism disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E77",
+        "Code Description":"Disorders of glycoprotein metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E786",
+        "Code Description":"Lipoprotein deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7871 ",
+        "Code Description":"Barth syndrome "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7872",
+        "Code Description":"Smith-Lemli-Opitz Syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7881",
+        "Code Description":"Lipoid dermatoarthritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7889",
+        "Code Description":"Other lipoprotein metabolism disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E789",
+        "Code Description":"Disorder of lipoprotein metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E791",
+        "Code Description":"Lesch-Nyhan syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E792",
+        "Code Description":"Myoadenylate deaminase deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E798",
+        "Code Description":"Other disorders of purine and pyrimidine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7981",
+        "Code Description":"Aicardi-Goutieres syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7982",
+        "Code Description":"Hereditary xanthinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E7989",
+        "Code Description":"Other specified disorders of purine and pyrimidine metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E799",
+        "Code Description":"Disorder of purine and pyrimidine metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E800",
+        "Code Description":"Hereditary erythropoietic porphyria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E801",
+        "Code Description":"Porphyria cutanea tarda"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8020",
+        "Code Description":"Unspecified porphyria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8021",
+        "Code Description":"Acute intermittent (hepatic) porphyria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8029",
+        "Code Description":"Other porphyria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E805",
+        "Code Description":"Crigler-Najjar syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8300",
+        "Code Description":"Disorder of copper metabolism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8301",
+        "Code Description":"Wilson\u2019s Disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8309",
+        "Code Description":"Other disorders of copper metabolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E83110",
+        "Code Description":"Hereditary hemochromatosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E83111",
+        "Code Description":"Hemochromatosis due to repeated red blood cell transfusions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E83118",
+        "Code Description":"Other hemochromatosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E83119",
+        "Code Description":"Hemochromatosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8331",
+        "Code Description":"Familial hypophosphatemia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8332",
+        "Code Description":"Hereditary vitamin D-dependent rickets (type 1) (type 2)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8381",
+        "Code Description":"Hungry bone syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E84",
+        "Code Description":"CYSTIC FIBROSIS"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8411",
+        "Code Description":"Meconium ileus in cystic fibrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8419",
+        "Code Description":"CYSTIC FIBROSIS W\/OTH INTESTINAL MANIFESTATIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E848",
+        "Code Description":"CYSTIC FIBROSIS WITH OTHER MANIFESTATIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E849",
+        "Code Description":"CYSTIC FIBROSIS UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E850",
+        "Code Description":"Non-neuropathic heredofamilial amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E851",
+        "Code Description":"Neuropathic heredofamilial amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E852",
+        "Code Description":"Heredofamilial amyloidosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E853",
+        "Code Description":"Secondary systemic amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E854",
+        "Code Description":"Organ-limited amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8581",
+        "Code Description":"Light chain (AL) amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8582",
+        "Code Description":"Wild-type transthyretin-related (ATTR) amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8589",
+        "Code Description":"Other amyloidosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E859",
+        "Code Description":"Amyloidosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8801",
+        "Code Description":"Alpha-1-antitrypsin deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8802",
+        "Code Description":"Plasminogen deficiency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8809",
+        "Code Description":"Other disorders of plasma-protein metabolism, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E881",
+        "Code Description":"Lipodystrophy, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E883",
+        "Code Description":"Tumor lysis syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8840",
+        "Code Description":"MITOCHONDRIAL METABOLISM DISORDER UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8841",
+        "Code Description":"MELAS syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8842",
+        "Code Description":"MERRF syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8843",
+        "Code Description":"Disorders of mitochondrial tRNA synthetases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8849",
+        "Code Description":"Other mitochondrial metabolism disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E88811",
+        "Code Description":"Insulin resistance syndrome, Type A"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E8882",
+        "Code Description":"Obesity due to disruption of MC4R pathway"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E88A",
+        "Code Description":"Wasting disease (syndrome) due to underlying condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R627",
+        "Code Description":"adult failure to thrive"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X1",
+        "Code Description":"Toxic effect of lead and its compounds, accidental (unintentional)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X1A",
+        "Code Description":"Toxic effect of lead and its compounds, accidental (unintentional), initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X1D",
+        "Code Description":"Toxic effect of lead and its compounds, accidental (unintentional), subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X1S",
+        "Code Description":"Toxic effect of lead and its compounds, accidental (unintentional), sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X2",
+        "Code Description":"Toxic effect of lead and its compounds, intentional self-harm"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X2A",
+        "Code Description":"Toxic effect of lead and its compounds, intentional self-harm, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X2D",
+        "Code Description":"Toxic effect of lead and its compounds, intentional self-harm, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X2S",
+        "Code Description":"Toxic effect of lead and its compounds, intentional self-harm, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X3",
+        "Code Description":" Toxic effect of lead and its compounds, assault"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X3A",
+        "Code Description":"Toxic effect of lead and its compounds, assault, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X3D",
+        "Code Description":"Toxic effect of lead and its compounds, assault, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X3S",
+        "Code Description":"Toxic effect of lead and its compounds, assault, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X4",
+        "Code Description":"Toxic effect of lead and its compounds, undetermined"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X4A",
+        "Code Description":"Toxic effect of lead and its compounds, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X4D",
+        "Code Description":"Toxic effect of lead and its compounds, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T560X4S",
+        "Code Description":"Toxic effect of lead and its compounds, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0801",
+        "Code Description":"Diabetes mellitus due to underlying condition with hyperosmolarity with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0810",
+        "Code Description":"Diabetes mellitus due to underlying condition with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0811",
+        "Code Description":"Diabetes mellitus due to underlying condition with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0821",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0822",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0829",
+        "Code Description":"Diabetes mellitus due to underlying condition with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08311",
+        "Code Description":"Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08319",
+        "Code Description":"Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08321",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083211",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083212",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083213",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083219",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08329",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083291",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083292",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083293",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083299",
+        "Code Description":"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08331",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083311",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083312",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083313",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083319",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08339",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083391",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083392",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083393",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083399",
+        "Code Description":"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08341",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083411",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083412",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083413",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083419",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08349",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083491",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083492",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083493",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083499",
+        "Code Description":"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08351",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083511",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083512",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083513",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083519",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083521",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083522",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083523",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083529",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083531",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083532",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083533",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083539",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083541",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083542",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083543",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083549",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083551",
+        "Code Description":"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083552",
+        "Code Description":"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083553",
+        "Code Description":"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083559",
+        "Code Description":"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08359",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083591",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083592",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083593",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E083599",
+        "Code Description":"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0837X1",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0837X2",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0837X3",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0837X9",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0839",
+        "Code Description":"Diabetes mellitus due to underlying condition with other diabetic ophthalmic complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0840",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic neuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0841",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0842",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0843",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0844",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0849",
+        "Code Description":"Diabetes mellitus due to underlying condition with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0851",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0852",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0859",
+        "Code Description":"Diabetes mellitus due to underlying condition with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08610",
+        "Code Description":"Diabetes mellitus due to underlying condition with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08618",
+        "Code Description":"Diabetes mellitus due to underlying condition with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08621",
+        "Code Description":"Diabetes mellitus due to underlying condition with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08622",
+        "Code Description":"Diabetes mellitus due to underlying condition with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E08641",
+        "Code Description":"Diabetes mellitus due to underlying condition with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0869",
+        "Code Description":"Diabetes mellitus due to underlying condition with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E088",
+        "Code Description":"Diabetes mellitus due to underlying condition with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0900",
+        "Code Description":"Drug or chemical induced diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0901",
+        "Code Description":"Drug or chemical induced diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0910",
+        "Code Description":"Drug or chemical induced diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0911",
+        "Code Description":"Drug or chemical induced diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0921",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0922",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0929",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09311",
+        "Code Description":"Drug or chemical induced diabetes mellitus with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09319",
+        "Code Description":"Drug or chemical induced diabetes mellitus with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09321",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093211",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093212",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093213",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093219",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09329",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093291",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093292",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093293",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093299",
+        "Code Description":"Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09331",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093311",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093312",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093313",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093319",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09339",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093391",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093392",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093393",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093399",
+        "Code Description":"Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09341",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093411",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093412",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093413",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093419",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09349",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093491",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093492",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093493",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093499",
+        "Code Description":"Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09351",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093511",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093512",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093513",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093519",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093521",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093522",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093523",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093529",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093531",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093532",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093533",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093539",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093541",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093542",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093543",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093549",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093551",
+        "Code Description":"Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093552",
+        "Code Description":"Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093553",
+        "Code Description":"Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093559",
+        "Code Description":"Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09359",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093591",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093592",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093593",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E093599",
+        "Code Description":"Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0937X1",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0937X2",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0937X3",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0937X9",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0939",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other diabetic ophthalmic complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0940",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with diabetic neuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0941",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0942",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0943",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0944",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0949",
+        "Code Description":"Drug or chemical induced diabetes mellitus with neurological complications with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0951",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0952",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0959",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09610",
+        "Code Description":"Drug or chemical induced diabetes mellitus with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09618",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09621",
+        "Code Description":"Drug or chemical induced diabetes mellitus with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09622",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E09641",
+        "Code Description":"Drug or chemical induced diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E0969",
+        "Code Description":"Drug or chemical induced diabetes mellitus with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E098",
+        "Code Description":"Drug or chemical induced diabetes mellitus with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1010",
+        "Code Description":"Type 1 diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1011",
+        "Code Description":"Type 1 diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10321",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10329",
+        "Code Description":"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10331",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10339",
+        "Code Description":"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10341",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10349",
+        "Code Description":"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10351",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E10359",
+        "Code Description":"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1101",
+        "Code Description":"Type 2 diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1110",
+        "Code Description":"Type 2 diabetes mellitus with ketoacidosis without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1111",
+        "Code Description":"Type 2 diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1121",
+        "Code Description":"Type 2 diabetes mellitus with diabetic nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1122",
+        "Code Description":"Type 2 diabetes mellitus with diabetic chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1129",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic kidney complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11311",
+        "Code Description":"Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11319",
+        "Code Description":"Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11321",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113211",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113212",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113213",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113219",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11329",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113291",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113299",
+        "Code Description":"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11331",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113311",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113312",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113313",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113319",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11339",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113391",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113392",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113393",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113399",
+        "Code Description":"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11341",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113411",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113412",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113413",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113419",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11349",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113491",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113492",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113493",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113499",
+        "Code Description":"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11351",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113511",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113512",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113513",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113519",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113521",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113522",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113523",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113529",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113531",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113532",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113533",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113539",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113541",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113542",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113543",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113549",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113551",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113552",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113553",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113559",
+        "Code Description":"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11359",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113591",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113592",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113593",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E113599",
+        "Code Description":"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1137X1",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1137X2",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1137X3",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1137X9",
+        "Code Description":"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1141",
+        "Code Description":"Type 2 diabetes mellitus with diabetic mononeuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1142",
+        "Code Description":"Type 2 diabetes mellitus with diabetic polyneuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1143",
+        "Code Description":"Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1144",
+        "Code Description":"Type 2 diabetes mellitus with diabetic amyotrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1149",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic neurological complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1151",
+        "Code Description":"Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1152",
+        "Code Description":"Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1159",
+        "Code Description":"Type 2 diabetes mellitus with other circulatory complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11610",
+        "Code Description":"Type 2 diabetes mellitus with diabetic neuropathic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11618",
+        "Code Description":"Type 2 diabetes mellitus with other diabetic arthropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11621",
+        "Code Description":"Type 2 diabetes mellitus with foot ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11622",
+        "Code Description":"Type 2 diabetes mellitus with other skin ulcer"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E11641",
+        "Code Description":"Type 2 diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E1169",
+        "Code Description":"Type 2 diabetes mellitus with other specified complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13321",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13329",
+        "Code Description":"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13331",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13339",
+        "Code Description":"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13341",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13349",
+        "Code Description":"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13351",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E13359",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"E133599",
+        "Code Description":"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye"
+    }
+]

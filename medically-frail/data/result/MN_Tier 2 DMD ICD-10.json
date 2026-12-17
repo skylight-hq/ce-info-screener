@@ -1,0 +1,932 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T14.91",
+        "Code Description":"suicide attempt"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F04",
+        "Code Description":"AMNESTIC DISORDER DUE KNOWN PHYSIOLOGICAL COND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0632",
+        "Code Description":"MOOD DISORD D\/T PHYSIOL COND W MAJOR DEPRESSIVE-LIKE EPSD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0633",
+        "Code Description":"MOOD DISORDER DUE TO KNOWN PHYSIOL COND W MANIC FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0634",
+        "Code Description":"MOOD DISORDER DUE TO KNOWN PHYSIOL COND W MIXED FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F200",
+        "Code Description":"PARANOID SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F201",
+        "Code Description":"DISORGANIZED SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F202",
+        "Code Description":"CATATONIC SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F203",
+        "Code Description":"UNDIFFERENTIATED SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F205",
+        "Code Description":"RESIDUAL SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F2081",
+        "Code Description":"SCHIZOPHRENIFORM DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F2089",
+        "Code Description":"OTHER SCHIZOPHRENIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F209",
+        "Code Description":"SCHIZOPHRENIA UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F21",
+        "Code Description":"SCHIZOTYPAL DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F22",
+        "Code Description":"DELUSIONAL DISORDERS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F23",
+        "Code Description":"BRIEF PSYCHOTIC DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F250",
+        "Code Description":"Schizoaffective disorder bipolar type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F251",
+        "Code Description":"Schizoaffective disorder depressive type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F258",
+        "Code Description":"Other schizoaffective disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F259",
+        "Code Description":"Schizoaffective disorder unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F28",
+        "Code Description":"OTH PSYCHOT D\/O NOT DUE SUBSTANCE\/PHYSIOLOG COND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F29",
+        "Code Description":"UNS PSYCHOSIS NOT DUE SUBSTANCE\/PHYSIOLOG COND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3010",
+        "Code Description":"Manic episode without psychotic symptoms, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3011",
+        "Code Description":"Manic episode without psychotic symptoms, mild"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3012",
+        "Code Description":"MANIC EPISODE WITHOUT PSYCHOTIC SYMPTOMS, MODERATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3013",
+        "Code Description":"MANIC EPISODE, SEVERE, WITHOUT PSYCHOTIC SYMPTOMS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F302",
+        "Code Description":"Manic episode, severe with psychotic symptoms"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F303",
+        "Code Description":"Manic episode in partial remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F310",
+        "Code Description":"Bipolar disorder, current episode hypomanic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3110",
+        "Code Description":"Bipolar disorder, current episode manic without psychotic features, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3111",
+        "Code Description":"Bipolar disorder, current episode manic without psychotic features, mild"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3112",
+        "Code Description":"BIPOLAR DISORD, CRNT EPISODE MANIC W\/O PSYCH FEATURES, MOD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3130",
+        "Code Description":"Bipolar disorder, current episode depressed, mild or moderate severity, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3131",
+        "Code Description":"Bipolar disorder, current episode depressed, mild"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3132",
+        "Code Description":"BIPOLAR DISORDER, CURRENT EPISODE DEPRESSED, MODERATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3160",
+        "Code Description":"Bipolar disorder, current episode mixed, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3161",
+        "Code Description":"Bipolar disorder, current episode mixed, mild"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3162",
+        "Code Description":"BIPOLAR DISORDER, CURRENT EPISODE MIXED, MODERATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3173",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode manic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3174",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode manic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3175",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode depressed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3176",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode depressed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3177",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode mixed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3178",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode mixed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3181",
+        "Code Description":"Bipolar II disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3189",
+        "Code Description":"Other bipolar disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F319",
+        "Code Description":"Bipolar disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F321",
+        "Code Description":"MAJOR DEPRESSIVE DISORDER, SINGLE EPISODE, MODERATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F324",
+        "Code Description":"Major depressive disorder, single episode, in partial remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3281",
+        "Code Description":"Premenstrual dysphoric disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F329",
+        "Code Description":"Major depressive disorder, single episode, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F331",
+        "Code Description":"MAJOR DEPRESSIVE DISORDER, RECURRENT, MODERATE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3341",
+        "Code Description":"Major depressive disorder, recurrent, in partial remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F339",
+        "Code Description":"Major depressive disorder, recurrent, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3481",
+        "Code Description":"Disruptive mood dysregulation disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F400",
+        "Code Description":"Agoraphobia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4000",
+        "Code Description":"Agoraphobia, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4001",
+        "Code Description":"AGORAPHOBIA WITH PANIC DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4002",
+        "Code Description":"Agoraphobia without panic disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F410",
+        "Code Description":"Panic disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F422",
+        "Code Description":"Mixed obsessional thoughts and acts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F428",
+        "Code Description":"Other obsessive-compulsive disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F429",
+        "Code Description":"Obsessive-compulsive disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F430",
+        "Code Description":"Acute stress reaction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4310",
+        "Code Description":"Post-traumatic stress disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4311",
+        "Code Description":"POST-TRAUMATIC STRESS DISORDER, ACUTE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F438",
+        "Code Description":"Other reactions to severe stress"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F439",
+        "Code Description":"Reaction to severe stress, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F440",
+        "Code Description":"DISSOCIATIVE AMNESIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F441",
+        "Code Description":"DISSOCIATIVE FUGUE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F444",
+        "Code Description":"CONVERSION DISORDER WITH MOTOR SYMPTOM OR DEFICIT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F445",
+        "Code Description":"CONVERSION DISORDER WITH SEIZURES OR CONVULSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F446",
+        "Code Description":"CONVERSION DISORDER WITH SENSORY SYMPTOM OR DEFICIT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F447",
+        "Code Description":"CONVERSION DISORDER WITH MIXED SYMPTOM PRESENTATION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4481",
+        "Code Description":"DISSOCIATIVE IDENTITY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4489",
+        "Code Description":"Other dissociative and conversion disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F449",
+        "Code Description":"Dissociative and conversion disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F451",
+        "Code Description":"somatic symptom disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4522",
+        "Code Description":"BODY DYSMORPHIC DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F459",
+        "Code Description":"Somatoform disorder, unspecified  "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F481",
+        "Code Description":"DEPERSONALIZATION-DEREALIZATION SYNDROME"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5001",
+        "Code Description":"Anorexia nervosa, restricting type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50011",
+        "Code Description":"Anorexia nervosa, restricting type, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5002",
+        "Code Description":"Anorexia nervosa, binge eating\/purging type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50021",
+        "Code Description":"Anorexia nervosa, binge eating\/purging type, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50029",
+        "Code Description":"Anorexia nervosa, binge eating\/purging type, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F502",
+        "Code Description":"Bulimia nervosa"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5022",
+        "Code Description":"Bulimia nervosa, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5081",
+        "Code Description":"Binge eating disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50811",
+        "Code Description":"Binge eating disorder, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50812",
+        "Code Description":"Binge eating disorder, severe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50813",
+        "Code Description":"Binge eating disorder, extreme"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5082",
+        "Code Description":"Avoidant\/restrictive food intake disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F530",
+        "Code Description":"Postpartum depression"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F600",
+        "Code Description":"PARANOID PERSONALITY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F601",
+        "Code Description":"SCHIZOID PERSONALITY DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F603",
+        "Code Description":"Borderline personality disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T39012",
+        "Code Description":"intentional self- harm by poisoning by aspirin"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T39092",
+        "Code Description":"intentional self- harm by poisoning by salicylates"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T391x2",
+        "Code Description":"intentional self- harm by poisoning by 4-aminophenol derivatives"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T39312",
+        "Code Description":"intentional self- harm by poisoning by propionic acid derivatives"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T39392",
+        "Code Description":"intentional self- harm by poisoning by NSAIDS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T398x2",
+        "Code Description":"intentional self- harm by poisoning by nonopioid analgesics and antipyretics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T400X1A",
+        "Code Description":"Accidental poisoning by opium, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40411A",
+        "Code Description":"Fentanyl\/fentanyl analog poisoning (unintentional, initial encounter)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T404X1A",
+        "Code Description":"Poisoning by synthetic narcotics (e.g., fentanyl), accidental [cdc.gov], [hhs.nd.gov], [icdcodes.ai]"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T400X4A",
+        "Code Description":"Poisoning by opium, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T400X4D",
+        "Code Description":"Poisoning by opium, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T400X4S",
+        "Code Description":"Poisoning by opium, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T401X4A",
+        "Code Description":"Poisoning by heroin, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T401X4D",
+        "Code Description":"Poisoning by heroin, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T401X4S",
+        "Code Description":"Poisoning by heroin, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T402X4A",
+        "Code Description":"Poisoning by other opioids, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T402X4D",
+        "Code Description":"Poisoning by other opioids, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T402X4S",
+        "Code Description":"Poisoning by other opioids, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T403X4A",
+        "Code Description":"Poisoning by methadone, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T403X4D",
+        "Code Description":"Poisoning by methadone, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T403X4S",
+        "Code Description":"Poisoning by methadone, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40414A",
+        "Code Description":"Poisoning by fentanyl or fentanyl analogs, undetermined, initial\nencounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40414D",
+        "Code Description":"Poisoning by fentanyl or fentanyl analogs, undetermined,\nsubsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40414S",
+        "Code Description":"Poisoning by fentanyl or fentanyl analogs, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40424A",
+        "Code Description":"Poisoning by tramadol, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40424D",
+        "Code Description":"Poisoning by tramadol, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40424S",
+        "Code Description":"Poisoning by tramadol, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40494A",
+        "Code Description":"Poisoning by other synthetic narcotics, undetermined, initial\nencounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40494D",
+        "Code Description":"Poisoning by other synthetic narcotics, undetermined, subsequent\nencounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40494S",
+        "Code Description":"Poisoning by other synthetic narcotics, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T405X4A",
+        "Code Description":"Poisoning by cocaine, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40604A",
+        "Code Description":"Poisoning by unspecified narcotics, undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40694D",
+        "Code Description":"Poisoning by other narcotics, undetermined, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T40694S",
+        "Code Description":"Poisoning by other narcotics, undetermined, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T408X4A",
+        "Code Description":"Poisoning by lysergide [lsd], undetermined, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.012",
+        "Code Description":"intentional self- harm by poisoning by tricyclic antidepressants"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.022",
+        "Code Description":"intentional self- harm by poisoning by tetracyclic antidepressants"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.1x2",
+        "Code Description":"intentional self- harm by poisoning by MAO inhibitor"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.3x2",
+        "Code Description":"intentional self- harm by poisoning by antipsychotics and neuroleptics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.4x2",
+        "Code Description":"intentional self- harm by poisoning by butyrophenone  neuroleptics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.502",
+        "Code Description":"intentional self- harm by poisoning by other antipsychotics and  neuroleptics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T43.8x2",
+        "Code Description":"intentional self- harm by poisoning by other psychotropics"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65212A",
+        "Code Description":"Toxic effect of chewing tobacco, intentional self-harm, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65212S",
+        "Code Description":"Toxic effect of chewing tobacco, intentional self-harm, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65222A",
+        "Code Description":"Toxic effect of tobacco cigarettes, intentional self-harm, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65222S",
+        "Code Description":"Toxic effect of tobacco cigarettes, intentional self-harm, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T6522A",
+        "Code Description":"Toxic effect of tobacco cigarettes, intentional self-harm, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65292A",
+        "Code Description":"Toxic effect of other tobacco and nicotine, intentional self-harm, initial"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T65292S",
+        "Code Description":"Toxic effect of other tobacco and nicotine, intentional self-harm, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T71.122",
+        "Code Description":"intentional self- harm by asphyxiation due to plastic bag"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"T71.162",
+        "Code Description":"intentional self- harm by asphyxiation due to hanging"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0631",
+        "Code Description":"Mood disorder due to known physiological condition with depressive features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F070",
+        "Code Description":"Personality change due to known physiological condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0781",
+        "Code Description":"Postconcussional syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0789",
+        "Code Description":"Other personality and behavioral disorders due to known physiological condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F304",
+        "Code Description":"Manic episode in full remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F308",
+        "Code Description":"Other manic episodes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F309",
+        "Code Description":"Manic episode, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3170",
+        "Code Description":"Bipolar disorder, currently in remission, most recent episode unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.71",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode hypomanic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.72",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode hypomanic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.73",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode manic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.74",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode manic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.75",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode depressed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.76",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode depressed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.77",
+        "Code Description":"Bipolar disorder, in partial remission, most recent episode mixed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.78",
+        "Code Description":"Bipolar disorder, in full remission, most recent episode mixed"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.81",
+        "Code Description":"Bipolar II disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.89",
+        "Code Description":"Other bipolar disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F31.9",
+        "Code Description":"Bipolar disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F32.1",
+        "Code Description":"Major depressive disorder, single episode, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F32.2",
+        "Code Description":"Major depressive disorder, single episode, severe without psychotic features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F32.3",
+        "Code Description":"Major depressive disorder, single episode, severe with psychotic features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.0",
+        "Code Description":"Major depressive disorder, recurrent, mild"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.1",
+        "Code Description":"Major depressive disorder, recurrent, moderate"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.2",
+        "Code Description":"Major depressive disorder, recurrent severe without psychotic features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.3",
+        "Code Description":"Major depressive disorder, recurrent, severe with psychotic symptoms"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.41",
+        "Code Description":"Major depressive disorder, recurrent, in partial remission"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F33.8",
+        "Code Description":"Other recurrent depressive disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F34.0",
+        "Code Description":"Cyclothymic disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3489",
+        "Code Description":"Other specified persistent mood disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F349",
+        "Code Description":"Persistent mood [affective] disorder, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F39",
+        "Code Description":"Unspecified mood [affective] disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F41.1",
+        "Code Description":"Generalized anxiety disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F42",
+        "Code Description":"Obsessive-compulsive disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F48.2",
+        "Code Description":"Pseudobulbar affect"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F60.2",
+        "Code Description":"Antisocial personality disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F60.3",
+        "Code Description":"Borderline personality disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F60.5",
+        "Code Description":"Obsessive-compulsive personality disorder"
+    }
+]

@@ -1,0 +1,137 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F061",
+        "Code Description":"Catatonic disorder due to known physiological condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50012",
+        "Code Description":"Anorexia nervosa, restricting type, severe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50013",
+        "Code Description":"Anorexia nervosa, restricting type, extreme"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50022",
+        "Code Description":"Anorexia nervosa, binge eating\/purging type, severe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F50023",
+        "Code Description":"Anorexia nervosa, binge eating\/purging type, extreme"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F05",
+        "Code Description":"Delirium due to known physiological condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F060",
+        "Code Description":"PSYCHOTIC DISORDER W HALLUCIN DUE TO KNOWN PHYSIOL CONDITION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F062",
+        "Code Description":"PSYCHOTIC DISORDER W DELUSIONS DUE TO KNOWN PHYSIOL COND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F24",
+        "Code Description":"SHARED PSYCHOTIC DISORDER"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F312",
+        "Code Description":"Bipolar disord, crnt episode manic severe w psych features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3013",
+        "Code Description":"MANIC EPISODE, SEVERE, WITHOUT PSYCHOTIC SYMPTOMS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3113",
+        "Code Description":"BIPOLAR DISORD, CRNT EPSD MANIC W\/O PSYCH FEATURES, SEVERE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F314",
+        "Code Description":"BIPOLAR DISORD, CRNT EPSD DEPRESS, SEV, W\/O PSYCH FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F315",
+        "Code Description":"Bipolar disord, crnt epsd depress, severe, w psych features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3163",
+        "Code Description":"BIPOLAR DISORD, CRNT EPSD MIXED, SEVERE, W\/O PSYCH FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F3164",
+        "Code Description":"Bipolar disord, crnt episode mixed, severe, w psych features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F322",
+        "Code Description":"MAJOR DEPRESSV DISORD, SINGLE EPSD, SEV W\/O PSYCH FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F323",
+        "Code Description":"Major depressv disord, single epsd, severe w psych features"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F332",
+        "Code Description":"MAJOR DEPRESSV DISORDER, RECURRENT SEVERE W\/O PSYCH FEATURES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F333",
+        "Code Description":"MAJOR DEPRESSV DISORDER, RECURRENT, SEVERE W PSYCH SYMPTOMS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F4312",
+        "Code Description":"POST-TRAUMATIC STRESS DISORDER, CHRONIC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5023",
+        "Code Description":"Bulimia nervosa, severe"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F5024",
+        "Code Description":"Bulimia nervosa, extreme"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F531",
+        "Code Description":"Puerperal psychosis"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"H0039",
+        "Code Description":"Assertive Community Treatment (ACT), face-to-face, per 15 min (ACT is reserved for the most severe, high-utilizer populations)."
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"H0040",
+        "Code Description":"Assertive Community Treatment (ACT) program, per diem."
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"H2026",
+        "Code Description":"Psychiatric Rehabilitation Services - Assertive Community Treatment (ACT), per diem"
+    }
+]

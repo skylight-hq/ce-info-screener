@@ -1,0 +1,3767 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G04",
+        "Code Description":"Encephalitis, myelitis and encephalomyelitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G11",
+        "Code Description":"Hereditary ataxia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G122",
+        "Code Description":"Motor neuron disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G128",
+        "Code Description":"Other spinal muscular atrophies and related syndromes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G129",
+        "Code Description":"Spinal muscular atrophy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G13",
+        "Code Description":"Systemic atrophies primarily affecting central nervous system in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G14",
+        "Code Description":"Postpolio syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20",
+        "Code Description":"Parkinson's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G21",
+        "Code Description":"Secondary parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G23",
+        "Code Description":"Other degenerative diseases of basal ganglia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35A",
+        "Code Description":"Relapsing-remitting multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35C0",
+        "Code Description":"Secondary progressive multiple sclerosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35C2",
+        "Code Description":"Non-active secondary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35D",
+        "Code Description":"Multiple sclerosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G36",
+        "Code Description":"Other acute disseminated demyelination"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G37",
+        "Code Description":"Other demyelinating diseases of central nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40009",
+        "Code Description":"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40101",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40109",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40209",
+        "Code Description":"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40301",
+        "Code Description":"Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40309",
+        "Code Description":"Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40409",
+        "Code Description":"Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G4042 ",
+        "Code Description":"Cyclin-Dependent Kinase-Like 5 Deficiency Disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40802",
+        "Code Description":"Other epilepsy, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40812",
+        "Code Description":"Lennox-Gastaut syndrome, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40822",
+        "Code Description":"Epileptic spasms, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40842",
+        "Code Description":"KCNQ2-related epilepsy, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40909",
+        "Code Description":"Epilepsy, unspecified, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40A09",
+        "Code Description":"Absence epileptic syndrome, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43701",
+        "Code Description":"Chronic migraine without aura, not intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43711",
+        "Code Description":"Chronic migraine without aura, intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43719",
+        "Code Description":"Chronic migraine without aura, intractable, without status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43E01",
+        "Code Description":"Chronic migraine with aura, not intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43E11",
+        "Code Description":"Chronic migraine with aura, intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43E19",
+        "Code Description":"Chronic migraine with aura, intractable, without status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G44021",
+        "Code Description":"Chronic cluster headache, intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G44029",
+        "Code Description":"Chronic cluster headache, not intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G44041",
+        "Code Description":"Chronic paroxysmal hemicrania, intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G44049",
+        "Code Description":"Chronic paroxysmal hemicrania, not intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G44321",
+        "Code Description":"Chronic post-traumatic headache, intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G450",
+        "Code Description":"VERTEBRO-BASILAR ARTERY SYNDROME"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G451",
+        "Code Description":"CAROTID ARTERY SYNDROME HEMISPHERIC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G452",
+        "Code Description":"MULTIPLE & BILATERAL PRECEREBRAL ARTERY SYND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G454",
+        "Code Description":"TRANSIENT GLOBAL AMNESIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G458",
+        "Code Description":"OTH TRANSIENT CERBRL ISCHEMIC ATTACKS & REL SYND"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G459",
+        "Code Description":"TRANSIENT CEREBRAL ISCHEMIC ATTACK UNSPECIFIED"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G460",
+        "Code Description":"MIDDLE CEREBRAL ARTERY SYNDROME"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G461",
+        "Code Description":"ANTERIOR CEREBRAL ARTERY SYNDROME"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G462",
+        "Code Description":"POSTERIOR CEREBRAL ARTERY SYNDROME"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G466",
+        "Code Description":"Pure sensory lacunar syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G467",
+        "Code Description":"Other lacunar syndromes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G468",
+        "Code Description":"Other vascular syndromes of brain in cerebrovascular diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G47411",
+        "Code Description":"Narcolepsy with cataplexy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G47421",
+        "Code Description":"Narcolepsy in conditions classified elsewhere with cataplexy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G6181",
+        "Code Description":"Chronic inflammatory demyelinating polyneuritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G62",
+        "Code Description":"other polyneuropathies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7000",
+        "Code Description":"Myasthenia gravis without (acute) exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7001",
+        "Code Description":"Myasthenia gravis with (acute) exacerbation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G893",
+        "Code Description":"Neoplasm related pain (acute) (chronic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G894",
+        "Code Description":"Chronic pain syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G910",
+        "Code Description":"Communicating hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G911",
+        "Code Description":"Obstructive hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G912",
+        "Code Description":"(Idiopathic) normal pressure hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G913",
+        "Code Description":"Post-traumatic hydrocephalus, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G914",
+        "Code Description":"Hydrocephalus in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9332",
+        "Code Description":"Myalgic encephalomyelitis\/chronic fatigue syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9345",
+        "Code Description":"Developmental and epileptic encephalopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G936",
+        "Code Description":"Cerebral edema"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G950",
+        "Code Description":"Syringomyelia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G992",
+        "Code Description":"Myelopathy in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6203",
+        "Code Description":"Nontraumatic chronic subdural hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6901",
+        "Code Description":"Cognitive deficits following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6902",
+        "Code Description":"Speech and language deficits following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6911",
+        "Code Description":"Cognitive deficits following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6912",
+        "Code Description":"Speech and language deficits following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6921",
+        "Code Description":"Cognitive deficits following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6922",
+        "Code Description":"Speech and language deficits following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6931",
+        "Code Description":"Cognitive deficits following cerebral infarction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6932",
+        "Code Description":"Speech and langauge deficits following cerebral infarction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69353",
+        "Code Description":"Hemiplegia flw cerebral infarct aff rt non-dom"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69354",
+        "Code Description":"Hemiplegia flw cerebral infarct aff lt non-dom"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I69359",
+        "Code Description":"Hemiplegia flw cerebral infarct affct uns side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6981",
+        "Code Description":"Cognitive deficits following other cerebrovascular disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X1A",
+        "Code Description":"Concussion with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X1S",
+        "Code Description":"Concussion with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X9A",
+        "Code Description":"Concussion with loss of consciousness of unspecified duration, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0XAA",
+        "Code Description":"Concussion with loss of consciousness status unknown, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0XSS",
+        "Code Description":"Concussion with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X0A",
+        "Code Description":"Traumatic cerebral edema without loss of consciousness, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X1A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 30 minutes or less, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X1D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 30 minutes or less, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X2A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 31 minutes to 59 minutes, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X2D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 31 minutes to 59 minutes, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X3A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 1 hour to 5 hours 59 minutes, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X3D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 1 hour to 5 hours 59 minutes, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X4A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 6 hours to 24 hours, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X4D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 6 hours to 24 hours, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X5A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours with return to pre-existing conscious level, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X5D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours with return to pre-existing conscious level, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X6A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X6D",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X9A",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of unspecified duration, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1XAA",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness status unknown, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1XAD",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness status unknown, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X0A",
+        "Code Description":"Diffuse traumatic brain injury without loss of consciousness, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X0D",
+        "Code Description":"Diffuse traumatic brain injury without loss of consciousness, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X1A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 30 minutes or less, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X1D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 30 minutes or less, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X2A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 31 minutes to 59 minutes, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X2D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 31 minutes to 59 minutes, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X3A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 1 hour to 5 hours 59 minutes, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X3D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 1 hour to 5 hours 59 minutes, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X4A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 6 hours to 24 hours, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X4D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 6 hours to 24 hours, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X5A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours with return to pre-existing conscious levels, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X5D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours with return to pre-existing conscious levels, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X6A",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X6D",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X9",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2XAA",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness status unknown, initial encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2XAD",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness status unknown, initial encounter, subsequent encounter"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.300",
+        "Code Description":"Unspecified focal traumatic brain injury without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.301",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.302",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.303",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.304",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.305",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.309",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.30A",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.340",
+        "Code Description":"Traumatic hemorrhage of right cerebrum without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.341",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.342",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.343",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 1 hours to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.344",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.345",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":null,
+        "Code":null,
+        "Code Description":null
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.349",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.34A",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.350",
+        "Code Description":"Traumatic hemorrhage of left cerebrum without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.351",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.352",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.353",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 1 hours to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.354",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.355",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.359",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.35A",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.360",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.361",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.362",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.363",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 1 hours to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.364",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.365",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.369",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.36A",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.370",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.371",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.372",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.373",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.374",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.375",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.379",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.37A",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.380",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.381",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.382",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.383",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.384",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.385",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.389",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.38A",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X0",
+        "Code Description":"Epidural hemorrhage without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X1",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X2",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X3",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X4",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X5",
+        "Code Description":"Epidural hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X9",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4XA",
+        "Code Description":"Epidural hemorrhage with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X0",
+        "Code Description":"Traumatic subdural hemorrhage without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X1",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X2",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X3",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X4",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X5",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X9",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5XA",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X0",
+        "Code Description":"Traumatic subarachnoid hemorrhage without loss of consciousness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X1",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X2",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X3",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X4",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X5",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X9",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6XA",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X1",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 30 minutes or less"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X2",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 31 minutes to 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X3",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 1 hour to 5 hours 59 minutes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X4",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 6 hours to 24 hours"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X5",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness greater than 24 hours with return to pre-existing conscious level"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X9",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of unspecified duration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9XA",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness status unknown"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.A0",
+        "Code Description":"Traumatic brain compression without herniation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.A1",
+        "Code Description":"Traumatic brain compression with herniation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0150",
+        "Code Description":"Vascular dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0151",
+        "Code Description":"Vascular dementia, unspecified severity, with behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01511",
+        "Code Description":"Vascular dementia, unspecified severity, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01518",
+        "Code Description":"Vascular dementia, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0152",
+        "Code Description":"Vascular dementia, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0153",
+        "Code Description":"Vascular dementia, unspecified severity, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0154",
+        "Code Description":"Vascular dementia, unspecified severity, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A0",
+        "Code Description":"Vascular dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A11",
+        "Code Description":"Vascular dementia, mild, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A18",
+        "Code Description":"Vascular dementia, mild, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A2",
+        "Code Description":"Vascular dementia, mild, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A3",
+        "Code Description":"Vascular dementia, mild, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A4",
+        "Code Description":"Vascular dementia, mild, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B0",
+        "Code Description":"Vascular dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B11",
+        "Code Description":"Vascular dementia, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B18",
+        "Code Description":"Vascular dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B2",
+        "Code Description":"Vascular dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B3",
+        "Code Description":"Vascular dementia, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B4",
+        "Code Description":"Vascular dementia, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C0",
+        "Code Description":"Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C11",
+        "Code Description":"Vascular dementia, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C18",
+        "Code Description":"Vascular dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C2",
+        "Code Description":"Vascular dementia, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C3",
+        "Code Description":"Vascular dementia, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C4",
+        "Code Description":"Vascular dementia, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0280",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0281",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02811",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02818",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0282",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0283",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0284",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A0",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A11",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A18",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A2",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A3",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A4",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B0",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B11",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B18",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B2",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B3",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B4",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C0",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C11",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C18",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C2",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C3",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C4",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0390",
+        "Code Description":"Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0391",
+        "Code Description":"Unspecified dementia, unspecified severity, with behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03911",
+        "Code Description":"Unspecified dementia, unspecified severity, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03918",
+        "Code Description":"Unspecified dementia, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0392",
+        "Code Description":"Unspecified dementia, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0393",
+        "Code Description":"Unspecified dementia, unspecified severity, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0394",
+        "Code Description":"Unspecified dementia, unspecified severity, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A0",
+        "Code Description":"Unspecified dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A11",
+        "Code Description":"Unspecified dementia, mild, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A18",
+        "Code Description":"Unspecified dementia, mild, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A2",
+        "Code Description":"Unspecified dementia, mild, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A3",
+        "Code Description":"Unspecified dementia, mild, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03A4",
+        "Code Description":"Unspecified dementia, mild, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B0",
+        "Code Description":"Unspecified dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B11",
+        "Code Description":"Unspecified dementia, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B18",
+        "Code Description":"Unspecified dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B2",
+        "Code Description":"Unspecified dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B3",
+        "Code Description":"Unspecified dementia, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B4",
+        "Code Description":"Unspecified dementia, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C0",
+        "Code Description":"Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C11",
+        "Code Description":"Unspecified dementia, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C18",
+        "Code Description":"Unspecified dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C2",
+        "Code Description":"Unspecified dementia, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C3",
+        "Code Description":"Unspecified dementia, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C4",
+        "Code Description":"Unspecified dementia, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F05",
+        "Code Description":"Delirium due to known physiological condition"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1220",
+        "Code Description":"Motor neuron disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1221",
+        "Code Description":"Amyotrophic lateral sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1222",
+        "Code Description":"Progressive bulbar palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1223",
+        "Code Description":"Primary lateral sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1224",
+        "Code Description":"Familial motor neuron disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1225",
+        "Code Description":"Progressive spinal muscle atrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G1229",
+        "Code Description":"Other motor neuron disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G138",
+        "Code Description":"Systemic atrophy primarily affecting central nervous system in other diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20A1",
+        "Code Description":"Parkinson's disease without dyskinesia, without mention of fluctuations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20A2",
+        "Code Description":"Parkinson's disease without dyskinesia, with fluctuations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20B1",
+        "Code Description":"Parkinson's disease with dyskinesia, without mention of fluctuations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20B2",
+        "Code Description":"Parkinson's disease with dyskinesia, with fluctuations"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G20C",
+        "Code Description":"Parkinsonism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G2111",
+        "Code Description":"Neuroleptic induced parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G2119",
+        "Code Description":"Other drug induced secondary parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G213",
+        "Code Description":"Postencephalitic parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G214",
+        "Code Description":"Vascular parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G218",
+        "Code Description":"Other secondary parkinsonism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G219",
+        "Code Description":"Secondary parkinsonism, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G300",
+        "Code Description":"Alzheimer's disease with early onset"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G301",
+        "Code Description":"Alzheimer's disease with late onset"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G308",
+        "Code Description":"Other Alzheimer's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G309",
+        "Code Description":"Alzheimer's disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3101",
+        "Code Description":"Pick's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3109",
+        "Code Description":"Other frontotemporal neurocognitive disorder"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G311",
+        "Code Description":"Senile degeneration of brain, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G312",
+        "Code Description":"Degeneration of nervous system due to alcohol"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3183",
+        "Code Description":"Neurocognitive disorder with Lewy bodies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35",
+        "Code Description":"Multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35B0",
+        "Code Description":"Primary progressive multiple sclerosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35B1",
+        "Code Description":"Active primary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35B2",
+        "Code Description":"Non-active primary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G35C1",
+        "Code Description":"Active secondary progressive multiple sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G360",
+        "Code Description":"Neuromyelitis optica [Devic]"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G361",
+        "Code Description":"Acute and subacute hemorrhagic leukoencephalitis [Hurst]"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G368",
+        "Code Description":"Other specified acute disseminated demyelination"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G369",
+        "Code Description":"Acute disseminated demyelination, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G371",
+        "Code Description":"Central demyelination of corpus callosum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G372",
+        "Code Description":"Central pontine myelinolysis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G373",
+        "Code Description":"Acute transverse myelitis in demyelinating disease of central nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G374",
+        "Code Description":"Subacute necrotizing myelitis of central nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3781",
+        "Code Description":"Myelin oligodendrocyte glycoprotein antibody disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G3789",
+        "Code Description":"Other specified demyelinating diseases of central nervous system"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G379",
+        "Code Description":"Demyelinating disease of central nervous system, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40509",
+        "Code Description":"Epileptic seizures related to external causes, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G4089",
+        "Code Description":"Other seizures"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40B01",
+        "Code Description":"Juvenile myoclonic epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40B09",
+        "Code Description":"Juvenile myoclonic epilepsy, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40B11",
+        "Code Description":"Juvenile myoclonic epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40B19",
+        "Code Description":"Juvenile myoclonic epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40C01",
+        "Code Description":"Lafora progressive myoclonus epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40C09",
+        "Code Description":"Lafora progressive myoclonus epilepsy, not intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40C11",
+        "Code Description":"Lafora progressive myoclonus epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G40C19",
+        "Code Description":"Lafora progressive myoclonus epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43411",
+        "Code Description":"Hemiplegic migraine, intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43511",
+        "Code Description":"Persistent migraine aura without cerebral infarction, intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43611",
+        "Code Description":"Persistent migraine aura with cerebral infarction, intractable, with status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43619",
+        "Code Description":"Persistent migraine aura with cerebral infarction, intractable, without status migrainosus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G43A1",
+        "Code Description":"Cyclical vomiting, in migraine, intractable"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G453",
+        "Code Description":"Amaurosis fugax"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G500",
+        "Code Description":"Trigeminal neuralgia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G5641",
+        "Code Description":"Causalgia of right upper limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G5642",
+        "Code Description":"Causalgia of left upper limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G5771",
+        "Code Description":"Causalgia of right lower limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G5772",
+        "Code Description":"Causalgia of left lower limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G629",
+        "Code Description":"Polyneuropathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8922",
+        "Code Description":"Chronic post-thoracotomy pain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9009",
+        "Code Description":"Other idiopathic peripheral autonomic neuropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9050",
+        "Code Description":"Complex regional pain syndrome I, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90511",
+        "Code Description":"Complex regional pain syndrome I of right upper limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90512",
+        "Code Description":"Complex regional pain syndrome I of left upper limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90513",
+        "Code Description":"Complex regional pain syndrome I of upper limb, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90519",
+        "Code Description":"Complex regional pain syndrome I of unspecified upper limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90521",
+        "Code Description":"Complex regional pain syndrome I of right lower limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90522",
+        "Code Description":"Complex regional pain syndrome I of left lower limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G90529",
+        "Code Description":"Complex regional pain syndrome I of unspecified lower limb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G94",
+        "Code Description":"Other disorders of brain in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9731",
+        "Code Description":"Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating a nervous system procedure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G9732",
+        "Code Description":"Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating other procedure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R4181",
+        "Code Description":"Age-related cognitive decline"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R4702",
+        "Code Description":"Dysphasia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6000",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified carotid siphon and bifurcation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6001",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from right carotid siphon and bifurcation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6002",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from left carotid siphon and bifurcation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6010",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6011",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from right middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6012",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from left middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I602",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from anterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6020",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified anterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6021",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from right anterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6022",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from left anterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6030",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified posterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6031",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from right posterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6032",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from left posterior communicating artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I604",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from basilar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6050",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6051",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from right vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6052",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from left vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I606",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from other intracranial arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I607",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage from unspecified intracranial artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I608",
+        "Code Description":"Other nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I609",
+        "Code Description":"Nontraumatic subarachnoid hemorrhage, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I610",
+        "Code Description":"Nontraumatic intracerebral hemorrhage in hemisphere, subcortical"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I611",
+        "Code Description":"Nontraumatic intracerebral hemorrhage in hemisphere, cortical"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I612",
+        "Code Description":"Nontraumatic intracerebral hemorrhage in hemisphere, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I613",
+        "Code Description":"Nontraumatic intracerebral hemorrhage in brain stem"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I614",
+        "Code Description":"Nontraumatic intracerebral hemorrhage in cerebellum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I615",
+        "Code Description":"Nontraumatic intracerebral hemorrhage, intraventricular"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I616",
+        "Code Description":"Nontraumatic intracerebral hemorrhage, multiple localized"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I618",
+        "Code Description":"Other nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I619",
+        "Code Description":"Nontraumatic intracerebral hemorrhage, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6200",
+        "Code Description":"Nontraumatic subdural hemorrhage, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6201",
+        "Code Description":"Nontraumatic acute subdural hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6202",
+        "Code Description":"Nontraumatic subacute subdural hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I629",
+        "Code Description":"Nontraumatic intracranial hemorrhage, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6300",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified precerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63011",
+        "Code Description":"Cerebral infarction due to thrombosis of right vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63012",
+        "Code Description":"Cerebral infarction due to thrombosis of left vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63013",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral vertebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63019",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6302",
+        "Code Description":"Cerebral infarction due to thrombosis of basilar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63031",
+        "Code Description":"Cerebral infarction due to thrombosis of right carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63032",
+        "Code Description":"Cerebral infarction due to thrombosis of left carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63033",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral carotid arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63039",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6309",
+        "Code Description":"Cerebral infarction due to thrombosis of other precerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6310",
+        "Code Description":"Cerebral infarction due to embolism of unspecified precerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63111",
+        "Code Description":"Cerebral infarction due to embolism of right vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63112",
+        "Code Description":"Cerebral infarction due to embolism of left vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63113",
+        "Code Description":"Cerebral infarction due to embolism of bilateral vertebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63119",
+        "Code Description":"Cerebral infarction due to embolism of unspecified vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6312",
+        "Code Description":"Cerebral infarction due to embolism of basilar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63131",
+        "Code Description":"Cerebral infarction due to embolism of right carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63132",
+        "Code Description":"Cerebral infarction due to embolism of left carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63133",
+        "Code Description":"Cerebral infarction due to embolism of bilateral carotid arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63139",
+        "Code Description":"Cerebral infarction due to embolism of unspecified carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6319",
+        "Code Description":"Cerebral infarction due to embolism of other precerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6320",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63211",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63212",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63213",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63219",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6322",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of basilar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63231",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63232",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63233",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63239",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6329",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of other precerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6330",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63311",
+        "Code Description":"Cerebral infarction due to thrombosis of right middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63312",
+        "Code Description":"Cerebral infarction due to thrombosis of left middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63313",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral middle cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63319",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63321",
+        "Code Description":"Cerebral infarction due to thrombosis of right anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63322",
+        "Code Description":"Cerebral infarction due to thrombosis of left anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63323",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63329",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63331",
+        "Code Description":"Cerebral infarction due to thrombosis of right posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63332",
+        "Code Description":"Cerebral infarction due to thrombosis of left posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63333",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63339",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63341",
+        "Code Description":"Cerebral infarction due to thrombosis of right cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63342",
+        "Code Description":"Cerebral infarction due to thrombosis of left cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63343",
+        "Code Description":"Cerebral infarction due to thrombosis of bilateral cerebellar arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63349",
+        "Code Description":"Cerebral infarction due to thrombosis of unspecified cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6339",
+        "Code Description":"Cerebral infarction due to thrombosis of other cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6340",
+        "Code Description":"Cerebral infarction due to embolism of unspecified cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63411",
+        "Code Description":"Cerebral infarction due to embolism of right middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63412",
+        "Code Description":"Cerebral infarction due to embolism of left middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63413",
+        "Code Description":"Cerebral infarction due to embolism of bilateral middle cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63419",
+        "Code Description":"Cerebral infarction due to embolism of unspecified middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63421",
+        "Code Description":"Cerebral infarction due to embolism of right anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63422",
+        "Code Description":"Cerebral infarction due to embolism of left anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63423",
+        "Code Description":"Cerebral infarction due to embolism of bilateral anterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63429",
+        "Code Description":"Cerebral infarction due to embolism of unspecified anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63431",
+        "Code Description":"Cerebral infarction due to embolism of right posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63432",
+        "Code Description":"Cerebral infarction due to embolism of left posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63433",
+        "Code Description":"Cerebral infarction due to embolism of bilateral posterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63439",
+        "Code Description":"Cerebral infarction due to embolism of unspecified posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63441",
+        "Code Description":"Cerebral infarction due to embolism of right cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63442",
+        "Code Description":"Cerebral infarction due to embolism of left cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63443",
+        "Code Description":"Cerebral infarction due to embolism of bilateral cerebellar arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63449",
+        "Code Description":"Cerebral infarction due to embolism of unspecified cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6349",
+        "Code Description":"Cerebral infarction due to embolism of other cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6350",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63511",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63512",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63513",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63519",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63521",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63522",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63523",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63529",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63531",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63532",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63533",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63539",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63541",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63542",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63543",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I63549",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6359",
+        "Code Description":"Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I636",
+        "Code Description":"Cerebral infarction due to cerebral venous thrombosis, nonpyogenic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I638",
+        "Code Description":"Other cerebral infarction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6381",
+        "Code Description":"Other cerebral infarction due to occlusion or stenosis of small artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6389",
+        "Code Description":"Other cerebral infarction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I639",
+        "Code Description":"Cerebral infarction, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I674",
+        "Code Description":"Hypertensive encephalopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I67841",
+        "Code Description":"Reversible cerebrovascular vasoconstriction syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I67848",
+        "Code Description":"Other cerebrovascular vasospasm and vasoconstriction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I6789",
+        "Code Description":"Other cerebrovascular disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I97810",
+        "Code Description":"Intraoperative cerebrovascular infarction during cardiac surgery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I97811",
+        "Code Description":"Intraoperative cerebrovascular infarction during other surgery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I97820",
+        "Code Description":"Postprocedural cerebrovascular infarction following cardiac surgery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I97821",
+        "Code Description":"Postprocedural cerebrovascular infarction following other surgery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.011S",
+        "Code Description":"Injury of optic nerve, right eye, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.012S",
+        "Code Description":"Injury of optic nerve, left eye, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.019S",
+        "Code Description":"Injury of optic nerve, unspecified eye, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.02XS",
+        "Code Description":"Injury of optic chiasm, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.031S",
+        "Code Description":"Injury of optic tract and pathways, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.032S",
+        "Code Description":"Injury of optic tract and pathways, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.039S",
+        "Code Description":"Injury of optic tract and pathways, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.041S",
+        "Code Description":"Injury of visual cortex, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.042S",
+        "Code Description":"Injury of visual cortex, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.049S",
+        "Code Description":"Injury of visual cortex, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.10XS",
+        "Code Description":"Injury of oculomotor nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.11XS",
+        "Code Description":"Injury of oculomotor nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.12XS",
+        "Code Description":"Injury of oculomotor nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.20XS",
+        "Code Description":"Injury of trochlear nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.21XS",
+        "Code Description":"Injury of trochlear nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.22XS",
+        "Code Description":"Injury of trochlear nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.30XS",
+        "Code Description":"Injury of trigeminal nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.31XS",
+        "Code Description":"Injury of trigeminal nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.32XS",
+        "Code Description":"Injury of trigeminal nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.40XS",
+        "Code Description":"Injury of abducent nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.41XS",
+        "Code Description":"Injury of abducent nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.42XS",
+        "Code Description":"Injury of abducent nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.50XS",
+        "Code Description":"Injury of facial nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.51XS",
+        "Code Description":"Injury of facial nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.52XS",
+        "Code Description":"Injury of facial nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.60XS",
+        "Code Description":"Injury of acoustic nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.61XS",
+        "Code Description":"Injury of acoustic nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.62XS",
+        "Code Description":"Injury of acoustic nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.70XS",
+        "Code Description":"Injury of accessory nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.71XS",
+        "Code Description":"Injury of accessory nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.72XS",
+        "Code Description":"Injury of accessory nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.811S",
+        "Code Description":"Injury of olfactory [1st ] nerve, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.812S",
+        "Code Description":"Injury of olfactory [1st ] nerve, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.819S",
+        "Code Description":"Injury of olfactory [1st ] nerve, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.891S",
+        "Code Description":"Injury of other cranial nerves, right side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.892S",
+        "Code Description":"Injury of other cranial nerves, left side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.899S",
+        "Code Description":"Injury of other cranial nerves, unspecified side, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S04.9XXS",
+        "Code Description":"Injury of unspecified cranial nerve, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X0S",
+        "Code Description":"Concussion without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X2S",
+        "Code Description":"Concussion with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X3S",
+        "Code Description":"Concussion with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X4S",
+        "Code Description":"Concussion with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X5S",
+        "Code Description":"Concussion with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X6S",
+        "Code Description":"Concussion with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X7S",
+        "Code Description":"Concussion with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X8S",
+        "Code Description":"Concussion with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0X9S",
+        "Code Description":"Concussion with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.0XAS",
+        "Code Description":"Concussion with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X0S",
+        "Code Description":"Traumatic cerebral edema without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X1S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X2S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X3S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X4S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X5S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X6S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X7S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X8S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1X9S",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.1XAS",
+        "Code Description":"Traumatic cerebral edema with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X0S",
+        "Code Description":"Diffuse traumatic brain injury without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X1S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X2S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X3S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X4S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X5S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours with return to pre-existing conscious levels, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X6S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X7S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X8S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2X9S",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.2XAS",
+        "Code Description":"Diffuse traumatic brain injury with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.300S",
+        "Code Description":"Unspecified focal traumatic brain injury without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.301S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.302S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.303S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.304S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.305S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.306S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.307S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.308S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.309S",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.30AS",
+        "Code Description":"Unspecified focal traumatic brain injury with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.310S",
+        "Code Description":"Contusion and laceration of right cerebrum without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.311S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.312S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.313S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.314S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.315S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.316S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.317S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.318S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.319S",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.31AS",
+        "Code Description":"Contusion and laceration of right cerebrum with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.320S",
+        "Code Description":"Contusion and laceration of left cerebrum without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.321S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.322S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.323S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.324S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.325S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.326S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.327S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.328S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.329S",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.32AS",
+        "Code Description":"Contusion and laceration of left cerebrum with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.330S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.331S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.332S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.333S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.334S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.335S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.336S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.337S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.338S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.339S",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.33AS",
+        "Code Description":"Contusion and laceration of cerebrum, unspecified, with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.340S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.341S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.342S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.343S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 1 hours to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.344S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.345S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.346S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.347S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.348S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.349S",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.34AS",
+        "Code Description":"Traumatic hemorrhage of right cerebrum with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.350S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.351S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.352S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.353S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 1 hours to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.354S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.355S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.356S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.357S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.358S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.359S",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.35AS",
+        "Code Description":"Traumatic hemorrhage of left cerebrum with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.360S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.361S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.362S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.363S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 1 hours to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.364S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.365S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.366S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.367S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.368S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.369S",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.36AS",
+        "Code Description":"Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.370S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.371S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.372S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.373S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.374S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.375S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.376S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.377S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.378S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.379S",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.37AS",
+        "Code Description":"Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.380S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.381S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.382S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.383S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.384S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.385S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.386S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.387S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.388S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.389S",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.38AS",
+        "Code Description":"Contusion, laceration, and hemorrhage of brainstem with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X0S",
+        "Code Description":"Epidural hemorrhage without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X1S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X2S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X3S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X4S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X5S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X6S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X7S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X8S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of any duration with death due to other causes prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4X9S",
+        "Code Description":"Epidural hemorrhage with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.4XAS",
+        "Code Description":"Epidural hemorrhage with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X0S",
+        "Code Description":"Traumatic subdural hemorrhage without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X1S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X2S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X3S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X4S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X5S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X6S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X7S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of any duration with death due to brain injury before regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X8S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of any duration with death due to other cause before regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5X9S",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.5XAS",
+        "Code Description":"Traumatic subdural hemorrhage with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X0S",
+        "Code Description":"Traumatic subarachnoid hemorrhage without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X1S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X2S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X3S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X4S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X5S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X6S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X7S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X8S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6X9S",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.6XAS",
+        "Code Description":"Traumatic subarachnoid hemorrhage with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.810S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.811S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.812S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.813S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.814S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.815S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.816S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.817S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.818S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.819S",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.81AS",
+        "Code Description":"Injury of right internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.820S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.821S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.822S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.823S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.824S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.825S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.826S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.827S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.828S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.829S",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.82AS",
+        "Code Description":"Injury of left internal carotid artery, intracranial portion, not elsewhere classified with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.890S",
+        "Code Description":"Other specified intracranial injury without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.891S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.892S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.893S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.894S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.895S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.896S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.897S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.898S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.899S",
+        "Code Description":"Other specified intracranial injury with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.89AS",
+        "Code Description":"Other specified intracranial injury with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A0S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A1S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A2S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A3S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A4S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A5S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A6S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8A9S",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.8AAS",
+        "Code Description":"Primary blast injury of brain, not elsewhere classified with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X0S",
+        "Code Description":"Unspecified intracranial injury without loss of consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X1S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 30 minutes or less, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X2S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 31 minutes to 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X3S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 1 hour to 5 hours 59 minutes, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X4S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of 6 hours to 24 hours, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X5S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness greater than 24 hours with return to pre-existing conscious level, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X6S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X7S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X8S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of any duration with death due to other cause prior to regaining consciousness, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9X9S",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness of unspecified duration, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.9XAS",
+        "Code Description":"Unspecified intracranial injury with loss of consciousness status unknown, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.A0XS",
+        "Code Description":"Traumatic brain compression without herniation, sequela"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"S06.A1XS",
+        "Code Description":"Traumatic brain compression with herniation, sequela"
+    }
+]

@@ -1,0 +1,427 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H329",
+        "Code Description":"Cytomegalovirus retinitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H3532",
+        "Code Description":"Exudative age-related macular degeneration"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402210",
+        "Code Description":"Chronic angle-closure glaucoma, right eye, stage unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402211",
+        "Code Description":"Chronic angle-closure glaucoma, right eye, mild stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402212",
+        "Code Description":"Chronic angle-closure glaucoma, right eye, moderate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402213",
+        "Code Description":"Chronic angle-closure glaucoma, right eye, severe stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402214",
+        "Code Description":"Chronic angle-closure glaucoma, right eye, indeterminate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402220",
+        "Code Description":"Chronic angle-closure glaucoma, left eye, stage unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402221",
+        "Code Description":"Chronic angle-closure glaucoma, left eye, mild stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402222",
+        "Code Description":"Chronic angle-closure glaucoma, left eye, moderate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402223",
+        "Code Description":"Chronic angle-closure glaucoma, left eye, severe stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402224",
+        "Code Description":"Chronic angle-closure glaucoma, left eye, indeterminate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402230",
+        "Code Description":"Chronic angle-closure glaucoma, bilateral, stage unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402231",
+        "Code Description":"Chronic angle-closure glaucoma, bilateral, mild stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402232",
+        "Code Description":"Chronic angle-closure glaucoma, bilateral, moderate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402233",
+        "Code Description":"Chronic angle-closure glaucoma, bilateral, severe stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402234",
+        "Code Description":"Chronic angle-closure glaucoma, bilateral, indeterminate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402290",
+        "Code Description":"Chronic angle-closure glaucoma, unspecified eye, stage unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402291",
+        "Code Description":"Chronic angle-closure glaucoma, unspecified eye, mild stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402292",
+        "Code Description":"Chronic angle-closure glaucoma, unspecified eye, moderate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402293",
+        "Code Description":"Chronic angle-closure glaucoma, unspecified eye, severe stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H402294",
+        "Code Description":"Chronic angle-closure glaucoma, unspecified eye, indeterminate stage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4930",
+        "Code Description":"Total external ophthalmoplegia unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4931",
+        "Code Description":"Total external ophthalmoplegia right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4932",
+        "Code Description":"Total external ophthalmoplegia left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4933",
+        "Code Description":"Total external ophthalmoplegia bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4940",
+        "Code Description":"Progressive external ophthalmoplegia uns eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4941",
+        "Code Description":"Progressive external ophthalmoplegia right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4942",
+        "Code Description":"Progressive external ophthalmoplegia left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H4943",
+        "Code Description":"Progressive external ophthalmoplegia bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H5120",
+        "Code Description":"Internuclear ophthalmoplegia unspecified eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H5121",
+        "Code Description":"Internuclear ophthalmoplegia right eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H5122",
+        "Code Description":"Internuclear ophthalmoplegia left eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H5123",
+        "Code Description":"Internuclear ophthalmoplegia bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H52511",
+        "Code Description":"Internal ophthalmoplegia complete total rt eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H52512",
+        "Code Description":"Internal ophthalmoplegia complete total lt eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H52513",
+        "Code Description":"Internal ophthalmoplegia complete total bilat"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H52519",
+        "Code Description":"Internal ophthalmoplegia complete total uns eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H60.2",
+        "Code Description":"Malignant otitis externa"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H60.20",
+        "Code Description":"Malignant otitis externa, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H60.21",
+        "Code Description":" Malignant otitis externa, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H60.22",
+        "Code Description":"Malignant otitis externa, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H60.23",
+        "Code Description":"Malignant otitis external, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6520",
+        "Code Description":"Chronic serous otitis media, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6521",
+        "Code Description":"Chronic serous otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6522",
+        "Code Description":"Chronic serous otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6523",
+        "Code Description":"Chronic serous otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6530",
+        "Code Description":"Chronic mucoid otitis media, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6531",
+        "Code Description":"Chronic mucoid otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6532",
+        "Code Description":"Chronic mucoid otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6533",
+        "Code Description":"Chronic mucoid otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H65491",
+        "Code Description":"Other chronic nonsuppurative otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H65492",
+        "Code Description":"Other chronic nonsuppurative otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H65493",
+        "Code Description":"Other chronic nonsuppurative otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H65499",
+        "Code Description":"Other chronic nonsuppurative otitis media, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6610",
+        "Code Description":"Chronic tubotympanic suppurative otitis media, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6611",
+        "Code Description":"Chronic tubotympanic suppurative otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6612",
+        "Code Description":"Chronic tubotympanic suppurative otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6613",
+        "Code Description":"Chronic tubotympanic suppurative otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6620",
+        "Code Description":"Chronic atticoantral suppurative otitis media, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6621",
+        "Code Description":"Chronic atticoantral suppurative otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6622",
+        "Code Description":"Chronic atticoantral suppurative otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H6623",
+        "Code Description":"Chronic atticoantral suppurative otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H663X1",
+        "Code Description":"Other chronic suppurative otitis media, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H663X2",
+        "Code Description":"Other chronic suppurative otitis media, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H663X3",
+        "Code Description":"Other chronic suppurative otitis media, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H663X9",
+        "Code Description":"Other chronic suppurative otitis media, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H68021",
+        "Code Description":"Chronic Eustachian salpingitis, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H68022",
+        "Code Description":"Chronic Eustachian salpingitis, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H68023",
+        "Code Description":"Chronic Eustachian salpingitis, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H68029",
+        "Code Description":"Chronic Eustachian salpingitis, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7010",
+        "Code Description":"Chronic mastoiditis, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7011",
+        "Code Description":"Chronic mastoiditis, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7012",
+        "Code Description":"Chronic mastoiditis, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7013",
+        "Code Description":"Chronic mastoiditis, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7310",
+        "Code Description":"Chronic myringitis, unspecified ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7311",
+        "Code Description":"Chronic myringitis, right ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7312",
+        "Code Description":"Chronic myringitis, left ear"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H7313",
+        "Code Description":"Chronic myringitis, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H810",
+        "Code Description":"M\u00e9ni\u00e8re's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H814",
+        "Code Description":"Vertigo of central origin"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"H35031",
+        "Code Description":"Hypertensive retinopathy, right eye"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"H35032",
+        "Code Description":"Hypertensive retinopathy, left eye"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"H35033",
+        "Code Description":"Hypertensive retinopathy, bilateral"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"H35039",
+        "Code Description":"Hypertensive retinopathy, unspecified eye"
+    }
+]

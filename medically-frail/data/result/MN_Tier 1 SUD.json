@@ -1,0 +1,297 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10231",
+        "Code Description":"ALCOHOL DEPENDENCE WITH WITHDRAWAL DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10250",
+        "Code Description":"ALCOHOL DEPENDENCE INDUCD PSYCHOT D\/O DELUSION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10251",
+        "Code Description":"ALCOHOL DEPENDENCE INDUCED PSYCHOTIC D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1026",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCD-PERSIST AMNESTIC D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1027",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1097",
+        "Code Description":"ALCOHOL USE UNS W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11221",
+        "Code Description":"OPIOID DEPEND W\/ INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1123",
+        "Code Description":"OPIOID DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11250",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11251",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12221",
+        "Code Description":"CANNABIS DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12250",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12251",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13221",
+        "Code Description":"SEDATIVE HYP\/ANXIOLYTIC DEPEND W\/INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13231",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/WITHDRWL DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13250",
+        "Code Description":"SEDATV HYP\/ANXIOLYTIC DEPEND W\/IND PSYCH D\/O DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F13251",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1326",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST AMNES D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1327",
+        "Code Description":"SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1397",
+        "Code Description":"Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14221",
+        "Code Description":"COCAINE DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1423",
+        "Code Description":"COCAINE DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14250",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/DELUSN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14251",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15221",
+        "Code Description":"OTHER STIMULANT DEPENDENCE W\/INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1523",
+        "Code Description":"OTHER STIMULANT DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15250",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O W\/DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15251",
+        "Code Description":"OTH STIMULANT DEPEND INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16221",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INTOX W\/DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16250",
+        "Code Description":"HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/DELUSION"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16251",
+        "Code Description":"HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1817",
+        "Code Description":"INHALANT ABUSE WITH INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18221",
+        "Code Description":"INHALANT DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18250",
+        "Code Description":"INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18251",
+        "Code Description":"INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1827",
+        "Code Description":"INHALANT DEPENDENCE W\/INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1916",
+        "Code Description":"OTH PSYCHOACTV SBSTNC ABUS IND PERSIST AMNES D\/O"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1917",
+        "Code Description":"OTH PSYCHOACTV SBSTNC ABUSE INDUC PERSIST DEMENT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19221",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEPEND INTOX DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19231",
+        "Code Description":"OTH PSYCHOACTIVE SBSTNC DEPEND WITH W\/D DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19250",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PSYCH D\/O W\/DEL"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19251",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1926",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST AMNES"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1927",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST DEMENT"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F1997",
+        "Code Description":"Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia                                                                                                                                                          "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7011",
+        "Code Description":"Alcoholic hepatitis with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7031",
+        "Code Description":"Alcoholic cirrhosis of liver with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7041",
+        "Code Description":"Alcoholic hepatic failure with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10221",
+        "Code Description":"ALCOHOL DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F10259",
+        "Code Description":"ALCOHOL DEPENDENCE W\/INDUCED PSYCHOTIC D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F11259",
+        "Code Description":"OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F12259",
+        "Code Description":"CANNABIS DEPENDENCE W\/PSYCHOTIC DISORDER UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F14259",
+        "Code Description":"COCAINE DEPENDENCE W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F15259",
+        "Code Description":"OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F16259",
+        "Code Description":"HALLUCINOGEN DEPENDENCE W\/INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F18259",
+        "Code Description":"INHALANT DEPEND W\/INHAL-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F19259",
+        "Code Description":"OTH PSYCHOACTV SBSTNC DEPEND INDUC PSYCH D\/O UNS"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I426",
+        "Code Description":"Alcoholic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7040",
+        "Code Description":"Alcoholic hepatic failure without coma"
+    }
+]

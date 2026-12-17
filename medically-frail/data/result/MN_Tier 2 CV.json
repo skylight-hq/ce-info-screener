@@ -1,0 +1,1972 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I018",
+        "Code Description":"Other acute rheumatic heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I019",
+        "Code Description":"Acute rheumatic heart disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I09.81",
+        "Code Description":"Rheumatic heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I092",
+        "Code Description":"Chronic rheumatic pericarditis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I0989",
+        "Code Description":"Other specified rheumatic heart diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I099",
+        "Code Description":"Rheumatic heart disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I11.0",
+        "Code Description":"heart disease due to hypertension with heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I11.9",
+        "Code Description":"heart disease due to hypertension without heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I110",
+        "Code Description":"Hypertensive heart disease with heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I129",
+        "Code Description":"Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I130",
+        "Code Description":"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I151",
+        "Code Description":"Hypertension secondary to other renal disorders"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I16.0",
+        "Code Description":"Hypertensive urgency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I16.1",
+        "Code Description":"Hypertensive emergency"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I16.9",
+        "Code Description":"Hypertensive crisis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I1A.0",
+        "Code Description":"Resistant hypertension "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I248",
+        "Code Description":"Other forms of acute ischemic heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2489",
+        "Code Description":"Other forms of acute ischemic heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I249",
+        "Code Description":"Acute ischemic heart disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I253",
+        "Code Description":"Aneurysm of heart"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2582",
+        "Code Description":"Chronic total occlusion of coronary artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2585",
+        "Code Description":"Chronic coronary microvascular dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2589",
+        "Code Description":"Other forms of chronic ischemic heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I259",
+        "Code Description":"Chronic ischemic heart disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26",
+        "Code Description":"Pulmonary embolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.0",
+        "Code Description":"Pulmonary embolism with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.01",
+        "Code Description":"Septic pulmonary embolism with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.02",
+        "Code Description":"Saddle embolus of pulmonary artery with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.03",
+        "Code Description":"Cement embolism of pulmonary artery with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.04",
+        "Code Description":"Fat embolism of pulmonary artery with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.09",
+        "Code Description":"Other pulmonary embolism with acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.9",
+        "Code Description":"Pulmonary embolism without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.90",
+        "Code Description":"Septic pulmonary embolism without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.92",
+        "Code Description":"Saddle embolus of pulmonary artery without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.93",
+        "Code Description":"Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.94",
+        "Code Description":" Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.95",
+        "Code Description":"Cement embolism of pulmonary artery without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.96",
+        "Code Description":"Fat embolism of pulmonary artery without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I26.99",
+        "Code Description":"Other pulmonary embolism without acute cor pulmonale"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I27",
+        "Code Description":"Other pulmonary heart diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I270",
+        "Code Description":"Primary pulmonary hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I271",
+        "Code Description":"Kyphoscoliotic heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I272",
+        "Code Description":"Other secondary pulmonary hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2722",
+        "Code Description":"Pulmonary hypertension due to left heart disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2724",
+        "Code Description":"Chronic thromboembolic pulmonary hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I278",
+        "Code Description":"Other specified pulmonary heart diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2781",
+        "Code Description":"Cor pulmonale (chronic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2782",
+        "Code Description":"Chronic pulmonary embolism"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2783",
+        "Code Description":"Eisenmenger's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2784",
+        "Code Description":"Fontan related circulation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I2789",
+        "Code Description":"Other specified pulmonary heart diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I279",
+        "Code Description":"Pulmonary heart disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I28.0",
+        "Code Description":"Arteriovenous fistula of pulmonary vessels"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I28.1",
+        "Code Description":"Aneurysm of pulmonary artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I28.8",
+        "Code Description":"Other diseases of pulmonary vessels"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I310",
+        "Code Description":"Chronic adhesive pericarditis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I311",
+        "Code Description":"Chronic constrictive pericarditis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I420",
+        "Code Description":"Dilated cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I421",
+        "Code Description":"Obstructive hypertrophic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I422",
+        "Code Description":"Other hypertrophic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I423",
+        "Code Description":"Endomyocardial (eosinophilic) disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I424",
+        "Code Description":"Endocardial fibroelastosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I425",
+        "Code Description":"Other restrictive cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I426",
+        "Code Description":"Alcoholic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I427",
+        "Code Description":"Cardiomyopathy due to drug and external agent"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I428",
+        "Code Description":"Other cardiomyopathies"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I429",
+        "Code Description":"Cardiomyopathy, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I455",
+        "Code Description":"Other specified heart block"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I482",
+        "Code Description":"Chronic atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I4820",
+        "Code Description":"Chronic atrial fibrillation, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I501",
+        "Code Description":"Left ventricular failure, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5020",
+        "Code Description":"Unspecified systolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5021",
+        "Code Description":"Acute systolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5022",
+        "Code Description":"Chronic systolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5023",
+        "Code Description":"Acute on chronic systolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5030",
+        "Code Description":"Unspecified diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5031",
+        "Code Description":"Acute diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5032",
+        "Code Description":"Chronic diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5033",
+        "Code Description":"Acute on chronic diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5040",
+        "Code Description":"Unspecified combined systolic (congestive) and diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5041",
+        "Code Description":"Acute combined systolic (congestive) and diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5042",
+        "Code Description":"Chronic combined systolic (congestive) and diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5043",
+        "Code Description":"Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I50810",
+        "Code Description":"Right heart failure, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I50811",
+        "Code Description":"Acute right heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I50812",
+        "Code Description":"Chronic right heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I50813",
+        "Code Description":"Acute on chronic right heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I50814",
+        "Code Description":"Right heart failure due to left heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5082",
+        "Code Description":"Biventricular heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5083",
+        "Code Description":"High output heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I5089",
+        "Code Description":"Other heart failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I509",
+        "Code Description":"Heart failure, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7021",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70211",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70212",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70213",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70218",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70219",
+        "Code Description":"Atherosclerosis of native arteries of extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7022",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70221",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain, right leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70222",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain, left leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70223",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70228",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70229",
+        "Code Description":"Atherosclerosis of native arteries of extremities with rest pain, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7023",
+        "Code Description":"Atherosclerosis of native arteries of extremities with ulceration, right leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7024",
+        "Code Description":"Atherosclerosis of native arteries of extremities with ulceration, left leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7025",
+        "Code Description":"Atherosclerosis of native arteries of extremities with ulceration, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7026",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70261",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene, right leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70262",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene, left leg"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70263",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70268",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I70269",
+        "Code Description":"Atherosclerosis of native arteries of extremities with gangrene, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I703",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I704",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I705",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I706",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I707",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7092",
+        "Code Description":"Chronic total occlusion of artery of the extremities"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7141",
+        "Code Description":"Pararenal abdominal aortic aneurysm, without rupture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7142",
+        "Code Description":"Juxtarenal abdominal aortic aneurysm, without rupture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7143",
+        "Code Description":"Infrarenal abdominal aortic aneurysm, without rupture"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I722",
+        "Code Description":"Aneurysm of renal artery"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I7773",
+        "Code Description":"Dissection of renal artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I119",
+        "Code Description":"Hypertensive heart disease without heart failure"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I1310",
+        "Code Description":"Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I150",
+        "Code Description":"Renovascular hypertension"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I152",
+        "Code Description":"Hypertension secondary to endocrine disorders"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I200",
+        "Code Description":"Unstable angina"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I201",
+        "Code Description":"Angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I202",
+        "Code Description":"Refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I208",
+        "Code Description":"Other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2081",
+        "Code Description":"Angina pectoris with coronary microvascular dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2089",
+        "Code Description":"Other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I209",
+        "Code Description":"Angina pectoris, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2101",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving left main coronary artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2102",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving left anterior descending coronary artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2109",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving other coronary artery of anterior wall"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2111",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving right coronary artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2119",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving other coronary artery of inferior wall"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2121",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving left circumflex coronary artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2129",
+        "Code Description":"ST elevation (STEMI) myocardial infarction involving other sites"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I213",
+        "Code Description":"ST elevation (STEMI) myocardial infarction of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I214",
+        "Code Description":"Non-ST elevation (NSTEMI) myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I219",
+        "Code Description":"Acute myocardial infarction, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I21A1",
+        "Code Description":"Myocardial infarction type 2"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I21A9",
+        "Code Description":"Other myocardial infarction type"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I21B",
+        "Code Description":"Myocardial infarction with coronary microvascular dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I220",
+        "Code Description":"Subsequent ST elevation (STEMI) myocardial infarction of anterior wall"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I221",
+        "Code Description":"Subsequent ST elevation (STEMI) myocardial infarction of inferior wall"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I222",
+        "Code Description":"Subsequent non-ST elevation (NSTEMI) myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I228",
+        "Code Description":"Subsequent ST elevation (STEMI) myocardial infarction of other sites"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I229",
+        "Code Description":"Subsequent ST elevation (STEMI) myocardial infarction of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I230",
+        "Code Description":"Hemopericardium as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I231",
+        "Code Description":"Atrial septal defect as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I232",
+        "Code Description":"Ventricular septal defect as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I233",
+        "Code Description":"Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I234",
+        "Code Description":"Rupture of chordae tendineae as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I235",
+        "Code Description":"Rupture of papillary muscle as current complication following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I236",
+        "Code Description":"Thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I237",
+        "Code Description":"Postinfarction angina"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I238",
+        "Code Description":"Other current complications following acute myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I240",
+        "Code Description":"Acute coronary thrombosis not resulting in myocardial infarction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I241",
+        "Code Description":"Dressler's syndrome"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2481",
+        "Code Description":"Acute coronary microvascular dysfunction"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2510",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery without angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25110",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25111",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25112",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25118",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25119",
+        "Code Description":"Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2541",
+        "Code Description":"Coronary artery aneurysm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2542",
+        "Code Description":"Coronary artery dissection"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I255",
+        "Code Description":"Ischemic cardiomyopathy"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I256",
+        "Code Description":"Silent myocardial ischemia"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25700",
+        "Code Description":"Atherosclerosis of coronary artery bypass graft(s), unspecified, with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25701",
+        "Code Description":"Atherosclerosis of coronary artery bypass graft(s), unspecified, with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25702",
+        "Code Description":"Atherosclerosis of coronary artery bypass graft(s), unspecified, with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25708",
+        "Code Description":"Atherosclerosis of coronary artery bypass graft(s), unspecified, with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25710",
+        "Code Description":"Atherosclerosis of autologous vein coronary artery bypass graft(s) with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25711",
+        "Code Description":"Atherosclerosis of autologous vein coronary artery bypass graft(s) with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25712",
+        "Code Description":"Atherosclerosis of autologous vein coronary artery bypass graft(s) with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25718",
+        "Code Description":"Atherosclerosis of autologous vein coronary artery bypass graft(s) with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25719",
+        "Code Description":"Atherosclerosis of autologous vein coronary artery bypass graft(s) with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25720",
+        "Code Description":"Atherosclerosis of autologous artery coronary artery bypass graft(s) with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25721",
+        "Code Description":"Atherosclerosis of autologous artery coronary artery bypass graft(s) with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25722",
+        "Code Description":"Atherosclerosis of autologous artery coronary artery bypass graft(s) with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25728",
+        "Code Description":"Atherosclerosis of autologous artery coronary artery bypass graft(s) with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25729",
+        "Code Description":"Atherosclerosis of autologous artery coronary artery bypass graft(s) with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25730",
+        "Code Description":"Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25731",
+        "Code Description":"Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25732",
+        "Code Description":"Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25738",
+        "Code Description":"Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25739",
+        "Code Description":"Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25750",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart with unstable angina"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25751",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25752",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25758",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25759",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25760",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart with unstable angina"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25761",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25762",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25768",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25769",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25790",
+        "Code Description":"Atherosclerosis of other coronary artery bypass graft(s) with unstable angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25791",
+        "Code Description":"Atherosclerosis of other coronary artery bypass graft(s) with angina pectoris with documented spasm"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25792",
+        "Code Description":"Atherosclerosis of other coronary artery bypass graft(s) with refractory angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25798",
+        "Code Description":"Atherosclerosis of other coronary artery bypass graft(s) with other forms of angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25799",
+        "Code Description":"Atherosclerosis of other coronary artery bypass graft(s) with unspecified angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25810",
+        "Code Description":"Atherosclerosis of coronary artery bypass graft(s) without angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25811",
+        "Code Description":"Atherosclerosis of native coronary artery of transplanted heart without angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I25812",
+        "Code Description":"Atherosclerosis of bypass graft of coronary artery of transplanted heart without angina pectoris"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2583",
+        "Code Description":"Coronary atherosclerosis due to lipid rich plaque"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I2584",
+        "Code Description":"Coronary atherosclerosis due to calcified coronary lesion"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I43",
+        "Code Description":"Cardiomyopathy in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I442",
+        "Code Description":"Atrioventricular block, complete"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I480",
+        "Code Description":"Paroxysmal atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I481",
+        "Code Description":"Persistent atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I4811",
+        "Code Description":"Longstanding persistent atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I4819",
+        "Code Description":"Other persistent atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I4821",
+        "Code Description":"Permanent atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I483",
+        "Code Description":"Typical atrial flutter"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I484",
+        "Code Description":"Atypical atrial flutter"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I4891",
+        "Code Description":"Unspecified atrial fibrillation"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I495",
+        "Code Description":"Sick sinus syndrome"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I700",
+        "Code Description":"Atherosclerosis of aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I701",
+        "Code Description":"Atherosclerosis of renal artery"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70201",
+        "Code Description":"Unspecified atherosclerosis of native arteries of extremities, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70202",
+        "Code Description":"Unspecified atherosclerosis of native arteries of extremities, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70203",
+        "Code Description":"Unspecified atherosclerosis of native arteries of extremities, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70208",
+        "Code Description":"Unspecified atherosclerosis of native arteries of extremities, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70209",
+        "Code Description":"Unspecified atherosclerosis of native arteries of extremities, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70231",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70232",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70233",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70234",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70235",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70238",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70239",
+        "Code Description":"Atherosclerosis of native arteries of right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70241",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70242",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70243",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70244",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70245",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70248",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70249",
+        "Code Description":"Atherosclerosis of native arteries of left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70291",
+        "Code Description":"Other atherosclerosis of native arteries of extremities, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70292",
+        "Code Description":"Other atherosclerosis of native arteries of extremities, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70293",
+        "Code Description":"Other atherosclerosis of native arteries of extremities, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70298",
+        "Code Description":"Other atherosclerosis of native arteries of extremities, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70299",
+        "Code Description":"Other atherosclerosis of native arteries of extremities, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70301",
+        "Code Description":"Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70302",
+        "Code Description":"Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70303",
+        "Code Description":"Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70308",
+        "Code Description":"Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70309",
+        "Code Description":"Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70311",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70312",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70313",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70318",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70319",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70321",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70322",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70323",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70328",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70329",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70331",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70332",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70333",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70334",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70335",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70338",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70339",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70341",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70342",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70343",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70344",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70345",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70348",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70349",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7035",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of other extremity with ulceration"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70361",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70362",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70363",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70368",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70369",
+        "Code Description":"Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70391",
+        "Code Description":"Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70392",
+        "Code Description":"Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70393",
+        "Code Description":"Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70398",
+        "Code Description":"Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70399",
+        "Code Description":"Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70411",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70412",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70413",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70418",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70419",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70431",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70432",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70433",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70434",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70435",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70438",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70439",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70441",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70442",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70443",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70444",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70445",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70448",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70449",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7045",
+        "Code Description":"Atherosclerosis of autologous vein bypass graft(s) of other extremity with ulceration"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70511",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70512",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70513",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70518",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70519",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70521",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70522",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70523",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70531",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70532",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70533",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70534",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70535",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70538",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70539",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70541",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70542",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70543",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70544",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70545",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70548",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70549",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7055",
+        "Code Description":"Atherosclerosis of nonautologous biological bypass graft(s) of other extremity with ulceration"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70611",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70612",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70613",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70618",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70619",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70631",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70632",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70633",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70634",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70635",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70638",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70639",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70641",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70642",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70643",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70644",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70645",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70648",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70649",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7065",
+        "Code Description":"Atherosclerosis of nonbiological bypass graft(s) of other extremity with ulceration"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70711",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, right leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70712",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, left leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70713",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, bilateral legs"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70718",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, other extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70719",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, unspecified extremity"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70731",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70732",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70733",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70734",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70735",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70738",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70739",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70741",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of thigh"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70742",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of calf"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70743",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of ankle"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70744",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of heel and midfoot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70745",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of other part of foot"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70748",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of other part of lower leg"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I70749",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of unspecified site"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7075",
+        "Code Description":"Atherosclerosis of other type of bypass graft(s) of other extremity with ulceration"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7100",
+        "Code Description":"Dissection of unspecified site of aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I71010",
+        "Code Description":"Dissection of ascending aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I71011",
+        "Code Description":"Dissection of aortic arch"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I71012",
+        "Code Description":"Dissection of descending thoracic aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I71019",
+        "Code Description":"Dissection of thoracic aorta, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7102",
+        "Code Description":"Dissection of abdominal aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7103",
+        "Code Description":"Dissection of thoracoabdominal aorta"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7110",
+        "Code Description":"Thoracic aortic aneurysm, ruptured, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7111",
+        "Code Description":"Aneurysm of the ascending aorta, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7112",
+        "Code Description":"Aneurysm of the aortic arch, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7113",
+        "Code Description":"Aneurysm of the descending thoracic aorta, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7130",
+        "Code Description":"Abdominal aortic aneurysm, ruptured, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7150",
+        "Code Description":"Thoracoabdominal aortic aneurysm, ruptured, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7151",
+        "Code Description":"Supraceliac aneurysm of the thoracoabdominal aorta, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7152",
+        "Code Description":"Paravisceral aneurysm of the thoracoabdominal aorta, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I718",
+        "Code Description":"Aortic aneurysm of unspecified site, ruptured"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I7389",
+        "Code Description":"Other specified peripheral vascular diseases"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I739",
+        "Code Description":"Peripheral vascular disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I791",
+        "Code Description":"Aortitis in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-cm",
+        "Code":"I798",
+        "Code Description":"Other disorders of arteries, arterioles and capillaries in diseases classified elsewhere"
+    }
+]

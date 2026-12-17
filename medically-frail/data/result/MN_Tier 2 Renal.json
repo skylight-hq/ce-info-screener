@@ -1,0 +1,657 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N021",
+        "Code Description":"Recurrent and persistent hematuria with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B2",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with focal and segmental glomerular lesion"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N031",
+        "Code Description":"Chronic nephritic syndrome with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N041",
+        "Code Description":"Nephrotic syndrome with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0420",
+        "Code Description":"Nephrotic syndrome with diffuse membranous glomerulonephritis,\nunspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0421",
+        "Code Description":"Primary membranous nephropathy with nephrotic syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0422",
+        "Code Description":"Secondary membranous nephropathy with nephrotic syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0429",
+        "Code Description":"Other nephrotic syndrome with diffuse membranous\nglomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N043",
+        "Code Description":"Nephrotic syndrome with diffuse mesangial proliferative\nglomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N044",
+        "Code Description":"Nephrotic syndrome with diffuse endocapillary proliferative\nglomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N045",
+        "Code Description":"Nephrotic syndrome with diffuse mesangiocapillary\nglomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N046",
+        "Code Description":"Nephrotic syndrome with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N047",
+        "Code Description":"Nephrotic syndrome with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N048",
+        "Code Description":"Nephrotic syndrome with other morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N049",
+        "Code Description":"Nephrotic syndrome with unspecified morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N04A",
+        "Code Description":"Nephrotic syndrome with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N051",
+        "Code Description":"Unspecified nephritic syndrome with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N061",
+        "Code Description":"Isolated proteinuria with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N071",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N180",
+        "Code Description":"chronic ESRD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N1832",
+        "Code Description":"CKD stage 3b"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N186",
+        "Code Description":"END STAGE RENAL DISEASE"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N189",
+        "Code Description":"Renal failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N289",
+        "Code Description":"kidney (functional) (pelvis)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q613",
+        "Code Description":"Polycystic kidney"
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"5A1D70Z",
+        "Code Description":"Hemodialysis "
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"5A1D60Z",
+        "Code Description":"Peritoneal dialysis "
+    },
+    {
+        "Code Type":"CPT",
+        "Code":"5A1D00Z",
+        "Code Description":"Ultrafiltration "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N19",
+        "Code Description":"Uremia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D631",
+        "Code Description":"Anemia in CKD"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N25",
+        "Code Description":"Renal Osteodystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"D631",
+        "Code Description":"Anemia in chronic kidney disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N010",
+        "Code Description":"Rapidly progressive nephritic syndrome with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N011",
+        "Code Description":"Rapidly progressive nephritic syndrome with focal and segmental glomerular lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N012",
+        "Code Description":"Rapidly progressive nephritic syndrome with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N013",
+        "Code Description":"Rapidly progressive nephritic syndrome with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N014",
+        "Code Description":"Rapidly progressive nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N015",
+        "Code Description":"Rapidly progressive nephritic syndrome with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N016",
+        "Code Description":"Rapidly progressive nephritic syndrome with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N017",
+        "Code Description":"Rapidly progressive nephritic syndrome with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N018",
+        "Code Description":"Rapidly progressive nephritic syndrome with other morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N019",
+        "Code Description":"Rapidly progressive nephritic syndrome with unspecified morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N01A",
+        "Code Description":"Rapidly progressive nephritic syndrome with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N022",
+        "Code Description":"Recurrent and persistent hematuria with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N023",
+        "Code Description":"Recurrent and persistent hematuria with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N024",
+        "Code Description":"Recurrent and persistent hematuria with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N025",
+        "Code Description":"Recurrent and persistent hematuria with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N026",
+        "Code Description":"Recurrent and persistent hematuria with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N027",
+        "Code Description":"Recurrent and persistent hematuria with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02A",
+        "Code Description":"Recurrent and persistent hematuria with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B1",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with glomerular lesion"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B3",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with diffuse membranoproliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B4",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B5",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B6",
+        "Code Description":"Recurrent and persistent immunoglobulin A nephropathy with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N02B9",
+        "Code Description":"Other recurrent and persistent immunoglobulin A nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N030",
+        "Code Description":"Chronic nephritic syndrome with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N032",
+        "Code Description":"Chronic nephritic syndrome with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N033",
+        "Code Description":"Chronic nephritic syndrome with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N034",
+        "Code Description":"Chronic nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N035",
+        "Code Description":"Chronic nephritic syndrome with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N036",
+        "Code Description":"Chronic nephritic syndrome with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N037",
+        "Code Description":"Chronic nephritic syndrome with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N038",
+        "Code Description":"Chronic nephritic syndrome with other morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N039",
+        "Code Description":"Chronic nephritic syndrome with unspecified morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N03A",
+        "Code Description":"Chronic nephritic syndrome with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N040",
+        "Code Description":"Nephrotic syndrome with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N042",
+        "Code Description":"Nephrotic syndrome with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N050",
+        "Code Description":"Unspecified nephritic syndrome with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N052",
+        "Code Description":"Unspecified nephritic syndrome with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N053",
+        "Code Description":"Unspecified nephritic syndrome with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N054",
+        "Code Description":"Unspecified nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N055",
+        "Code Description":"Unspecified nephritic syndrome with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N056",
+        "Code Description":"Unspecified nephritic syndrome with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N057",
+        "Code Description":"Unspecified nephritic syndrome with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N058",
+        "Code Description":"Unspecified nephritic syndrome with other morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N059",
+        "Code Description":"Unspecified nephritic syndrome with unspecified morphologic changes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N05A",
+        "Code Description":"Unspecified nephritic syndrome with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N060",
+        "Code Description":"Isolated proteinuria with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N062",
+        "Code Description":"Isolated proteinuria with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0620",
+        "Code Description":"Isolated proteinuria with diffuse membranous glomerulonephritis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0621",
+        "Code Description":"Primary membranous nephropathy with isolated proteinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0622",
+        "Code Description":"Secondary membranous nephropathy with isolated proteinuria"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N0629",
+        "Code Description":"Other isolated proteinuria with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N063",
+        "Code Description":"Isolated proteinuria with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N064",
+        "Code Description":"Isolated proteinuria with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N065",
+        "Code Description":"Isolated proteinuria with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N066",
+        "Code Description":"Isolated proteinuria with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N067",
+        "Code Description":"Isolated proteinuria with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N068",
+        "Code Description":"Isolated proteinuria with other morphologic lesion"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N069",
+        "Code Description":"Isolated proteinuria with unspecified morphologic lesion"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N06A",
+        "Code Description":"Isolated proteinuria with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N070",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with minor glomerular abnormality"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N072",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with diffuse membranous glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N073",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with diffuse mesangial proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N074",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with diffuse endocapillary proliferative glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N075",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with diffuse mesangiocapillary glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N076",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with dense deposit disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N077",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with diffuse crescentic glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N078",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with other morphologic lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N079",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with unspecified morphologic lesions"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N07A",
+        "Code Description":"Hereditary nephropathy, not elsewhere classified with C3 glomerulonephritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N08",
+        "Code Description":"Glomerular disorders in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N143",
+        "Code Description":"Nephropathy induced by heavy metals"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N144",
+        "Code Description":"Toxic nephropathy, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N150",
+        "Code Description":"Balkan nephropathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N158",
+        "Code Description":"Other specified renal tubulo-interstitial diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N159",
+        "Code Description":"Renal tubulo-interstitial disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N16",
+        "Code Description":"Renal tubulo-interstitial disorders in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N170",
+        "Code Description":"Acute kidney failure with tubular necrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N171",
+        "Code Description":"Acute kidney failure with acute cortical necrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N172",
+        "Code Description":"Acute kidney failure with medullary necrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N178",
+        "Code Description":"Other acute kidney failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N179",
+        "Code Description":"Acute kidney failure, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N183",
+        "Code Description":"Chronic kidney disease, stage 3 (moderate)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N1830",
+        "Code Description":"Chronic kidney disease, stage 3 unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N1831",
+        "Code Description":"Chronic kidney disease, stage 3a"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N251",
+        "Code Description":"Nephrogenic diabetes insipidus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N2589",
+        "Code Description":"Other disorders resulting from impaired renal tubular function"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N259",
+        "Code Description":"Disorder resulting from impaired renal tubular function, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N261",
+        "Code Description":"Atrophy of kidney (terminal)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N262",
+        "Code Description":"Page kidney"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N269",
+        "Code Description":"Renal sclerosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"N990",
+        "Code Description":"Postprocedural (acute) (chronic) kidney failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q6102",
+        "Code Description":"Congenital multiple renal cysts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q6111",
+        "Code Description":"Cystic dilatation of collecting ducts"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q6119",
+        "Code Description":"Other polycystic kidney, infantile type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q612",
+        "Code Description":"Polycystic kidney, adult type"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q614",
+        "Code Description":"Renal dysplasia"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q615",
+        "Code Description":"Medullary cystic kidney"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q618",
+        "Code Description":"Other cystic kidney diseases"
+    }
+]

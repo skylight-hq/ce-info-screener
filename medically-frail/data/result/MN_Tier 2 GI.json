@@ -1,0 +1,1042 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2289",
+        "Code Description":"Esophageal motility disorder "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K251",
+        "Code Description":"Acute gastric ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K252",
+        "Code Description":"Acute gastric ulcer with both hemorrhage and perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K254",
+        "Code Description":"Chronic or unspecified gastric ulcer with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K255",
+        "Code Description":"Chronic or unspecified gastric ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K256",
+        "Code Description":"Chronic or unspecified gastric ulcer with both hemorrhage and\nperforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K261",
+        "Code Description":"Acute duodenal ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K262",
+        "Code Description":"Acute duodenal ulcer with both hemorrhage and perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K264",
+        "Code Description":"Chronic or unspecified duodenal ulcer with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K265",
+        "Code Description":"Chronic or unspecified duodenal ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K266",
+        "Code Description":"Chronic or unspecified duodenal ulcer with both hemorrhage and\nperforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K271",
+        "Code Description":"Acute peptic ulcer, site unspecified, with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K272",
+        "Code Description":"Acute peptic ulcer, site unspecified, with both hemorrhage and\nperforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K274",
+        "Code Description":"Chronic or unspecified peptic ulcer, site unspecified, with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K275",
+        "Code Description":"Chronic or unspecified peptic ulcer, site unspecified, with\nperforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K276",
+        "Code Description":"Chronic or unspecified peptic ulcer, site unspecified, with both\nhemorrhage and perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K281",
+        "Code Description":"Acute gastrojejunal ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K282",
+        "Code Description":"Acute gastrojejunal ulcer with both hemorrhage and perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K284",
+        "Code Description":"Chronic or unspecified gastrojejunal ulcer with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K285",
+        "Code Description":"Chronic or unspecified gastrojejunal ulcer with perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K286",
+        "Code Description":"Chronic or unspecified gastrojejunal ulcer with both hemorrhage\nand perforation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K29",
+        "Code Description":"gastritis and duodenitis with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2901",
+        "Code Description":"acute hemorrhagic gastritis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2931",
+        "Code Description":"Chronic superficial gastritis with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2941",
+        "Code Description":"Chronic atrophic gastritis with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K2951",
+        "Code Description":"Unspecified chronic gastritis with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K31811",
+        "Code Description":"angiodysplasia of stomach with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K3184",
+        "Code Description":"Gastroparesis "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K500",
+        "Code Description":"Crohn's\u00a0disease\u00a0of\u00a0the\u00a0small\u00a0intestine\u00a0without\u00a0complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50012",
+        "Code Description":"Crohn's disease of small intestine with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50013",
+        "Code Description":"Crohn's disease of small intestine with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50014",
+        "Code Description":"Crohn's disease of small intestine with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5010",
+        "Code Description":"Crohn's\u00a0disease\u00a0of\u00a0the\u00a0large\u00a0intestine\u00a0without\u00a0complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50112",
+        "Code Description":"Crohn's disease of large intestine with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50113",
+        "Code Description":"Crohn's disease of large intestine with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50114",
+        "Code Description":"Crohn's disease of large intestine with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50812",
+        "Code Description":"Crohn's disease of both small and large intestine with intestinal\nobstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50813",
+        "Code Description":"Crohn's disease of both small and large intestine with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50814",
+        "Code Description":"Crohn's disease of both small and large intestine with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5090",
+        "Code Description":"Crohn's\u00a0disease,\u00a0unspecified\u00a0"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50912",
+        "Code Description":"Crohn's disease, unspecified, with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50913",
+        "Code Description":"Crohn's disease, unspecified, with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50914",
+        "Code Description":"Crohn's disease, unspecified, with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5100",
+        "Code Description":"Ulcerative (chronic) pancolitis without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51011",
+        "Code Description":"Ulcerative (chronic) pancolitis with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51012",
+        "Code Description":"Ulcerative (chronic) pancolitis with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51013",
+        "Code Description":"Ulcerative (chronic) pancolitis with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51014",
+        "Code Description":"Ulcerative (chronic) pancolitis with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51018",
+        "Code Description":"Ulcerative (chronic) pancolitis with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51019",
+        "Code Description":"Ulcerative (chronic) pancolitis with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5120",
+        "Code Description":"Ulcerative (chronic) proctitis without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51211",
+        "Code Description":"Ulcerative (chronic) proctitis with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51212",
+        "Code Description":"Ulcerative (chronic) proctitis with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51213",
+        "Code Description":"Ulcerative (chronic) proctitis with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51214",
+        "Code Description":"Ulcerative (chronic) proctitis with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51218",
+        "Code Description":"Ulcerative (chronic) proctitis with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51219",
+        "Code Description":"Ulcerative (chronic) proctitis with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5130",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51311",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51312",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51313",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51314",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51318",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51412",
+        "Code Description":"Inflammatory polyps of colon with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51413",
+        "Code Description":"Inflammatory polyps of colon with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51414",
+        "Code Description":"Inflammatory polyps of colon with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51512",
+        "Code Description":"Left sided colitis with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51513",
+        "Code Description":"Left sided colitis with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51514",
+        "Code Description":"Left sided colitis with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51812",
+        "Code Description":"Other ulcerative colitis with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51813",
+        "Code Description":"Other ulcerative colitis with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51814",
+        "Code Description":"Other ulcerative colitis with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51912",
+        "Code Description":"Ulcerative colitis, unspecified with intestinal obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51913",
+        "Code Description":"Ulcerative colitis, unspecified with fistula"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51914",
+        "Code Description":"Ulcerative colitis, unspecified with abscess"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K55012",
+        "Code Description":"Diffuse acute (reversible) ischemia of small intestine"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5532",
+        "Code Description":"Stage 2 necrotizing enterocolitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5533",
+        "Code Description":"Stage 3 necrotizing enterocolitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K56601",
+        "Code Description":"Complete intestinal obstruction, unspecified as to cause"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K57",
+        "Code Description":"diverticular disease with hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5701",
+        "Code Description":"diverticular disease with perforation and abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5711",
+        "Code Description":"Diverticulosis of small intestine without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5721",
+        "Code Description":"Diverticulitis of large intestine with perforation and abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5731",
+        "Code Description":"Diverticulosis of large intesting without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5733",
+        "Code Description":"Diverticulitis of large intestine without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5741",
+        "Code Description":"Diverticulitis of both small and large intestine with perforation and abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5751",
+        "Code Description":"Diverticulosis of both small and large intestine without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5753",
+        "Code Description":"Diverticulitis of both small and large intestine without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5781",
+        "Code Description":"Diverticulitis of intestine, part unspecified, with perforation and abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5791",
+        "Code Description":"Diverticulosis of intestine, part unspecified, without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5793",
+        "Code Description":"Diverticulitis of intestine, part unspecified, without perforation or abscess with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K592",
+        "Code Description":"Neurogenic bowel "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5931",
+        "Code Description":"Toxic megacolon"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5989",
+        "Code Description":"Intestinal Pseudo-obstruction "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K625",
+        "Code Description":"hemorrhage of anus and rectum"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K631",
+        "Code Description":"Perforation of intestine (nontraumatic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K700",
+        "Code Description":"Alcoholic Fatty Liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7011",
+        "Code Description":"Alcoholic hepatitis with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K702",
+        "Code Description":"Alcoholic Fibrosis and Sclerosis of Liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7030",
+        "Code Description":"Alcoholic cirrhosis of liver without ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7031",
+        "Code Description":"Alcoholic cirrhosis of liver with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7040",
+        "Code Description":"Alcoholic hepatic failure without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K710",
+        "Code Description":"Toxic liver disease with cholestasis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7111",
+        "Code Description":"Toxic liver disease with hepatic necrosis, with coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K712",
+        "Code Description":"Toxic liver disease with acute hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K713",
+        "Code Description":"Toxic liver disease with chronic persistent hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K714",
+        "Code Description":"Toxic liver disease with chronic lobular hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7150",
+        "Code Description":"Toxic liver disease with chronic active hepatitis without ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7151",
+        "Code Description":"Toxic liver disease with chronic active hepatitis with ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K716",
+        "Code Description":"Toxic liver disease with hepatitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K717",
+        "Code Description":"Toxic liver disease with fibrosis and cirrhosis of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K718",
+        "Code Description":"Toxic liver disease with other disorders of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K72",
+        "Code Description":"hepatic failure, acute and chronic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7200",
+        "Code Description":"Acute and subacute hepatic failure without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7210",
+        "Code Description":"Chronic hepatic failure without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7210-K7291",
+        "Code Description":"liver failure (acute\/chronic)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7290",
+        "Code Description":"Hepatic failure, unspecified without coma"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K730",
+        "Code Description":"Chronic persistent hepatitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K731",
+        "Code Description":"Chronic lobular hepatitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K732",
+        "Code Description":"Chronic active hepatitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K738",
+        "Code Description":"Other chronic hepatitis, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K739",
+        "Code Description":"Chronic hepatitis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K740",
+        "Code Description":"Hepatic fibrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7401",
+        "Code Description":"Hepatic fibrosis, early fibrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7402",
+        "Code Description":"Hepatic fibrosis, advanced fibrosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K741",
+        "Code Description":"Hepatic sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K742",
+        "Code Description":"Hepatic fibrosis with hepatic sclerosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K743",
+        "Code Description":"Primary biliary cirrhosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K744",
+        "Code Description":"Secondary biliary cirrhosis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K745",
+        "Code Description":"Biliary cirrhosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7460",
+        "Code Description":"Unspecified cirrhosis of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7469",
+        "Code Description":"Other cirrhosis of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K750",
+        "Code Description":"Abscess of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K751",
+        "Code Description":"Phlebitis of portal vein"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K754",
+        "Code Description":"Autoimmune hepatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7581",
+        "Code Description":"Nonalcoholic steatohepatitis (NASH)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K762",
+        "Code Description":"Central hemorrhagic necrosis of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K765",
+        "Code Description":"Hepatic veno-occlusive disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K766",
+        "Code Description":"Portal hypertension"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K767",
+        "Code Description":"Hepatorenal syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7681",
+        "Code Description":"Hepatopulmonary syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7682",
+        "Code Description":"Hepatic encephalopathy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8030",
+        "Code Description":"Calculus of bile duct with cholangitis, unspecified, without obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8031",
+        "Code Description":"Calculus of bile duct with cholangitis, unspecified, with obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8032",
+        "Code Description":"Calculus of bile duct with acute cholangitis without obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8033",
+        "Code Description":"Calculus of bile duct with acute cholangitis with obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8034",
+        "Code Description":"Calculus of bile duct with chronic cholangitis without obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8035",
+        "Code Description":"Calculus of bile duct with chronic cholangitis with obstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8036",
+        "Code Description":"Calculus of bile duct with acute and chronic cholangitis without\nobstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8037",
+        "Code Description":"Calculus of bile duct with acute and chronic cholangitis with\nobstruction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K830",
+        "Code Description":"Cholangitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8301",
+        "Code Description":"Primary sclerosing cholangitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K8309",
+        "Code Description":"Other cholangitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K860",
+        "Code Description":"Alcohol-induced chronic pancreatitis"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9081",
+        "Code Description":"Whipple's disease"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K90821",
+        "Code Description":"Short bowel syndrome with colon in continuity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K90822",
+        "Code Description":"Short bowel syndrome without colon in continuity"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K90829",
+        "Code Description":"Short bowel syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9083",
+        "Code Description":"Intestinal failure"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K909",
+        "Code Description":"Intestinal malabsorption (unspecified) "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K912",
+        "Code Description":"Postsurgical malabsorption "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9430",
+        "Code Description":"Esophagostomy complications, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9431",
+        "Code Description":"Esophagostomy hemorrhage"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9432",
+        "Code Description":"Esophagostomy infection"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9433",
+        "Code Description":"Esophagostomy malfunction"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K9439",
+        "Code Description":"Other complications of esophagostomy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R180",
+        "Code Description":"Malignant ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R188",
+        "Code Description":"ascites"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I85",
+        "Code Description":"esophageal varices "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I8501",
+        "Code Description":"Esophageal varices with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I8511",
+        "Code Description":"Secondary esophageal varices with bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"I864",
+        "Code Description":"Gastric varices"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5000",
+        "Code Description":"Crohn's disease of small intestine without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50011",
+        "Code Description":"Crohn's disease of small intestine with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50018",
+        "Code Description":"Crohn's disease of small intestine with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50019",
+        "Code Description":"Crohn's disease of small intestine with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50111",
+        "Code Description":"Crohn's disease of large intestine with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50118",
+        "Code Description":"Crohn's disease of large intestine with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50119",
+        "Code Description":"Crohn's disease of large intestine with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5080",
+        "Code Description":"Crohn's disease of both small and large intestine without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50811",
+        "Code Description":"Crohn's disease of both small and large intestine with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50818",
+        "Code Description":"Crohn's disease of both small and large intestine with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50819",
+        "Code Description":"Crohn's disease of both small and large intestine with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50911",
+        "Code Description":"Crohn's disease, unspecified, with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50918",
+        "Code Description":"Crohn's disease, unspecified, with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K50919",
+        "Code Description":"Crohn's disease, unspecified, with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51319",
+        "Code Description":"Ulcerative (chronic) rectosigmoiditis with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51518",
+        "Code Description":"Left sided colitis with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5180",
+        "Code Description":"Other ulcerative colitis without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51811",
+        "Code Description":"Other ulcerative colitis with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51818",
+        "Code Description":"Other ulcerative colitis with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51819",
+        "Code Description":"Other ulcerative colitis with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K5190",
+        "Code Description":"Ulcerative colitis, unspecified, without complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51911",
+        "Code Description":"Ulcerative colitis, unspecified with rectal bleeding"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51918",
+        "Code Description":"Ulcerative colitis, unspecified with other complication"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K51919",
+        "Code Description":"Ulcerative colitis, unspecified with unspecified complications"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K719",
+        "Code Description":"Toxic liver disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7400",
+        "Code Description":"Hepatic fibrosis, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7589",
+        "Code Description":"Other specified inflammatory liver diseases"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K759",
+        "Code Description":"Inflammatory liver disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K760",
+        "Code Description":"Fatty (change of) liver, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K761",
+        "Code Description":"Chronic passive congestion of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K763",
+        "Code Description":"Infarction of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K7689",
+        "Code Description":"Other specified diseases of liver"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K769",
+        "Code Description":"Liver disease, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"K77",
+        "Code Description":"Liver disorders in diseases classified elsewhere"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R160",
+        "Code Description":"Hepatomegaly, not elsewhere classified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"R162",
+        "Code Description":"Hepatomegaly with splenomegaly, not elsewhere classified"
+    }
+]

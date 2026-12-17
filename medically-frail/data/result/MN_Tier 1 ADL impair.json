@@ -1,0 +1,607 @@
+[
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8251",
+        "Code Description":"Quadriplegia, C1-C4 complete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8252",
+        "Code Description":"Quadriplegia, C1-C4 incomplete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8253",
+        "Code Description":"Quadriplegia, C5-C7 complete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8354",
+        "Code Description":"Quadriplegia, C5-C7 incomplete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G830",
+        "Code Description":"Diplegia of upper limbs"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8101",
+        "Code Description":"Flaccid hemiplegia affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8102",
+        "Code Description":"Flaccid hemiplegia affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8111",
+        "Code Description":"Spastic hemiplegia affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8112",
+        "Code Description":"Spastic hemiplegia affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8191",
+        "Code Description":"Hemiplegia, unspecified affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8192",
+        "Code Description":"Hemiplegia, unspecified affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H54.0",
+        "Code Description":"Blindness, both eyes"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H54.1",
+        "Code Description":"Blindness, one eye, low vision other eye"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H54.8",
+        "Code Description":"Legal blindness"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H91.3",
+        "Code Description":"Deaf nonspeaking, not elsewhere classified"
+    },
+    {
+        "Code Type":"CPT ",
+        "Code":69930,
+        "Code Description":"Cochlear implant initial placement"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F71",
+        "Code Description":"Moderate intellectual disabilities "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F72",
+        "Code Description":"Severe intellectual disabilities "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F73",
+        "Code Description":"Profound intellectual disabilities "
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0151",
+        "Code Description":"Vascular dementia with behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01511",
+        "Code Description":"Vascular dementia, unspecified severity, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01518",
+        "Code Description":"Vascular dementia, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0152",
+        "Code Description":"Vascular dementia, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0153",
+        "Code Description":"Vascular dementia, unspecified severity, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0154",
+        "Code Description":"Vascular dementia, unspecified severity, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B11",
+        "Code Description":"Vascular dementia, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B18",
+        "Code Description":"Vascular dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B2",
+        "Code Description":"Vascular dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B3",
+        "Code Description":"Vascular dementia, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01B4",
+        "Code Description":"Vascular dementia, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C0",
+        "Code Description":"Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C11",
+        "Code Description":"Vascular dementia, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C18",
+        "Code Description":"Vascular dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C2",
+        "Code Description":"Vascular dementia, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C3",
+        "Code Description":"Vascular dementia, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01C4",
+        "Code Description":"Vascular dementia, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0281",
+        "Code Description":"Dementia oth diseas class w\/behavioral disturb"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02811",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02818",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0282",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0283",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0284",
+        "Code Description":"Dementia in other diseases classified elsewhere, unspecified severity, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B11",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B18",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B2",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B3",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02B4",
+        "Code Description":"Dementia in other diseases classified elsewhere, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C0",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C11",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C18",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C2",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C3",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02C4",
+        "Code Description":"Dementia in other diseases classified elsewhere, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F0391",
+        "Code Description":"Unspecified dementia with behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B11",
+        "Code Description":"Unspecified dementia, moderate, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B18",
+        "Code Description":"Unspecified dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B2",
+        "Code Description":"Unspecified dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B3",
+        "Code Description":"Unspecified dementia, moderate, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03B4",
+        "Code Description":"Unspecified dementia, moderate, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C0",
+        "Code Description":"Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C11",
+        "Code Description":"Unspecified dementia, severe, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C18",
+        "Code Description":"Unspecified dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C2",
+        "Code Description":"Unspecified dementia, severe, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C3",
+        "Code Description":"Unspecified dementia, severe, with mood disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F03C4",
+        "Code Description":"Unspecified dementia, severe, with anxiety"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G300",
+        "Code Description":"Alzheimer's disease with early onset"
+    },
+    {
+        "Code Type":"HCPCS Level II",
+        "Code":"S5102",
+        "Code Description":"Day care services, adult; per diem"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z74.1",
+        "Code Description":"Need for assistance with personal care"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z74.2",
+        "Code Description":"Need for assist at home & no house memb able to render care"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Z74.3",
+        "Code Description":"Need for continuous supervision"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"z74.01",
+        "Code Description":"Bed confinement status"
+    },
+    {
+        "Code Type":"HCPCS",
+        "Code":"H0019",
+        "Code Description":"long term residential"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A11",
+        "Code Description":"Vascular dementia, mild, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A18",
+        "Code Description":"Vascular dementia, mild, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F01A2",
+        "Code Description":"Vascular dementia, mild, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A11",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with agitation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A18",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with other behavioral disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"F02A2",
+        "Code Description":"Dementia in other diseases classified elsewhere, mild, with psychotic disturbance"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G7101",
+        "Code Description":"Duchenne or Becker muscular dystrophy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G800",
+        "Code Description":"Spastic quadriplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G801",
+        "Code Description":"Spastic diplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G802",
+        "Code Description":"Spastic hemiplegic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G803",
+        "Code Description":"Athetoid cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G804",
+        "Code Description":"Ataxic cerebral palsy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8221",
+        "Code Description":"Paraplegia Complete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8250",
+        "Code Description":"Quadriplegia, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8311",
+        "Code Description":"Monoplegia lower limb right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8312",
+        "Code Description":"Monoplegia lower limb left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8321",
+        "Code Description":"Monoplegia upper limb right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8322",
+        "Code Description":"Monoplegia upper limb left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8331",
+        "Code Description":"Monoplegia uns affecting right dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8332",
+        "Code Description":"Monoplegia uns affecting left dominant side"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"M623",
+        "Code Description":"Immobility syndrome paraplegic"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q050",
+        "Code Description":"Cervical spina bifida with hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q051",
+        "Code Description":"Thoracic spina bifida with hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q052",
+        "Code Description":"Lumbar spina bifida with hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q053",
+        "Code Description":"Sacral spina bifida with hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q054",
+        "Code Description":"Unspecified spina bifida with hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q0701",
+        "Code Description":"Arnold-Chiari Syndrome With Spina Bifida"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q0702",
+        "Code Description":"Arnold-Chiari Syndrome with Hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q0703",
+        "Code Description":"Arnold-Chiari Syndrome With Spina Bifida And Hydrocephalus"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q8711",
+        "Code Description":"Prader-Willi Syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q900",
+        "Code Description":"Trisomy 21, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q901",
+        "Code Description":"Trisomy 21, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q902",
+        "Code Description":"Trisomy 21, translocation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q909",
+        "Code Description":"Down syndrome, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q910",
+        "Code Description":"Trisomy 18, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q911",
+        "Code Description":"Trisomy 18, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q912",
+        "Code Description":"Trisomy 18, translocation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q913",
+        "Code Description":"Trisomy 18, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q914",
+        "Code Description":"Trisomy 13, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q915",
+        "Code Description":"Trisomy 13, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q916",
+        "Code Description":"Trisomy 13, translocation"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q917",
+        "Code Description":"Trisomy 13, unspecified"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q921",
+        "Code Description":"Whole chromosome trisomy, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q927",
+        "Code Description":"Triploidy and polyploidy"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q934 ",
+        "Code Description":"Cri-du-chat syndrome (5p deletion)"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9351 ",
+        "Code Description":"Angelman syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"Q9352",
+        "Code Description":"Phelan-McDermid syndrome"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"G8254",
+        "Code Description":"Quadriplegia, C5-C7 incomplete"
+    },
+    {
+        "Code Type":"ICD-10-CM",
+        "Code":"H913",
+        "Code Description":"Deaf nonspeaking, not elsewhere classified"
+    }
+]

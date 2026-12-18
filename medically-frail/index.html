@@ -180,6 +180,7 @@
     <div class="tab-bar" role="tablist" aria-label="Qualifying medical conditions">
       <h2 class="tab-title active" role="tab" tabindex="0" aria-selected="true" data-target="search">Search</h2>
       <h2 class="tab-title" role="tab" tabindex="0" aria-selected="false" data-target="tier-1">Tier 1</h2>
+      <h2 class="tab-title" role="tab" tabindex="0" aria-selected="false" data-target="tier-2">Tier 2</h2>
     </div>
 
     <div id="search" class="tab-panel active" role="tabpanel">
@@ -198,6 +199,10 @@
 
     <div id="tier-1" class="tab-panel" role="tabpanel">
       <ul id="tier-1-list"></ul>
+    </div>
+
+    <div id="tier-2" class="tab-panel" role="tabpanel">
+      <ul id="tier-2-list"></ul>
     </div>
 
 
@@ -230,7 +235,7 @@
 
 
     <script>
-      async function loadFrailCodes() {
+      async function loadFrailCodesT1() {
         const response = await fetch('./data/result/MN_Overarching_Tier_1.json');
         const codeList = await response.json();
 
@@ -335,7 +340,121 @@
           seeMoreClicked();
         });
       }
-      loadFrailCodes();
+      async function loadFrailCodesT2() {
+        const [response1, response2] = await Promise.all([
+          fetch('./data/result/MN_Tier_2_Overarch_Util.json'),
+          fetch('./data/result/MN_Tier_2_Overarching_Diag.json')
+        ]);
+        const [codes1, codes2] = await Promise.all([
+          response1.json(),
+          response2.json()
+        ]);
+        const codeListT2 = [...codes1, ...codes2] 
+
+
+        var currentEnd = 0;
+        var currentResults = codeListT2.map(obj => structuredClone(obj));
+
+        window.itemToHTML = function(item) {
+          return item.code + " " + item.description + " (tier" + item.tier + ")";
+        };
+
+        window.fillResults = function(items) {
+          const res2 = document.getElementById('result-list');
+          for (const item of items) {
+            const newEl = document.createElement('li');
+            newEl.innerHTML = itemToHTML(item);
+            res2.appendChild(newEl);
+          }
+        };
+
+        window.seeMoreClicked = function() {
+          fillResults(currentResults.slice(currentEnd, currentEnd + 10));
+          currentEnd += 10;
+          if (currentEnd >= currentResults.length){
+            document.getElementById('see-more').setAttribute('disabled', '');
+          }
+        };
+
+        window.searchSubmitted = function(event) {
+          event.preventDefault();
+          const query = document.getElementById('search-input').value.toLowerCase();
+          currentResults = codeListT2.filter(function(item) {
+            return item.description.toLowerCase().includes(query);
+          });
+          currentEnd = 0;
+          document.getElementById('result-list').innerHTML = '';
+          document.getElementById('see-more').removeAttribute('disabled');
+          document.getElementById('clear-button').disabled = query === '';
+          seeMoreClicked();
+        };
+
+        window.clearClicked = function() {
+          document.getElementById('search-input').value = '';
+          currentResults = codeListT2.map(obj => structuredClone(obj));
+          currentEnd = 0;
+          document.getElementById('result-list').innerHTML = '';
+          document.getElementById('see-more').removeAttribute('disabled');
+          document.getElementById('clear-button').disabled = true;
+          seeMoreClicked();
+        };
+
+        document.querySelector('form').addEventListener('submit', searchSubmitted);
+        document.getElementById('clear-button').addEventListener('click', clearClicked);
+
+        document.getElementById('see-more').addEventListener('click', seeMoreClicked);
+
+        const tabTitles = document.querySelectorAll('.tab-title');
+        const tabPanels = document.querySelectorAll('.tab-panel');
+
+        window.showTab = function(target) {
+          tabPanels.forEach(function(panel) {
+            panel.classList.toggle('active', panel.id === target);
+          });
+          tabTitles.forEach(function(title) {
+            const selected = title.dataset.target === target;
+            title.classList.toggle('active', selected);
+            title.setAttribute('aria-selected', selected ? 'true' : 'false');
+          });
+        };
+
+        window.showTier2 = function() {
+          currentResults = codeListT2.filter(function(item) {
+            return item.tier === 2;
+          });
+          const list = document.getElementById('tier-2-list');
+          list.innerHTML = '';
+          currentResults.forEach(function(item) {
+            const newEl = document.createElement('li');
+            newEl.innerHTML = itemToHTML(item);
+            list.appendChild(newEl);
+          });
+        };
+
+        tabTitles.forEach(function(title) {
+          title.addEventListener('click', function() {
+            showTab(title.dataset.target);
+            if (title.dataset.target === 'tier-2') {
+              showTier2();
+            }
+          });
+          title.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              showTab(title.dataset.target);
+              if (title.dataset.target === 'tier-2') {
+                showTier2();
+              }
+            }
+          });
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+          seeMoreClicked();
+        });
+      }
+      loadFrailCodesT1();
+      loadFrailCodesT2();
       
     </script>
   </body>

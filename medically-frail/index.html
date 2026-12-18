@@ -230,229 +230,113 @@
 
 
     <script>
-      const codeList = [
-        {
-          codeType: "ICD-10-CM",
-          code: "F19250",
-          tier: 1,
-          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PSYCH D/O W/DEL",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F19251",
-          tier: 1,
-          description: "OTH PSYCHOACTV SBSTNC DEPND IND PSYCH D/O HALLUC",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F1926",
-          tier: 1,
-          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST AMNES",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F1927",
-          tier: 1,
-          description: "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST DEMENT",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F1997",
-          tier: 1,
-          description:
-            "Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "K7011",
-          tier: 1,
-          description: "Alcoholic hepatitis with ascites",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "K7031",
-          tier: 1,
-          description: "Alcoholic cirrhosis of liver with ascites",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F10221",
-          tier: 1,
-          description: "ALCOHOL DEPENDENCE WITH INTOXICATION DELIRIUM",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F10259",
-          tier: 1,
-          description: "ALCOHOL DEPENDENCE W/INDUCED PSYCHOTIC D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F11259",
-          tier: 1,
-          description: "OPIOID DEPEND W/INDUCD PSYCHOTIC D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F12259",
-          tier: 1,
-          description: "CANNABIS DEPENDENCE W/PSYCHOTIC DISORDER UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F14259",
-          tier: 1,
-          description: "COCAINE DEPENDENCE W/INDUCED PSYCHOT D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F15259",
-          tier: 1,
-          description: "OTH STIMULANT DEPEND W/INDUCED PSYCHOT D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F16259",
-          tier: 1,
-          description: "HALLUCINOGEN DEPENDENCE W/INDUCD PSYCHOT D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F18259",
-          tier: 1,
-          description: "INHALANT DEPEND W/INHAL-INDUCD PSYCHOT D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F19259",
-          tier: 1,
-          description: "OTH PSYCHOACTV SBSTNC DEPEND INDUC PSYCH D/O UNS",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "I426",
-          tier: 1,
-          description: "Alcoholic cardiomyopathy",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "K7040",
-          tier: 1,
-          description: "Alcoholic hepatic failure without coma",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F061",
-          tier: 1,
-          description: "Catatonic disorder due to known physiological condition",
-        },
-        {
-          codeType: "ICD-10-CM",
-          code: "F50012",
-          tier: 1,
-          description: "Anorexia nervosa, restricting type, severe",
-        },
-      ];
-      var currentEnd = 0;
-      var currentResults = codeList.map(obj => structuredClone(obj));
+      async function loadFrailCodes() {
+        const response = await fetch('./data/result/MN_Overarching_Tier_1.json');
+        const codeList = await response.json();
 
-      window.itemToHTML = function(item) {
-        return item.code + " " + item.description + " (tier" + item.tier + ")";
-      };
+        var currentEnd = 0;
+        var currentResults = codeList.map(obj => structuredClone(obj));
 
-      window.fillResults = function(items) {
-        const res = document.getElementById('result-list');
-        for (const item of items) {
-          const newEl = document.createElement('li');
-          newEl.innerHTML = itemToHTML(item);
-          res.appendChild(newEl);
-        }
-      };
+        window.itemToHTML = function(item) {
+          return item.code + " " + item.description + " (tier" + item.tier + ")";
+        };
 
-      window.seeMoreClicked = function() {
-        fillResults(currentResults.slice(currentEnd, currentEnd + 10));
-        currentEnd += 10;
-        if (currentEnd >= currentResults.length){
-          document.getElementById('see-more').setAttribute('disabled', '');
-        }
-      };
-
-      window.searchSubmitted = function(event) {
-        event.preventDefault();
-        const query = document.getElementById('search-input').value.toLowerCase();
-        currentResults = codeList.filter(function(item) {
-          return item.description.toLowerCase().includes(query);
-        });
-        currentEnd = 0;
-        document.getElementById('result-list').innerHTML = '';
-        document.getElementById('see-more').removeAttribute('disabled');
-        document.getElementById('clear-button').disabled = query === '';
-        seeMoreClicked();
-      };
-
-      window.clearClicked = function() {
-        document.getElementById('search-input').value = '';
-        currentResults = codeList.map(obj => structuredClone(obj));
-        currentEnd = 0;
-        document.getElementById('result-list').innerHTML = '';
-        document.getElementById('see-more').removeAttribute('disabled');
-        document.getElementById('clear-button').disabled = true;
-        seeMoreClicked();
-      };
-
-      document.querySelector('form').addEventListener('submit', searchSubmitted);
-      document.getElementById('clear-button').addEventListener('click', clearClicked);
-
-      document.getElementById('see-more').addEventListener('click', seeMoreClicked);
-
-      const tabTitles = document.querySelectorAll('.tab-title');
-      const tabPanels = document.querySelectorAll('.tab-panel');
-
-      window.showTab = function(target) {
-        tabPanels.forEach(function(panel) {
-          panel.classList.toggle('active', panel.id === target);
-        });
-        tabTitles.forEach(function(title) {
-          const selected = title.dataset.target === target;
-          title.classList.toggle('active', selected);
-          title.setAttribute('aria-selected', selected ? 'true' : 'false');
-        });
-      };
-
-      window.showTier1 = function() {
-        currentResults = codeList.filter(function(item) {
-          return item.tier === 1;
-        });
-        const list = document.getElementById('tier-1-list');
-        list.innerHTML = '';
-        currentResults.forEach(function(item) {
-          const newEl = document.createElement('li');
-          newEl.innerHTML = itemToHTML(item);
-          list.appendChild(newEl);
-        });
-      };
-
-      tabTitles.forEach(function(title) {
-        title.addEventListener('click', function() {
-          showTab(title.dataset.target);
-          if (title.dataset.target === 'tier-1') {
-            showTier1();
+        window.fillResults = function(items) {
+          const res = document.getElementById('result-list');
+          for (const item of items) {
+            const newEl = document.createElement('li');
+            newEl.innerHTML = itemToHTML(item);
+            res.appendChild(newEl);
           }
-        });
-        title.addEventListener('keydown', function(event) {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
+        };
+
+        window.seeMoreClicked = function() {
+          fillResults(currentResults.slice(currentEnd, currentEnd + 10));
+          currentEnd += 10;
+          if (currentEnd >= currentResults.length){
+            document.getElementById('see-more').setAttribute('disabled', '');
+          }
+        };
+
+        window.searchSubmitted = function(event) {
+          event.preventDefault();
+          const query = document.getElementById('search-input').value.toLowerCase();
+          currentResults = codeList.filter(function(item) {
+            return item.description.toLowerCase().includes(query);
+          });
+          currentEnd = 0;
+          document.getElementById('result-list').innerHTML = '';
+          document.getElementById('see-more').removeAttribute('disabled');
+          document.getElementById('clear-button').disabled = query === '';
+          seeMoreClicked();
+        };
+
+        window.clearClicked = function() {
+          document.getElementById('search-input').value = '';
+          currentResults = codeList.map(obj => structuredClone(obj));
+          currentEnd = 0;
+          document.getElementById('result-list').innerHTML = '';
+          document.getElementById('see-more').removeAttribute('disabled');
+          document.getElementById('clear-button').disabled = true;
+          seeMoreClicked();
+        };
+
+        document.querySelector('form').addEventListener('submit', searchSubmitted);
+        document.getElementById('clear-button').addEventListener('click', clearClicked);
+
+        document.getElementById('see-more').addEventListener('click', seeMoreClicked);
+
+        const tabTitles = document.querySelectorAll('.tab-title');
+        const tabPanels = document.querySelectorAll('.tab-panel');
+
+        window.showTab = function(target) {
+          tabPanels.forEach(function(panel) {
+            panel.classList.toggle('active', panel.id === target);
+          });
+          tabTitles.forEach(function(title) {
+            const selected = title.dataset.target === target;
+            title.classList.toggle('active', selected);
+            title.setAttribute('aria-selected', selected ? 'true' : 'false');
+          });
+        };
+
+        window.showTier1 = function() {
+          currentResults = codeList.filter(function(item) {
+            return item.tier === 1;
+          });
+          const list = document.getElementById('tier-1-list');
+          list.innerHTML = '';
+          currentResults.forEach(function(item) {
+            const newEl = document.createElement('li');
+            newEl.innerHTML = itemToHTML(item);
+            list.appendChild(newEl);
+          });
+        };
+
+        tabTitles.forEach(function(title) {
+          title.addEventListener('click', function() {
             showTab(title.dataset.target);
             if (title.dataset.target === 'tier-1') {
               showTier1();
             }
-          }
+          });
+          title.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              showTab(title.dataset.target);
+              if (title.dataset.target === 'tier-1') {
+                showTier1();
+              }
+            }
+          });
         });
-      });
 
-      document.addEventListener('DOMContentLoaded', function() {
-        seeMoreClicked();
-      });
+        document.addEventListener('DOMContentLoaded', function() {
+          seeMoreClicked();
+        });
+      }
+      loadFrailCodes();
+      
     </script>
   </body>
 

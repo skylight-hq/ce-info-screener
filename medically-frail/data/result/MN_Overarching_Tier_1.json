@@ -1,0 +1,4160 @@
+[
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F10231",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE WITH WITHDRAWAL DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F10250",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE INDUCD PSYCHOT D\/O DELUSION"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F10251",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE INDUCED PSYCHOTIC D\/O HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1026",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE W\/INDUCD-PERSIST AMNESTIC D\/O"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1027",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1097",
+        "tier": 1,
+        "description": "ALCOHOL USE UNS W\/INDUCED-PERSISTING DEMENTIA"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F11221",
+        "tier": 1,
+        "description": "OPIOID DEPEND W\/ INTOXICATION DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1123",
+        "tier": 1,
+        "description": "OPIOID DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F11250",
+        "tier": 1,
+        "description": "OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F11251",
+        "tier": 1,
+        "description": "OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O W\/HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F12221",
+        "tier": 1,
+        "description": "CANNABIS DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F12250",
+        "tier": 1,
+        "description": "CANNABIS DEPENDENCE W\/PSYCHOTIC D\/O W\/DELUSIONS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F12251",
+        "tier": 1,
+        "description": "CANNABIS DEPENDENCE W\/PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F13221",
+        "tier": 1,
+        "description": "SEDATIVE HYP\/ANXIOLYTIC DEPEND W\/INTOX DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F13231",
+        "tier": 1,
+        "description": "SEDATV HYP\/ANXIOLYTIC DEPEND W\/WITHDRWL DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F13250",
+        "tier": 1,
+        "description": "SEDATV HYP\/ANXIOLYTIC DEPEND W\/IND PSYCH D\/O DEL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F13251",
+        "tier": 1,
+        "description": "SEDATV HYP\/ANXIOLYT DEPEND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1326",
+        "tier": 1,
+        "description": "SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST AMNES D\/O"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1327",
+        "tier": 1,
+        "description": "SEDATV HYP\/ANXIOLYT DEPEND IND PERSIST DEMENTIA"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1397",
+        "tier": 1,
+        "description": "Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F14221",
+        "tier": 1,
+        "description": "COCAINE DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1423",
+        "tier": 1,
+        "description": "COCAINE DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F14250",
+        "tier": 1,
+        "description": "COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/DELUSN"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F14251",
+        "tier": 1,
+        "description": "COCAINE DEPENDENCE W\/INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F15221",
+        "tier": 1,
+        "description": "OTHER STIMULANT DEPENDENCE W\/INTOX DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1523",
+        "tier": 1,
+        "description": "OTHER STIMULANT DEPENDENCE WITH WITHDRAWAL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F15250",
+        "tier": 1,
+        "description": "OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O W\/DEL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F15251",
+        "tier": 1,
+        "description": "OTH STIMULANT DEPEND INDUC PSYCHOT D\/O W\/HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F16221",
+        "tier": 1,
+        "description": "HALLUCINOGEN DEPENDENCE W\/INTOX W\/DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F16250",
+        "tier": 1,
+        "description": "HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/DELUSION"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F16251",
+        "tier": 1,
+        "description": "HALLUCINOGEN DEPEND INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1817",
+        "tier": 1,
+        "description": "INHALANT ABUSE WITH INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F18221",
+        "tier": 1,
+        "description": "INHALANT DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F18250",
+        "tier": 1,
+        "description": "INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/DELUSIONS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F18251",
+        "tier": 1,
+        "description": "INHALANT DEPEND W\/INDUC PSYCHOT D\/O W\/HALLUCIN"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1827",
+        "tier": 1,
+        "description": "INHALANT DEPENDENCE W\/INHALANT-INDUCED DEMENTIA"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1916",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC ABUS IND PERSIST AMNES D\/O"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1917",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC ABUSE INDUC PERSIST DEMENT"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F19221",
+        "tier": 1,
+        "description": "OTH PSYCHOACTIVE SBSTNC DEPEND INTOX DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F19231",
+        "tier": 1,
+        "description": "OTH PSYCHOACTIVE SBSTNC DEPEND WITH W\/D DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F19250",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC DEPEND IND PSYCH D\/O W\/DEL"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F19251",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC DEPND IND PSYCH D\/O HALLUC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1926",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST AMNES"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1927",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC DEPEND IND PERSIST DEMENT"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F1997",
+        "tier": 1,
+        "description": "Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia                                                                                                                                                          "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7011",
+        "tier": 1,
+        "description": "Alcoholic hepatitis with ascites"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7031",
+        "tier": 1,
+        "description": "Alcoholic cirrhosis of liver with ascites"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F10221",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE WITH INTOXICATION DELIRIUM"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F10259",
+        "tier": 1,
+        "description": "ALCOHOL DEPENDENCE W\/INDUCED PSYCHOTIC D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F11259",
+        "tier": 1,
+        "description": "OPIOID DEPEND W\/INDUCD PSYCHOTIC D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F12259",
+        "tier": 1,
+        "description": "CANNABIS DEPENDENCE W\/PSYCHOTIC DISORDER UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F14259",
+        "tier": 1,
+        "description": "COCAINE DEPENDENCE W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F15259",
+        "tier": 1,
+        "description": "OTH STIMULANT DEPEND W\/INDUCED PSYCHOT D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F16259",
+        "tier": 1,
+        "description": "HALLUCINOGEN DEPENDENCE W\/INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F18259",
+        "tier": 1,
+        "description": "INHALANT DEPEND W\/INHAL-INDUCD PSYCHOT D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F19259",
+        "tier": 1,
+        "description": "OTH PSYCHOACTV SBSTNC DEPEND INDUC PSYCH D\/O UNS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I426",
+        "tier": 1,
+        "description": "Alcoholic cardiomyopathy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7040",
+        "tier": 1,
+        "description": "Alcoholic hepatic failure without coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F061",
+        "tier": 1,
+        "description": "Catatonic disorder due to known physiological condition"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F50012",
+        "tier": 1,
+        "description": "Anorexia nervosa, restricting type, severe"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F50013",
+        "tier": 1,
+        "description": "Anorexia nervosa, restricting type, extreme"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F50022",
+        "tier": 1,
+        "description": "Anorexia nervosa, binge eating\/purging type, severe"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F50023",
+        "tier": 1,
+        "description": "Anorexia nervosa, binge eating\/purging type, extreme"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F05",
+        "tier": 1,
+        "description": "Delirium due to known physiological condition"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F060",
+        "tier": 1,
+        "description": "PSYCHOTIC DISORDER W HALLUCIN DUE TO KNOWN PHYSIOL CONDITION"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F062",
+        "tier": 1,
+        "description": "PSYCHOTIC DISORDER W DELUSIONS DUE TO KNOWN PHYSIOL COND"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F24",
+        "tier": 1,
+        "description": "SHARED PSYCHOTIC DISORDER"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F312",
+        "tier": 1,
+        "description": "Bipolar disord, crnt episode manic severe w psych features"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F3013",
+        "tier": 1,
+        "description": "MANIC EPISODE, SEVERE, WITHOUT PSYCHOTIC SYMPTOMS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F3113",
+        "tier": 1,
+        "description": "BIPOLAR DISORD, CRNT EPSD MANIC W\/O PSYCH FEATURES, SEVERE"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F314",
+        "tier": 1,
+        "description": "BIPOLAR DISORD, CRNT EPSD DEPRESS, SEV, W\/O PSYCH FEATURES"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F315",
+        "tier": 1,
+        "description": "Bipolar disord, crnt epsd depress, severe, w psych features"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F3163",
+        "tier": 1,
+        "description": "BIPOLAR DISORD, CRNT EPSD MIXED, SEVERE, W\/O PSYCH FEATURES"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F3164",
+        "tier": 1,
+        "description": "Bipolar disord, crnt episode mixed, severe, w psych features"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F322",
+        "tier": 1,
+        "description": "MAJOR DEPRESSV DISORD, SINGLE EPSD, SEV W\/O PSYCH FEATURES"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F323",
+        "tier": 1,
+        "description": "Major depressv disord, single epsd, severe w psych features"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F332",
+        "tier": 1,
+        "description": "MAJOR DEPRESSV DISORDER, RECURRENT SEVERE W\/O PSYCH FEATURES"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F333",
+        "tier": 1,
+        "description": "MAJOR DEPRESSV DISORDER, RECURRENT, SEVERE W PSYCH SYMPTOMS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F4312",
+        "tier": 1,
+        "description": "POST-TRAUMATIC STRESS DISORDER, CHRONIC"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F5023",
+        "tier": 1,
+        "description": "Bulimia nervosa, severe"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F5024",
+        "tier": 1,
+        "description": "Bulimia nervosa, extreme"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F531",
+        "tier": 1,
+        "description": "Puerperal psychosis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8251",
+        "tier": 1,
+        "description": "Quadriplegia, C1-C4 complete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8252",
+        "tier": 1,
+        "description": "Quadriplegia, C1-C4 incomplete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8253",
+        "tier": 1,
+        "description": "Quadriplegia, C5-C7 complete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8354",
+        "tier": 1,
+        "description": "Quadriplegia, C5-C7 incomplete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G830",
+        "tier": 1,
+        "description": "Diplegia of upper limbs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8101",
+        "tier": 1,
+        "description": "Flaccid hemiplegia affecting right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8102",
+        "tier": 1,
+        "description": "Flaccid hemiplegia affecting left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8111",
+        "tier": 1,
+        "description": "Spastic hemiplegia affecting right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8112",
+        "tier": 1,
+        "description": "Spastic hemiplegia affecting left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8191",
+        "tier": 1,
+        "description": "Hemiplegia, unspecified affecting right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8192",
+        "tier": 1,
+        "description": "Hemiplegia, unspecified affecting left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "H54.0",
+        "tier": 1,
+        "description": "Blindness, both eyes"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "H54.1",
+        "tier": 1,
+        "description": "Blindness, one eye, low vision other eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "H54.8",
+        "tier": 1,
+        "description": "Legal blindness"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "H91.3",
+        "tier": 1,
+        "description": "Deaf nonspeaking, not elsewhere classified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F71",
+        "tier": 1,
+        "description": "Moderate intellectual disabilities "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F72",
+        "tier": 1,
+        "description": "Severe intellectual disabilities "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F73",
+        "tier": 1,
+        "description": "Profound intellectual disabilities "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0151",
+        "tier": 1,
+        "description": "Vascular dementia with behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01511",
+        "tier": 1,
+        "description": "Vascular dementia, unspecified severity, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01518",
+        "tier": 1,
+        "description": "Vascular dementia, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0152",
+        "tier": 1,
+        "description": "Vascular dementia, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0153",
+        "tier": 1,
+        "description": "Vascular dementia, unspecified severity, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0154",
+        "tier": 1,
+        "description": "Vascular dementia, unspecified severity, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01B11",
+        "tier": 1,
+        "description": "Vascular dementia, moderate, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01B18",
+        "tier": 1,
+        "description": "Vascular dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01B2",
+        "tier": 1,
+        "description": "Vascular dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01B3",
+        "tier": 1,
+        "description": "Vascular dementia, moderate, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01B4",
+        "tier": 1,
+        "description": "Vascular dementia, moderate, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C0",
+        "tier": 1,
+        "description": "Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C11",
+        "tier": 1,
+        "description": "Vascular dementia, severe, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C18",
+        "tier": 1,
+        "description": "Vascular dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C2",
+        "tier": 1,
+        "description": "Vascular dementia, severe, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C3",
+        "tier": 1,
+        "description": "Vascular dementia, severe, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01C4",
+        "tier": 1,
+        "description": "Vascular dementia, severe, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0281",
+        "tier": 1,
+        "description": "Dementia oth diseas class w\/behavioral disturb"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02811",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, unspecified severity, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02818",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, unspecified severity, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0282",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, unspecified severity, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0283",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, unspecified severity, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0284",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, unspecified severity, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02B11",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, moderate, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02B18",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, moderate, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02B2",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, moderate, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02B3",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, moderate, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02B4",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, moderate, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C0",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C11",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C18",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C2",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C3",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02C4",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, severe, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F0391",
+        "tier": 1,
+        "description": "Unspecified dementia with behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03B11",
+        "tier": 1,
+        "description": "Unspecified dementia, moderate, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03B18",
+        "tier": 1,
+        "description": "Unspecified dementia, moderate, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03B2",
+        "tier": 1,
+        "description": "Unspecified dementia, moderate, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03B3",
+        "tier": 1,
+        "description": "Unspecified dementia, moderate, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03B4",
+        "tier": 1,
+        "description": "Unspecified dementia, moderate, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C0",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C11",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C18",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C2",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C3",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, with mood disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F03C4",
+        "tier": 1,
+        "description": "Unspecified dementia, severe, with anxiety"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G300",
+        "tier": 1,
+        "description": "Alzheimer's disease with early onset"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Z74.1",
+        "tier": 1,
+        "description": "Need for assistance with personal care"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Z74.2",
+        "tier": 1,
+        "description": "Need for assist at home & no house memb able to render care"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Z74.3",
+        "tier": 1,
+        "description": "Need for continuous supervision"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "z74.01",
+        "tier": 1,
+        "description": "Bed confinement status"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01A11",
+        "tier": 1,
+        "description": "Vascular dementia, mild, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01A18",
+        "tier": 1,
+        "description": "Vascular dementia, mild, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F01A2",
+        "tier": 1,
+        "description": "Vascular dementia, mild, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02A11",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, mild, with agitation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02A18",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, mild, with other behavioral disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F02A2",
+        "tier": 1,
+        "description": "Dementia in other diseases classified elsewhere, mild, with psychotic disturbance"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G7101",
+        "tier": 1,
+        "description": "Duchenne or Becker muscular dystrophy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G803",
+        "tier": 1,
+        "description": "Athetoid cerebral palsy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G804",
+        "tier": 1,
+        "description": "Ataxic cerebral palsy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8221",
+        "tier": 1,
+        "description": "Paraplegia Complete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8250",
+        "tier": 1,
+        "description": "Quadriplegia, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8311",
+        "tier": 1,
+        "description": "Monoplegia lower limb right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8312",
+        "tier": 1,
+        "description": "Monoplegia lower limb left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8321",
+        "tier": 1,
+        "description": "Monoplegia upper limb right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8322",
+        "tier": 1,
+        "description": "Monoplegia upper limb left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8331",
+        "tier": 1,
+        "description": "Monoplegia uns affecting right dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8332",
+        "tier": 1,
+        "description": "Monoplegia uns affecting left dominant side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "M623",
+        "tier": 1,
+        "description": "Immobility syndrome paraplegic"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q050",
+        "tier": 1,
+        "description": "Cervical spina bifida with hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q051",
+        "tier": 1,
+        "description": "Thoracic spina bifida with hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q052",
+        "tier": 1,
+        "description": "Lumbar spina bifida with hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q053",
+        "tier": 1,
+        "description": "Sacral spina bifida with hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q054",
+        "tier": 1,
+        "description": "Unspecified spina bifida with hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q0701",
+        "tier": 1,
+        "description": "Arnold-Chiari Syndrome With Spina Bifida"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q0702",
+        "tier": 1,
+        "description": "Arnold-Chiari Syndrome with Hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q0703",
+        "tier": 1,
+        "description": "Arnold-Chiari Syndrome With Spina Bifida And Hydrocephalus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q8711",
+        "tier": 1,
+        "description": "Prader-Willi Syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q901",
+        "tier": 1,
+        "description": "Trisomy 21, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q902",
+        "tier": 1,
+        "description": "Trisomy 21, translocation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q909",
+        "tier": 1,
+        "description": "Down syndrome, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q911",
+        "tier": 1,
+        "description": "Trisomy 18, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q912",
+        "tier": 1,
+        "description": "Trisomy 18, translocation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q913",
+        "tier": 1,
+        "description": "Trisomy 18, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q914",
+        "tier": 1,
+        "description": "Trisomy 13, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q915",
+        "tier": 1,
+        "description": "Trisomy 13, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q916",
+        "tier": 1,
+        "description": "Trisomy 13, translocation"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q917",
+        "tier": 1,
+        "description": "Trisomy 13, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q921",
+        "tier": 1,
+        "description": "Whole chromosome trisomy, mosaicism (mitotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q927",
+        "tier": 1,
+        "description": "Triploidy and polyploidy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q934 ",
+        "tier": 1,
+        "description": "Cri-du-chat syndrome (5p deletion)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q9351 ",
+        "tier": 1,
+        "description": "Angelman syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q9352",
+        "tier": 1,
+        "description": "Phelan-McDermid syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G8254",
+        "tier": 1,
+        "description": "Quadriplegia, C5-C7 incomplete"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "H913",
+        "tier": 1,
+        "description": "Deaf nonspeaking, not elsewhere classified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G1221",
+        "tier": 1,
+        "description": "Amyotrophic lateral sclerosis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G800",
+        "tier": 1,
+        "description": "Spastic quadriplegic cerebral palsy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G801",
+        "tier": 1,
+        "description": "Spastic diplegic cerebral palsy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G802",
+        "tier": 1,
+        "description": "Spastic hemiplegic cerebral palsy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G35C1",
+        "tier": 1,
+        "description": "Active secondary progressive multiple sclerosis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G35B1",
+        "tier": 1,
+        "description": "Active primary progressive multiple sclerosis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G0491",
+        "tier": 1,
+        "description": "Post-infectious encephalitis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40001",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40011",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40019",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40111",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40119",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40201",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40211",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40219",
+        "tier": 1,
+        "description": "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40311",
+        "tier": 1,
+        "description": "Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40319",
+        "tier": 1,
+        "description": "Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40401",
+        "tier": 1,
+        "description": "Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40411",
+        "tier": 1,
+        "description": "Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40419",
+        "tier": 1,
+        "description": "Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40501",
+        "tier": 1,
+        "description": "Epileptic seizures related to external causes, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40801",
+        "tier": 1,
+        "description": "Other epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40803",
+        "tier": 1,
+        "description": "Other epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40804",
+        "tier": 1,
+        "description": "Other epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40811",
+        "tier": 1,
+        "description": "Lennox-Gastaut syndrome, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40813",
+        "tier": 1,
+        "description": "Lennox-Gastaut syndrome, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40814",
+        "tier": 1,
+        "description": "Lennox-Gastaut syndrome, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40821",
+        "tier": 1,
+        "description": "Epileptic spasms, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40823",
+        "tier": 1,
+        "description": "Epileptic spasms, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40824",
+        "tier": 1,
+        "description": "Epileptic spasms, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40833",
+        "tier": 1,
+        "description": "Dravet syndrome, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40834",
+        "tier": 1,
+        "description": "Dravet syndrome, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40841",
+        "tier": 1,
+        "description": "KCNQ2-related epilepsy, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40843",
+        "tier": 1,
+        "description": "KCNQ2-related epilepsy, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40844",
+        "tier": 1,
+        "description": "KCNQ2-related epilepsy, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40901",
+        "tier": 1,
+        "description": "Epilepsy, unspecified, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40911",
+        "tier": 1,
+        "description": "Epilepsy, unspecified, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40919",
+        "tier": 1,
+        "description": "Epilepsy, unspecified, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40A01",
+        "tier": 1,
+        "description": "Absence epileptic syndrome, not intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40A11",
+        "tier": 1,
+        "description": "Absence epileptic syndrome, intractable, with status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G40A19",
+        "tier": 1,
+        "description": "Absence epileptic syndrome, intractable, without status epilepticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G463",
+        "tier": 1,
+        "description": "Brain stem stroke syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G464",
+        "tier": 1,
+        "description": "Cerebellar stroke syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G465",
+        "tier": 1,
+        "description": "Pure motor lacunar syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G702",
+        "tier": 1,
+        "description": "Congenital and developmental myasthenia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G731",
+        "tier": 1,
+        "description": "Lambert-Eaton syndrome in neoplastic disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69031",
+        "tier": 1,
+        "description": "Monoplegia of R dominant upper limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69032",
+        "tier": 1,
+        "description": "Monoplegia of L dominant upper limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69041",
+        "tier": 1,
+        "description": "Monoplegia of R dominant lower limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69042",
+        "tier": 1,
+        "description": "Monoplegia of L dominant lower limb following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69051",
+        "tier": 1,
+        "description": "R dominant Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69052",
+        "tier": 1,
+        "description": "L dominant Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69061",
+        "tier": 1,
+        "description": "R dominant other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69062",
+        "tier": 1,
+        "description": "L dominant other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69131",
+        "tier": 1,
+        "description": "R dominant monoplegia of upper limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69132",
+        "tier": 1,
+        "description": "L dominant monoplegia of upper limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69141",
+        "tier": 1,
+        "description": "R dominant monoplegia of lower limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69142",
+        "tier": 1,
+        "description": "L dominant monoplegia of lower limb following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69151",
+        "tier": 1,
+        "description": "R dominant hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69152",
+        "tier": 1,
+        "description": "L dominant hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69161",
+        "tier": 1,
+        "description": "R dominant other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69162",
+        "tier": 1,
+        "description": "L dominant other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69165",
+        "tier": 1,
+        "description": "bilateral other paralytic syndrome following nontraumatic intracerebral hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69065",
+        "tier": 1,
+        "description": "bilateral other paralytic syndrome following nontraumatic subarachnoid hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69231",
+        "tier": 1,
+        "description": "R dominant monoplegia of upper limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69232",
+        "tier": 1,
+        "description": "L dominant monoplegia of upper limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69241",
+        "tier": 1,
+        "description": "R dominant monoplegia of lower limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69242",
+        "tier": 1,
+        "description": "L dominant monoplegia of lower limb following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69251",
+        "tier": 1,
+        "description": "R dominant hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69252",
+        "tier": 1,
+        "description": "L dominant hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69261",
+        "tier": 1,
+        "description": "R dominant other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69262",
+        "tier": 1,
+        "description": "L dominant other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69265",
+        "tier": 1,
+        "description": "bilateral other paralytic syndrome following other nontraumatic intracranial hemorrhage"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69351",
+        "tier": 1,
+        "description": "Hemiplegia flw cerebral infarct aff rt dom side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I69352",
+        "tier": 1,
+        "description": "Hemiplegia flw cerebral infarct aff lt dom side"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "R402",
+        "tier": 1,
+        "description": "coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "R403",
+        "tier": 1,
+        "description": "persistent vegetative state"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "R4701",
+        "tier": 1,
+        "description": "Aphasia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "R532",
+        "tier": 1,
+        "description": "Functional quadriplegia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.306",
+        "tier": 1,
+        "description": "Unspecified focal traumatic brain injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.346",
+        "tier": 1,
+        "description": "Traumatic hemorrhage of right cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.356",
+        "tier": 1,
+        "description": "Traumatic hemorrhage of left cerebrum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.366",
+        "tier": 1,
+        "description": "Traumatic hemorrhage of cerebrum, unspecified, with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.376",
+        "tier": 1,
+        "description": "Contusion, laceration, and hemorrhage of cerebellum with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.386",
+        "tier": 1,
+        "description": "Contusion, laceration, and hemorrhage of brainstem with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.4X6",
+        "tier": 1,
+        "description": "Epidural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.5X6",
+        "tier": 1,
+        "description": "Traumatic subdural hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.6X6",
+        "tier": 1,
+        "description": "Traumatic subarachnoid hemorrhage with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S06.9X6",
+        "tier": 1,
+        "description": "Unspecified intracranial injury with loss of consciousness greater than 24 hours without return to pre-existing conscious level with patient surviving"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "G10",
+        "tier": 1,
+        "description": "Huntington\u2019s Disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I020",
+        "tier": 1,
+        "description": "Rheumatic chorea with heart involvement"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I120",
+        "tier": 1,
+        "description": "HYPERTENSIVE CKD W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I132",
+        "tier": 1,
+        "description": "HTN HEART & CKD W\/HF W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I1311",
+        "tier": 1,
+        "description": "HTN HEART & CKD W\/O HF W\/STAGE 5 CKD OR ESRD"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I5084",
+        "tier": 1,
+        "description": "End stage heart failure"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I7131",
+        "tier": 1,
+        "description": "Pararenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I7132",
+        "tier": 1,
+        "description": "Juxtarenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "I7133",
+        "tier": 1,
+        "description": "Infrarenal abdominal aortic aneurysm, ruptured"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D8131",
+        "tier": 1,
+        "description": "Severe combined immunodeficiency due to adenosine deaminase"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D820",
+        "tier": 1,
+        "description": "Wiskott-aldrich syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D821",
+        "tier": 1,
+        "description": "Di georges syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D89833",
+        "tier": 1,
+        "description": "Cytokine release syndrome, grade 3"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D89834",
+        "tier": 1,
+        "description": "Cytokine release syndrome, grade 4"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "M32.1x",
+        "tier": 1,
+        "description": "SLE with organ or system involvement"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D811",
+        "tier": 1,
+        "description": "SEVERE COMBINED IMMUNODEF LOW T & B-CELL NUMBERS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D610",
+        "tier": 1,
+        "description": "Constitutional aplastic anemia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D6103",
+        "tier": 1,
+        "description": "Fanconi anemia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D6109",
+        "tier": 1,
+        "description": "Other constitutional aplastic anemia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D613",
+        "tier": 1,
+        "description": "Idiopathic aplastic anemia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D5701",
+        "tier": 1,
+        "description": "Hb-ss disease with acute chest syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D5702",
+        "tier": 1,
+        "description": "Hb-ss disease with splenic sequestration"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57211",
+        "tier": 1,
+        "description": "Sickle-cell\/hb-c disease with acute chest syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57212",
+        "tier": 1,
+        "description": "Sickle-cell\/hb-c disease with splenic sequestration"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57213",
+        "tier": 1,
+        "description": "Sickle-cell\/Hb-C disease with cerebral vascular involvement"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57214",
+        "tier": 1,
+        "description": "Sickle-cell\/Hb-C disease with dactylitis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57218",
+        "tier": 1,
+        "description": "Sickle-cell\/Hb-C disease with crisis with other specified complication"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57411",
+        "tier": 1,
+        "description": "Sickle-cell thalassemia with acute chest syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57412",
+        "tier": 1,
+        "description": "Sickle-cell thalassemia with splenic sequestration"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57413",
+        "tier": 1,
+        "description": "Sickle-cell thalassemia, unspecified, with cerebral vascular involvement"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57414",
+        "tier": 1,
+        "description": "Sickle-cell thalassemia, unspecified, with dactylitis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57418",
+        "tier": 1,
+        "description": "Sickle-cell thalassemia, unspecified, with crisis with other specified complication"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57811",
+        "tier": 1,
+        "description": "Other sickle-cell disorders with acute chest syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57812",
+        "tier": 1,
+        "description": "Other sickle-cell disorders with splenic sequestration"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57813",
+        "tier": 1,
+        "description": "Other sickle-cell disorders with cerebral vascular involvement"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57814",
+        "tier": 1,
+        "description": "Other sickle-cell disorders with dactylitis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "D57818",
+        "tier": 1,
+        "description": "Other sickle-cell disorders with crisis with other specified complication"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7801",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of right lung"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7802",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of left lung"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C781",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of mediastinum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C782",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of pleura"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7839",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of other respiratory organs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C784",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of small intestine"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C785",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of large intestine and rectum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C786",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of retroperitoneum and peritoneum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C787",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of liver and intrahepatic bile duct"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7889",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of other digestive organs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7901",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of right kidney and renal pelvis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7902",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of left kidney and renal pelvis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7911",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of bladder"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7919",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of other urinary organs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C792",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of skin"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7931",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of brain"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7932",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of cerebral meninges"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7949",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of other parts of nervous system"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7951",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of bone"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7952",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of bone marrow"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7961",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of right ovary"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7962",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of left ovary"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7963",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of bilateral ovaries"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7971",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of right adrenal gland"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7972",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of left adrenal gland"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7981",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of breast"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7982",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of genital organs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7989",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of other specified sites"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C220",
+        "tier": 1,
+        "description": "Liver cell carcinoma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C221",
+        "tier": 1,
+        "description": "Intrahepatic bile duct carcinoma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C222",
+        "tier": 1,
+        "description": "Hepatoblastoma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C223",
+        "tier": 1,
+        "description": "Angiosarcoma of liver"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C224",
+        "tier": 1,
+        "description": "Other sarcomas of liver"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C227",
+        "tier": 1,
+        "description": "Other specified carcinomas of liver"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C228",
+        "tier": 1,
+        "description": "Malignant neoplasm of liver, primary, unspecified as to type"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C229",
+        "tier": 1,
+        "description": "Malignant neoplasm of liver, not specified as primary or secondary"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C23",
+        "tier": 1,
+        "description": "Malignant neoplasm of gallbladder"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C250",
+        "tier": 1,
+        "description": "Malignant neoplasm of head of pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C251",
+        "tier": 1,
+        "description": "Malignant neoplasm of body of pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C252",
+        "tier": 1,
+        "description": "Malignant neoplasm of tail of pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C253",
+        "tier": 1,
+        "description": "Malignant neoplasm of pancreatic duct"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C254",
+        "tier": 1,
+        "description": "Malignant neoplasm of endocrine pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C257",
+        "tier": 1,
+        "description": "Malignant neoplasm of other parts of pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C258",
+        "tier": 1,
+        "description": "Malignant neoplasm of overlapping sites of pancreas"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C259",
+        "tier": 1,
+        "description": "Malignant neoplasm of pancreas, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7800",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified lung"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7830",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified respiratory organ"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7880",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified digestive organ"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7900",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified kidney and renal pelvis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7910",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified urinary organs"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7940",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified part of nervous system"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7960",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified ovary"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7970",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified adrenal gland"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C799",
+        "tier": 1,
+        "description": "Secondary malignant neoplasm of unspecified site"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B00",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors, unspecified site"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B01",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors of distant lymph nodes"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B02",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors of liver"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B03",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors of bone"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B04",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors of peritoneum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B09",
+        "tier": 1,
+        "description": "Secondary carcinoid tumors of other sites"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B1",
+        "tier": 1,
+        "description": "Secondary Merkel cell carcinoma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7B8",
+        "tier": 1,
+        "description": "Other secondary neuroendocrine tumors"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9100",
+        "tier": 1,
+        "description": "Acute lymphoblastic leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9102",
+        "tier": 1,
+        "description": "Acute lymphoblastic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9110",
+        "tier": 1,
+        "description": "Chronic lymphocytic leukemia of B-cell type not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9112",
+        "tier": 1,
+        "description": "Chronic lymphocytic leukemia of B-cell type in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9130",
+        "tier": 1,
+        "description": "Prolymphocytic leukemia of B-cell type not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9132",
+        "tier": 1,
+        "description": "Prolymphocytic leukemia of B-cell type, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9140",
+        "tier": 1,
+        "description": "Hairy cell leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9142",
+        "tier": 1,
+        "description": "Hairy cell leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9150",
+        "tier": 1,
+        "description": "Adult T-cell lymphoma\/leukemia (HTLV-1-associated) not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9152",
+        "tier": 1,
+        "description": "Adult T-cell lymphoma\/leukemia (HTLV-1-associated), in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9160",
+        "tier": 1,
+        "description": "Prolymphocytic leukemia of T-cell type not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9162",
+        "tier": 1,
+        "description": "Prolymphocytic leukemia of T-cell type, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9190",
+        "tier": 1,
+        "description": "Lymphoid leukemia, unspecified not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9192",
+        "tier": 1,
+        "description": "Lymphoid leukemia, unspecified, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C91A0",
+        "tier": 1,
+        "description": "Mature B-cell leukemia Burkitt-type not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C91A2",
+        "tier": 1,
+        "description": "Mature B-cell leukemia Burkitt-type, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C91Z0",
+        "tier": 1,
+        "description": "Other lymphoid leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C91Z2",
+        "tier": 1,
+        "description": "Other lymphoid leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9200",
+        "tier": 1,
+        "description": "Acute myeloblastic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9202",
+        "tier": 1,
+        "description": "Acute myeloblastic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9210",
+        "tier": 1,
+        "description": "Chronic myeloid leukemia, BCR\/ABL-positive, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9212",
+        "tier": 1,
+        "description": "Chronic myeloid leukemia, BCR\/ABL-positive, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9220",
+        "tier": 1,
+        "description": "Atypical chronic myeloid leukemia, BCR\/ABL-negative, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9222",
+        "tier": 1,
+        "description": "Atypical chronic myeloid leukemia, BCR\/ABL-negative, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9230",
+        "tier": 1,
+        "description": "Myeloid sarcoma, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9232",
+        "tier": 1,
+        "description": "Myeloid sarcoma, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9240",
+        "tier": 1,
+        "description": "Acute promyelocytic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9242",
+        "tier": 1,
+        "description": "Acute promyelocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9250",
+        "tier": 1,
+        "description": "Acute myelomonocytic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9252",
+        "tier": 1,
+        "description": "Acute myelomonocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9260",
+        "tier": 1,
+        "description": "Acute myeloid leukemia with 11q23-abnormality not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9262",
+        "tier": 1,
+        "description": "Acute myeloid leukemia with 11q23-abnormality in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9290",
+        "tier": 1,
+        "description": "Myeloid leukemia, unspecified, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9292",
+        "tier": 1,
+        "description": "Myeloid leukemia, unspecified in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C92A0",
+        "tier": 1,
+        "description": "Acute myeloid leukemia with multilineage dysplasia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C92A2",
+        "tier": 1,
+        "description": "Acute myeloid leukemia with multilineage dysplasia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C92Z0",
+        "tier": 1,
+        "description": "Other myeloid leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C92Z2",
+        "tier": 1,
+        "description": "Other myeloid leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9300",
+        "tier": 1,
+        "description": "Acute monoblastic\/monocytic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9302",
+        "tier": 1,
+        "description": "Acute monoblastic\/monocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9310",
+        "tier": 1,
+        "description": "Chronic myelomonocytic leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9312",
+        "tier": 1,
+        "description": "Chronic myelomonocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9330",
+        "tier": 1,
+        "description": "Juvenile myelomonocytic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9332",
+        "tier": 1,
+        "description": "Juvenile myelomonocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9390",
+        "tier": 1,
+        "description": "Monocytic leukemia, unspecified, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9392",
+        "tier": 1,
+        "description": "Monocytic leukemia, unspecified in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C93Z0",
+        "tier": 1,
+        "description": "Other monocytic leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C93Z2",
+        "tier": 1,
+        "description": "Other monocytic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9400",
+        "tier": 1,
+        "description": "Acute erythroid leukemia, not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9402",
+        "tier": 1,
+        "description": "Acute erythroid leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9420",
+        "tier": 1,
+        "description": "Acute megakaryoblastic leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9422",
+        "tier": 1,
+        "description": "Acute megakaryoblastic leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9430",
+        "tier": 1,
+        "description": "Mast cell leukemia not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9432",
+        "tier": 1,
+        "description": "Mast cell leukemia, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9440",
+        "tier": 1,
+        "description": "Acute panmyelosis with myelofibrosis not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9442",
+        "tier": 1,
+        "description": "Acute panmyelosis with myelofibrosis, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9480",
+        "tier": 1,
+        "description": "Other specified leukemias not having achieved remission"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C9482",
+        "tier": 1,
+        "description": "Other specified leukemias, in relapse"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C716",
+        "tier": 1,
+        "description": "Malignant neoplasm of cerebellum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C717",
+        "tier": 1,
+        "description": "Malignant neoplasm of brain stem"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C718",
+        "tier": 1,
+        "description": "Malignant neoplasm of overlapping sites of brain"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7230",
+        "tier": 1,
+        "description": "Malignant neoplasm of unspecified optic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7231",
+        "tier": 1,
+        "description": "Malignant neoplasm of right optic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7232",
+        "tier": 1,
+        "description": "Malignant neoplasm of left optic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7240",
+        "tier": 1,
+        "description": "Malignant neoplasm of unspecified acoustic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7241",
+        "tier": 1,
+        "description": "Malignant neoplasm of right acoustic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7242",
+        "tier": 1,
+        "description": "Malignant neoplasm of left acoustic nerve"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C721",
+        "tier": 1,
+        "description": "Malignant neoplasm of cauda equina"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C7A1",
+        "tier": 1,
+        "description": "Malignant poorly differentiated neuroendocrine tumors"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "C802",
+        "tier": 1,
+        "description": "Malignant neoplasm associated with transplanted organ"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Z9981",
+        "tier": 1,
+        "description": "Dependence on supplemental oxygen"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Z99.1",
+        "tier": 1,
+        "description": "Dependence on respirator"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J4552",
+        "tier": 1,
+        "description": "Severe persistent asthma with status asthmaticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J4542",
+        "tier": 1,
+        "description": "Moderate persistent asthma with status asthmaticus"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J9611",
+        "tier": 1,
+        "description": "Chronic respiratory failure with hypoxia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J9612",
+        "tier": 1,
+        "description": "Chronic respiratory failure with hypercapnia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J9621",
+        "tier": 1,
+        "description": "Acute and chronic respiratory failure with hypoxia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "J9622",
+        "tier": 1,
+        "description": "Acute and chronic respiratory failure with hypercapnia"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K501",
+        "tier": 1,
+        "description": "Crohn's\u00a0disease\u00a0of\u00a0the\u00a0small\u00a0intestine\u00a0with\u00a0complications"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K5011",
+        "tier": 1,
+        "description": "Crohn's\u00a0disease\u00a0of\u00a0the\u00a0large\u00a0intestine\u00a0with\u00a0complications"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7041",
+        "tier": 1,
+        "description": "Alcoholic hepatic failure with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7201",
+        "tier": 1,
+        "description": "Acute and subacute hepatic failure with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7211",
+        "tier": 1,
+        "description": "Chronic hepatic failure with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "K7291",
+        "tier": 1,
+        "description": "Hepatic failure, unspecified with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q821",
+        "tier": 1,
+        "description": "Xeroderma pigmentosum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "N185",
+        "tier": 1,
+        "description": "CHRONIC KIDNEY DISEASE STAGE 5"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "N184",
+        "tier": 1,
+        "description": "CHRONIC KIDNEY DISEASE STAGE 4 SEVERE"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "T86",
+        "tier": 1,
+        "description": "organ transplant complications"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "A5214",
+        "tier": 1,
+        "description": "Late syphilitic encephalitis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S78",
+        "tier": 1,
+        "description": "Traumatic amputation of hip and thigh"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S324",
+        "tier": 1,
+        "description": "fracture of acetabulum"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S32811",
+        "tier": 1,
+        "description": "Multiple fractures of pelvis with unstable disruption of pelvic ring"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S48",
+        "tier": 1,
+        "description": "traumatic amputation at shoulder joint"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S58",
+        "tier": 1,
+        "description": "Complete traumatic amputation of elbow and forearm encounter"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S680",
+        "tier": 1,
+        "description": "traumatic metacarpophalangeal amputation of thumb"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S684",
+        "tier": 1,
+        "description": "traumatic amputation of hand at wrist level"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S82",
+        "tier": 1,
+        "description": "Fracture of lower leg including ankle"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S88",
+        "tier": 1,
+        "description": "Traumatic amputation of lower leg"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "S12",
+        "tier": 1,
+        "description": "fracture of  cervical spine"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q900",
+        "tier": 1,
+        "description": "Trisomy 21, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q910",
+        "tier": 1,
+        "description": "Trisomy 18, nonmosaicism (meiotic nondisjunction)"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "Q9381",
+        "tier": 1,
+        "description": "Velo-cardio-facial syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F78A1",
+        "tier": 1,
+        "description": "SYNGAP1-related intellectual disability"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "F842",
+        "tier": 1,
+        "description": "Rett\u2019s syndrome"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7501 ",
+        "tier": 1,
+        "description": "Sandhoff disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7502",
+        "tier": 1,
+        "description": "Tay-Sachs Disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7511 ",
+        "tier": 1,
+        "description": "Mucolipidosis IV"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7523 ",
+        "tier": 1,
+        "description": "Krabbe disease "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75240",
+        "tier": 1,
+        "description": "Niemann-Pick disease type A"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75241",
+        "tier": 1,
+        "description": "Niemann-Pick disease type B"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75242",
+        "tier": 1,
+        "description": "Niemann-Pick disease type C"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75243",
+        "tier": 1,
+        "description": "Niemann-Pick disease type D"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75244",
+        "tier": 1,
+        "description": "Niemann-Pick disease type A\/B"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75248",
+        "tier": 1,
+        "description": "Other Niemann-Pick disease "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E75249",
+        "tier": 1,
+        "description": "Niemann-Pick disease, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7525",
+        "tier": 1,
+        "description": "Metachromatic leukodystrophy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7526",
+        "tier": 1,
+        "description": "Sulfatase deficiency"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7527",
+        "tier": 1,
+        "description": "Pelizaeus-Merzbacher disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7528",
+        "tier": 1,
+        "description": "Canavan disease"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E7529",
+        "tier": 1,
+        "description": "Other Sphingolipidosis"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E753",
+        "tier": 1,
+        "description": "Sphingolipidosis, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E754",
+        "tier": 1,
+        "description": "Neuronal ceroid lipofuscinosis "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E760",
+        "tier": 1,
+        "description": "Mucopolysaccharidos, type I"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E761",
+        "tier": 1,
+        "description": "Mucopolysaccharidos, type II"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E762",
+        "tier": 1,
+        "description": "Other mucopolysaccharidoses "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E763",
+        "tier": 1,
+        "description": "Mucopolysaccharidoses, unspecified"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E840",
+        "tier": 1,
+        "description": "CYSTIC FIBROSIS WITH PULMONARY MANIFESTATIONS"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1011\u00a0",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103411",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103412",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103413",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103419",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103491",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103492",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103493",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103499",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103511",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103512",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103513",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103519",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103521",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103522",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103523",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103529",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103531",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103532",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103533",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103539",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103541",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103542",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103543",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E103549",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1044",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with diabetic amyotrophy"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1052",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E10641",
+        "tier": 1,
+        "description": "Type 1 diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.01",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.11",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with ketoacidosiswith coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3411",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3412",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3413",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3419",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3491",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3492",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3493",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3499",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3511",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3512",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3513",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3521",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3522",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3523",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3529",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3531",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3532",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3533",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3539",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3541",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3542",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3543",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.3549",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E11.641",
+        "tier": 1,
+        "description": "Type 2 diabetes mellitus with hypoglycemia with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1301",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with hyperosmolarity with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1311",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with ketoacidosis with coma"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133411",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133412",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133413",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133419",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133491",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133492",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133493",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133499",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133511",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133512",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133513",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133519",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133521",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133522",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133523",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133529",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment involving the macula, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133531",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133532",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133533",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133539",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133541",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, right eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133542",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, left eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133543",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E133549",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with proliferative retinopathy with combined traction and rhegmatogenous retinal detachment, unspecified eye"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E1352",
+        "tier": 1,
+        "description": "Other specified diabetes mellitus with diabetic peripheral angiopathy with gangrene"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E40",
+        "tier": 1,
+        "description": "Kwashiorkor"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E41",
+        "tier": 1,
+        "description": "Severe malnutrition\/micronutrient deficiency"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E42",
+        "tier": 1,
+        "description": "Marasmic kwashiorkor"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "E43",
+        "tier": 1,
+        "description": "Severe protein-calorie malnutrition "
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "T868403",
+        "tier": 1,
+        "description": "Corneal Transplant Rejection, Bilateral"
+    },
+    {
+        "code_type": "ICD-10-CM",
+        "code": "T868413",
+        "tier": 1,
+        "description": "Corneal Transplant Failure, Bilateral"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "H0039",
+        "tier": 1,
+        "description": "Assertive Community Treatment (ACT), face-to-face, per 15 min (ACT is reserved for the most severe, high-utilizer populations)."
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "H0040",
+        "tier": 1,
+        "description": "Assertive Community Treatment (ACT) program, per diem."
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "H2026",
+        "tier": 1,
+        "description": "Psychiatric Rehabilitation Services - Assertive Community Treatment (ACT), per diem"
+    },
+    {
+        "code_type": "HCPCS ",
+        "code": "S5102",
+        "tier": 1,
+        "description": "Day care services, adult; per diem"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "H0019",
+        "tier": 1,
+        "description": "long term residential"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "E0465",
+        "tier": 1,
+        "description": "Home ventilator, any type, used with invasive interface, (e.g., tracheostomy tube)"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "S9365",
+        "tier": 1,
+        "description": "TPN infusion"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "S9366",
+        "tier": 1,
+        "description": "TPN infusion"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "S9367",
+        "tier": 1,
+        "description": "TPN infusion"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "S9368",
+        "tier": 1,
+        "description": "TPN infusion"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4216",
+        "tier": 1,
+        "description": "TPN"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4220",
+        "tier": 1,
+        "description": "TPN"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4222",
+        "tier": 1,
+        "description": "TPN"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4224",
+        "tier": 1,
+        "description": "TPN"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B9004",
+        "tier": 1,
+        "description": "Parenteral nutrition infusion pump"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B9006",
+        "tier": 1,
+        "description": "Parenteral nutrition infusion pump"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4164",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4180",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4172",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4176",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4168",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4178",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4185",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4187",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4189",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4193",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4197",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B4199",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B5000",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B5100",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "HCPCS",
+        "code": "B5200",
+        "tier": 1,
+        "description": "TPN formulations for specific disease conditions"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "02YA0Z0",
+        "tier": 1,
+        "description": "Transplantation of Heart, Allogeneic, Open Approach"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "02YA0Z1",
+        "tier": 1,
+        "description": "Transplantation of Heart, Syngeneic, Open Approach"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "02YA0Z2",
+        "tier": 1,
+        "description": "Transplantation of Heart, Zooplastic, Open Approach"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "0BY",
+        "tier": 1,
+        "description": "Transplantation of lung"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "0FY0",
+        "tier": 1,
+        "description": "Transplantation of liver"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "0FYG",
+        "tier": 1,
+        "description": "Transplantation of pancreas"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "0TY0",
+        "tier": 1,
+        "description": "Transplantation of Kidney, right"
+    },
+    {
+        "code_type": "ICD-10-PCS",
+        "code": "0TY1",
+        "tier": 1,
+        "description": "Transplantation of Kidney, left"
+    },
+    {
+        "code_type": "CPT",
+        "code": "33120-33130",
+        "tier": 1,
+        "description": "Excision Procedures of Cardiac Tumor"
+    },
+    {
+        "code_type": "CPT",
+        "code": "33927-33945",
+        "tier": 1,
+        "description": "Heart\/Lung Transplantation Procedures"
+    },
+    {
+        "code_type": "CPT",
+        "code": "33946-33959",
+        "tier": 1,
+        "description": "Extracorporeal Membrane Oxygenation or Extracorporeal Life Support Services and Procedures"
+    },
+    {
+        "code_type": "CPT",
+        "code": 38240,
+        "tier": 1,
+        "description": "Hematopoietic progenitor cell (HPC); allogeneic transplantation per donor"
+    },
+    {
+        "code_type": "CPT",
+        "code": 38241,
+        "tier": 1,
+        "description": "Hematopoietic progenitor cell (HPC); autologous transplantation"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96413,
+        "tier": 1,
+        "description": "Chemotherapy administration, intravenous infusion technique; up to 1 hour, single or initial substance"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96415,
+        "tier": 1,
+        "description": "Chemotherapy administration, intravenous infusion technique; each additional hour"
+    },
+    {
+        "code_type": "CPT",
+        "code": 77425,
+        "tier": 1,
+        "description": "Radiation treatment delivery, complex"
+    },
+    {
+        "code_type": "CPT",
+        "code": 77423,
+        "tier": 1,
+        "description": "High energy neutron radiation treatment delivery, 1 or more isocenter(s) with coplanar or non-coplanar geometry with blocking and\/or wedge, and\/or compensator(s)"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96409,
+        "tier": 1,
+        "description": "Chemotherapy administration; intravenous, push technique, single or initial substance\/drug"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96411,
+        "tier": 1,
+        "description": "Chemotherapy administration; intravenous, push technique, each additional substance\/drug (List separately in addition to code for primary procedure)"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96416,
+        "tier": 1,
+        "description": "Chemotherapy administration, intravenous infusion technique; initiation of prolonged chemotherapy infusion (more than 8 hours), requiring use of a portable or implantable pump"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96417,
+        "tier": 1,
+        "description": "Chemotherapy administration, intravenous infusion technique; each additional sequential infusion (different substance\/drug), up to 1 hour (List separately in addition to code for primary procedure)"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96420,
+        "tier": 1,
+        "description": "Chemotherapy administration, intra-arterial; push technique"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96422,
+        "tier": 1,
+        "description": "Chemotherapy administration, intra-arterial; infusion technique, up to 1 hour"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96423,
+        "tier": 1,
+        "description": "Chemotherapy administration, intra-arterial; infusion technique, each additional hour (List separately in addition to code for primary procedure)"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96425,
+        "tier": 1,
+        "description": "Chemotherapy administration, intra-arterial; infusion technique, initiation of prolonged infusion (more than 8 hours), requiring the use of a portable or implantable pump"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96440,
+        "tier": 1,
+        "description": "Chemotherapy administration into pleural cavity, requiring and including thoracentesis"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96446,
+        "tier": 1,
+        "description": "Chemotherapy administration into the peritoneal cavity via implanted port or catheter"
+    },
+    {
+        "code_type": "CPT",
+        "code": 96450,
+        "tier": 1,
+        "description": "Chemotherapy administration, into CNS (eg, intrathecal), requiring and including spinal puncture"
+    },
+    {
+        "code_type": "CPT",
+        "code": 32851,
+        "tier": 1,
+        "description": "lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "code_type": "CPT",
+        "code": 32852,
+        "tier": 1,
+        "description": "lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "code_type": "CPT",
+        "code": 32853,
+        "tier": 1,
+        "description": "lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "code_type": "CPT",
+        "code": 32854,
+        "tier": 1,
+        "description": "lung transplant, single, double, with and without cardiopulmonary bypass"
+    },
+    {
+        "code_type": "CPT",
+        "code": "47133-47147",
+        "tier": 1,
+        "description": "Liver Transplantation Procedures"
+    },
+    {
+        "code_type": "CPT",
+        "code": "48550-48556",
+        "tier": 1,
+        "description": "Pancreas Transplantation Procedures"
+    },
+    {
+        "code_type": "CPT",
+        "code": "36555-36558",
+        "tier": 1,
+        "description": "CVAD - Central Venous Access Device"
+    },
+    {
+        "code_type": "CPT",
+        "code": "36560-36561",
+        "tier": 1,
+        "description": "CVAD - Central Venous Access Device"
+    },
+    {
+        "code_type": "CPT",
+        "code": "36568-36572",
+        "tier": 1,
+        "description": "CVAD - Central Venous Access Device"
+    },
+    {
+        "code_type": "CPT",
+        "code": "36575-36576",
+        "tier": 1,
+        "description": "CVAD repair"
+    },
+    {
+        "code_type": "CPT",
+        "code": "36578-36583",
+        "tier": 1,
+        "description": "CVAD replacement"
+    },
+    {
+        "code_type": "CPT",
+        "code": "37140-37183",
+        "tier": 1,
+        "description": "Portal Decompression Procedures on Arteries and Veins"
+    },
+    {
+        "code_type": "CPT",
+        "code": "50300 - 50380",
+        "tier": 1,
+        "description": "renal transplantation procedures"
+    },
+    {
+        "code_type": "CPT",
+        "code": 99377,
+        "tier": 1,
+        "description": "Supervision of a hospice patient (patient not present) requiring complex and multidisciplinary care modalities involving regular development and\/or revision of care plans by that individual, review of subsequent reports of patient status, review of related laboratory and other studies, communication (including telephone calls) for purposes of assessment or care decisions with health care professional(s), family member(s), surrogate decision maker(s) (eg, legal guardian) and\/or key caregiver(s) involved in patient's care, integration of new information into the medical treatment plan and\/or adjustment of medical therapy, within a calendar month; 15-29 minutes"
+    },
+    {
+        "code_type": "CPT",
+        "code": 99378,
+        "tier": 1,
+        "description": "Supervision of a hospice patient (patient not present) requiring complex and multidisciplinary care modalities involving regular development and\/or revision of care plans by that individual, review of subsequent reports of patient status, review of related laboratory and other studies, communication (including telephone calls) for purposes of assessment or care decisions with health care professional(s), family member(s), surrogate decision maker(s) (eg, legal guardian) and\/or key caregiver(s) involved in patient's care, integration of new information into the medical treatment plan and\/or adjustment of medical therapy, within a calendar month; 30 minutes or more"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27097 - 27187",
+        "tier": 1,
+        "description": "Repair, Revision, and\/or Reconstruction Procedures on the Pelvis and Hip Joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27197 - 27269",
+        "tier": 1,
+        "description": "fracture\/dislocation procedures on the pelvis and hip joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27278 - 27286",
+        "tier": 1,
+        "description": "arthrodesis procedures on the pelvis and hip joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27299 - 27299",
+        "tier": 1,
+        "description": "amputation procedure on the pelvis and hip joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27380 - 27499",
+        "tier": 1,
+        "description": "Repair, Revision, and\/or Reconstruction Procedures on the femur and knee joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27500 - 27566",
+        "tier": 1,
+        "description": "fracture\/dislocation procedures on the femur and knee joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": 27580,
+        "tier": 1,
+        "description": "arthrodesis procedures on the femur and knee joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27590 - 27598",
+        "tier": 1,
+        "description": "amputation procedure on the femur and knee joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27650 - 27745",
+        "tier": 1,
+        "description": "Repair, Revision, and\/or Reconstruction Procedures on the lower leg and ankle joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27870 - 27871",
+        "tier": 1,
+        "description": "arthrodesis procedures on the lower leg and ankle joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "27880 - 27889",
+        "tier": 1,
+        "description": "amputation procedure on the lower leg and ankle joint"
+    },
+    {
+        "code_type": "CPT",
+        "code": "23395 - 23491",
+        "tier": 1,
+        "description": "Repair, Revision, and\/or Reconstruction Procedures on the shoulder"
+    },
+    {
+        "code_type": "CPT",
+        "code": "23800 - 23802",
+        "tier": 1,
+        "description": "arthrodesis procedures on the on the shoulder"
+    },
+    {
+        "code_type": "CPT",
+        "code": "23900 - 23921",
+        "tier": 1,
+        "description": "amputation procedure on the on the shoulder"
+    },
+    {
+        "code_type": "CPT",
+        "code": "24800 - 24802",
+        "tier": 1,
+        "description": "arthrodesis procedures on the on the humerus and elbow"
+    },
+    {
+        "code_type": "CPT",
+        "code": "24900 - 24940",
+        "tier": 1,
+        "description": "amputation procedure on the on the humerus and elbow"
+    },
+    {
+        "code_type": "CPT",
+        "code": "25900-25931",
+        "tier": 1,
+        "description": "amputation procedure on the on the forearm and wrist"
+    },
+    {
+        "code_type": "CPT ",
+        "code": 69930,
+        "tier": 1,
+        "description": "Cochlear implant initial placement"
+    },
+    {
+        "code_type": "CPT",
+        "code": 33975,
+        "tier": 1,
+        "description": "Insertion of ventricular assist device; extracorporeal, single ventricle"
+    },
+    {
+        "code_type": "CPT",
+        "code": 33976,
+        "tier": 1,
+        "description": "Insertion of ventricular assist device; extracorporeal, biventricular"
+    },
+    {
+        "code_type": "POS",
+        "code": 34,
+        "tier": 1,
+        "description": "Hospice Medical Facility"
+    },
+    {
+        "code_type": "UB-04\/Revenue",
+        "code": "065",
+        "tier": 1,
+        "description": "Hospice services"
+    }
+]
